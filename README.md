@@ -1,1 +1,1 @@
-# Ethio Matric Prep Application
+# Kalab Academy Application
