@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import './App.css'
 import { HIGH_SCHOOL_CURRICULUM } from './curriculumData.js/curriculumData.js'
-import papersData from './papersData.json/papersData.json'
 import questionData from './questions.json'
 
 const SUBJECTS = [
@@ -11,6 +10,9 @@ const SUBJECTS = [
   'Biology',
   'English',
   'Computer Science',
+  'Economics',
+  'Geography',
+  'History',
 ]
 const LETTERS = ['A', 'B', 'C', 'D']
 
@@ -70,7 +72,6 @@ function App() {
   const [activeSubject, setActiveSubject] = useState(SUBJECTS[0])
   const [activeTrackId, setActiveTrackId] = useState(null)
   const [selectedItem, setSelectedItem] = useState(null)
-  const [activeSection, setActiveSection] = useState('curriculum')
   const [questionIndex, setQuestionIndex] = useState(0)
   const [selectedAnswer, setSelectedAnswer] = useState(null)
   const [score, setScore] = useState(0)
@@ -82,7 +83,6 @@ function App() {
   const currentQuestion = questionBank[questionIndex]
 
   function chooseSubject(subject) {
-    setActiveSection('curriculum')
     setActiveSubject(subject)
     setActiveTrackId(null)
     setSelectedItem(null)
@@ -95,12 +95,6 @@ function App() {
     setSelectedAnswer(null)
     setScore(0)
     setIsComplete(false)
-  }
-
-  function startExams() {
-    setActiveSection('exams')
-    setActiveTrackId(null)
-    setSelectedItem(null)
   }
 
   function selectAnswer(letter) {
@@ -207,7 +201,7 @@ function App() {
           <h2>Curriculum coming soon</h2>
           <p>
             There are no curriculum tracks published for {activeSubject} yet. Choose another
-            subject or open Matric Exams to browse available past papers.
+            subject to continue.
           </p>
         </section>
       )
@@ -294,39 +288,6 @@ function App() {
     )
   }
 
-  function renderExams() {
-    const examSubjects = Object.entries(papersData)
-
-    return (
-      <section className="exams-view">
-        <p className="eyebrow">Practice and prepare</p>
-        <h2>Matric Exams</h2>
-        <p className="content-note">Open a past paper to practice with a full exam.</p>
-        <div className="exam-grid">
-          {examSubjects.map(([subject, papers]) => (
-            <section className="exam-subject" key={subject}>
-              <h3>{subject === 'Math' ? 'Mathematics' : subject}</h3>
-              <ul>
-                {papers.map((paper) => (
-                  <li key={`${subject}-${paper.year}`}>
-                    <a
-                      href={`/${paper.path.split('/').map(encodeURIComponent).join('/')}`}
-                      rel="noreferrer"
-                      target="_blank"
-                    >
-                      {paper.year}
-                      <span aria-hidden="true"> ↗</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
-        </div>
-      </section>
-    )
-  }
-
   return (
     <div className="app-shell">
       <header className="site-header">
@@ -345,10 +306,8 @@ function App() {
         <nav aria-label="Main navigation" className="subject-nav">
           {SUBJECTS.map((subject) => (
             <button
-              aria-current={
-                activeSection === 'curriculum' && activeSubject === subject ? 'page' : undefined
-              }
-              className={`nav-button${activeSection === 'curriculum' && activeSubject === subject ? ' is-active' : ''}`}
+              aria-current={activeSubject === subject ? 'page' : undefined}
+              className={`nav-button${activeSubject === subject ? ' is-active' : ''}`}
               key={subject}
               onClick={() => chooseSubject(subject)}
               type="button"
@@ -356,28 +315,16 @@ function App() {
               {subject}
             </button>
           ))}
-          <button
-            aria-current={activeSection === 'exams' ? 'page' : undefined}
-            className={`nav-button exams-nav-button${activeSection === 'exams' ? ' is-active' : ''}`}
-            onClick={startExams}
-            type="button"
-          >
-            Matric Exams
-          </button>
         </nav>
       </header>
 
       <main className="main-content" id="home">
         <section className="page-heading">
           <p className="eyebrow">Learn at your pace</p>
-          <h1>{activeSection === 'exams' ? 'Prepare for your matric exams' : activeSubject}</h1>
-          <p>
-            {activeSection === 'exams'
-              ? 'Browse past papers by subject and year.'
-              : 'Explore curriculum tracks, study lessons, and check your understanding.'}
-          </p>
+          <h1>{activeSubject}</h1>
+          <p>Explore curriculum tracks, study lessons, and check your understanding.</p>
         </section>
-        {activeSection === 'exams' ? renderExams() : renderCurriculum()}
+        {renderCurriculum()}
       </main>
       <footer className="site-footer">Kalab Academy · Learn, practice, and progress</footer>
     </div>
