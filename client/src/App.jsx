@@ -1,7 +1,37 @@
-import { useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import './App.css'
 import { HIGH_SCHOOL_CURRICULUM } from './curriculumData.js/curriculumData.js'
-import questionData from './questions.json'
+import SetsElementsLesson from './lessons/SetsElementsLesson.jsx'
+import SetOperationsLesson from './lessons/SetOperationsLesson.jsx'
+import SetApplicationsLesson from './lessons/SetApplicationsLesson.jsx'
+import SetsQuiz from './lessons/SetsQuiz.jsx'
+
+const Track1PdfRoute = lazy(() => import('./lessons/Track1PdfRoute.jsx'))
+const TRACK1_PDF_IDS = new Set([
+  'M_T1_2_L1',
+  'M_T1_2_L2',
+  'M_T1_2_L3',
+  'M_T1_2_Q1',
+  'M_T1_3_L1',
+  'M_T1_3_L2',
+  'M_T1_3_L3',
+  'M_T1_3_L4',
+  'M_T1_3_Q1',
+  'M_T1_4_L1',
+  'M_T1_4_L2',
+  'M_T1_4_L3',
+  'M_T1_4_Q1',
+  'M_T1_TEST',
+])
+
+const QUESTION_BANK_LOADERS = {
+  Aptitude: () => import('./questionBanks/Aptitude.json'),
+  Mathematics: () => import('./questionBanks/Math.json'),
+  Physics: () => import('./questionBanks/Physics.json'),
+  Chemistry: () => import('./questionBanks/Chemistry.json'),
+  Biology: () => import('./questionBanks/Biology.json'),
+  English: () => import('./questionBanks/English.json'),
+}
 
 const SUBJECTS = [
   'Mathematics',
@@ -54,10 +84,7 @@ function getSubjectTracks(subject) {
   })
 }
 
-function getQuestionBank(subject) {
-  const questionSubject = subject === 'Mathematics' ? 'Math' : subject
-  const questions = questionData[questionSubject]
-
+function getQuestionBank(questions) {
   if (!Array.isArray(questions)) return []
 
   return questions.filter(
@@ -76,11 +103,54 @@ function App() {
   const [selectedAnswer, setSelectedAnswer] = useState(null)
   const [score, setScore] = useState(0)
   const [isComplete, setIsComplete] = useState(false)
+  const [loadedQuestionBanks, setLoadedQuestionBanks] = useState({})
+  const [questionBankErrors, setQuestionBankErrors] = useState({})
 
   const tracks = getSubjectTracks(activeSubject)
   const activeTrack = tracks.find((track) => track.id === activeTrackId)
-  const questionBank = getQuestionBank(activeSubject)
+  const isGenericChallenge = selectedItem &&
+    (selectedItem.type === 'quiz' || selectedItem.type === 'test') &&
+    selectedItem.id !== 'M_T1_1_Q1' &&
+    !TRACK1_PDF_IDS.has(selectedItem.id)
+  const questionBankSubject = isGenericChallenge ? activeSubject : null
+  const questionBankLoader = questionBankSubject ? QUESTION_BANK_LOADERS[questionBankSubject] : null
+  const loadedQuestionBank = questionBankSubject ? loadedQuestionBanks[questionBankSubject] : undefined
+  const questionBankError = questionBankSubject ? questionBankErrors[questionBankSubject] : null
+  const questionBank = getQuestionBank(loadedQuestionBank)
+  const questionBankLoading = Boolean(
+    questionBankLoader && loadedQuestionBank === undefined && !questionBankError,
+  )
   const currentQuestion = questionBank[questionIndex]
+
+  useEffect(() => {
+    if (!questionBankSubject || !questionBankLoader || loadedQuestionBank !== undefined || questionBankError) {
+      return
+    }
+
+    let isCurrent = true
+    questionBankLoader().then(
+      (module) => {
+        if (isCurrent) {
+          setLoadedQuestionBanks((current) => ({
+            ...current,
+            [questionBankSubject]: module.default,
+          }))
+        }
+      },
+      (error) => {
+        if (isCurrent) {
+          setQuestionBankErrors((current) => ({
+            ...current,
+            [questionBankSubject]: error,
+          }))
+        }
+      },
+    )
+
+    return () => {
+      isCurrent = false
+    }
+  }, [questionBankSubject, questionBankLoader, loadedQuestionBank, questionBankError])
 
   function chooseSubject(subject) {
     setActiveSubject(subject)
@@ -122,6 +192,21 @@ function App() {
   }
 
   function renderQuiz() {
+    if (questionBankError) {
+      const errorMessage = questionBankError instanceof Error
+        ? questionBankError.message
+        : String(questionBankError)
+      return (
+        <p className="empty-message" role="alert">
+          Could not load practice questions for {activeSubject}: {errorMessage}
+        </p>
+      )
+    }
+
+    if (questionBankLoading) {
+      return <p className="empty-message" role="status">Loading practice questions...</p>
+    }
+
     if (questionBank.length === 0) {
       return (
         <p className="empty-message">
@@ -219,22 +304,38 @@ function App() {
           >
             ← Back to {activeTrack?.title ?? 'tracks'}
           </button>
-          <p className="eyebrow">
-            {activeSubject} / {activeTrack?.title}
-          </p>
-          <h2>{selectedItem.title}</h2>
-          {isChallenge ? (
-            <>
-              <p className="content-note">
-                Practice questions are from the available {activeSubject} entrance-exam question
-                bank.
-              </p>
-              {renderQuiz()}
-            </>
+          {selectedItem.id === 'M_T1_1_L1' ? (
+            <SetsElementsLesson />
+          ) : selectedItem.id === 'M_T1_1_L2' ? (
+            <SetOperationsLesson />
+          ) : selectedItem.id === 'M_T1_1_L3' ? (
+            <SetApplicationsLesson />
+          ) : selectedItem.id === 'M_T1_1_Q1' ? (
+            <SetsQuiz />
+          ) : TRACK1_PDF_IDS.has(selectedItem.id) ? (
+            <Suspense fallback={<p className="empty-message" role="status">Loading lesson content…</p>}>
+              <Track1PdfRoute item={selectedItem} />
+            </Suspense>
           ) : (
-            <p className="empty-message">
-              Lesson content for this topic has not been added yet.
-            </p>
+            <>
+              <p className="eyebrow">
+                {activeSubject} / {activeTrack?.title}
+              </p>
+              <h2>{selectedItem.title}</h2>
+              {isChallenge ? (
+                <>
+                  <p className="content-note">
+                    Practice questions are from the available {activeSubject} entrance-exam
+                    question bank.
+                  </p>
+                  {renderQuiz()}
+                </>
+              ) : (
+                <p className="empty-message">
+                  Lesson content for this topic has not been added yet.
+                </p>
+              )}
+            </>
           )}
         </section>
       )

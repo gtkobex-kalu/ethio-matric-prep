@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "Math-2005-1",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "If is a sequence such that , and for all , then is equal to : (1)",
+    "options": [
+      "2460",
+      "2458",
+      "2450",
+      "2442"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-2",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "If , then ? (1)",
+    "options": [
+      "5",
+      "4",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-5",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Which one of the following is the simplest form of (1)",
+    "options": [
+      "5 ? 5i",
+      "5 + 5i",
+      "1 + 3i",
+      "1 � 3i"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-9",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "What is the term of the sequence 3, 10, 17, 24, 31, � ? (1)",
+    "options": [
+      "310",
+      "346",
+      "510",
+      "531 {a }n a =1 2 a =n+1 a +n 4 n ≥ 1 a ∑n=135 n f(x) = x +2 2 ln x lim h→0 hf(2 + h) − f(2) f(x) = e +2x x − 3 cos x f (x)′′ e +2x 1 − 3 sin(x) e +2x 1 + 3 sin(x) 4e −2x 3 cos(x) 4e +2x 3 cos(x) f(x) = x +4 4x (−∞, −1] (−∞, 0] [−1, ∞) (−∞, ∞) 3 + 4i −∣ ∣ 3 + 4i 25i Z = cos(π/10) + i sin(π/10) Z5 π/2 + π/2 i 1/2 + 1/2 i i 1 + i ∣x∣ + 2x x ≤ 0 −3x 3x x A = (12 23) AX − A =T 2A (31 13) (33 33) (36 69) (30 03) 50th"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-14",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "If is equation of a circle with radius 2, then what is the value of k? (1)",
+    "options": [
+      "13",
+      "5",
+      "4",
+      "-4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-16",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "If and , then which of the following is equal to ? (1)",
+    "options": [
+      "11",
+      "8",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-17",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "What is the sum of the series (1)",
+    "options": [
+      "40",
+      "20",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-19",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Among students who took a quiz, 15 students scored 6, 20 students scored 7, 10 students scored 8 and 5 students scored 10. What is the average score of the students? (1)",
+    "options": [
+      "7.8",
+      "7.5",
+      "7.2",
+      "7.0 (∀x)(∃y)(x +2 y + 1 = 0) (∃x)(∀y)(x +2 y + 1 = 0) (∃y)(∀x)(x +2 y + 1 = 0) (∀y)(∃x)(x +2 y + 1 = 0) f(x) = ln(x + 1) f(x) = x + 83 x + 12 f(x) = x − 3 x − 92 f(x) = x − x2 x − 1 p ⇒ (r ∨ ¬q) p ⇒ r ¬r ⇒ q ¬q ⇒ q q ⇔ r f(x) = e + 1x 1 f (x)−1 0 < x < 1 ln(1 − x) − ln(x) e +−x 1 ln(1/x + 1) 1/e +−x 1 x −2 6x + y +2 k = 0 3π/4 y = −x + 1 y = x + 1 y = −x − 1 y = x − 1 g(x) = xf(x) − f(x) f(2) = f (2) =′ 4 g (2)′ ∑n=1∞ 5n−122n+1 lim 1 + x→∞ ( x1 ) 2 −x e 1 e e−2 ∞"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-21",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "How many four digit even numbers can be formed from 1, 2, 3, 4 and 5 if the numbers start with 3? (1)",
+    "options": [
+      "40",
+      "50",
+      "100",
+      "120"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-22",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "A satellite moves along a hyperbolic curve whose horizontal transverse axis is 24 km and an asymptote . Then, what is the eccentricity of the hyperbola? (1)",
+    "options": [
+      "5/13",
+      "12/13",
+      "13/12",
+      "15/3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-26",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "The population of certain country is currently 80 million with growth rate of 2% per year. Given: , , , , which one of the following is the best approximation of the population after 10 years? [Figure: A boxed 'Given:' panel sits between the rst and second sentences of the stem, holding four values laid out in two rows of two columns. Left column: on the rst row and on the second row, each followed by a comma. Right column: on the rst row and on the second row. All four values are reproduced verbatim in the stem.] (1)",
+    "options": [
+      "81.9 million",
+      "86.8 million",
+      "95.2 million",
+      "97.6 million"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-28",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Which one of the following is equal to ? (1)",
+    "options": [
+      "1/6",
+      "-1/2",
+      "-1/6",
+      "y = 3 (x − 3) =2 −4(y + 1) (x − 3) =2 −8(y − 1) (x − 3) =2 4(y + 1) (x − 3) =2 8(y − 1) y = 5/12 x + 2 f(x) = 4x + 4x + 12 2 2x + 1 1 2x + 1 −2 − 2x + 1 1 ln(4x 4x +2 1) f(x) = 0.25x −4 2x2 x = 4 x = 0 x = −2 x = 2 x = 0 x = 2 Z −3 iZ +2 2Z = 0 {0} {0, −i} {0, −i, 2i} {0, i, −2i} (0.02) =9"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-30",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Let if f is continuous at x=0, then what is the value of k? (1)",
+    "options": [
+      "6",
+      "5",
+      "2",
+      "0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-32",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "A commiee consisting of 3 students is to be selected from 10 candidates among which 4 are girls. What is the probability that at least one girl is selected? (1)",
+    "options": [
+      "5/6",
+      "2/3",
+      "1/3",
+      "1/6"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-33",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "A group of six students take their seats at random in a round table for a discussion. What is the probability that two specic students do NOT sit together? (1)",
+    "options": [
+      "3/5",
+      "2/3",
+      "2/5",
+      "1/3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-34",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "The mark that students scored in an examination is grouped in class intervals as shown in the following table. What is the median of the mark? [Figure: A two-column frequency table sits between the two sentences of the stem. Header row: 'Class Interval (Mark)' and 'Number of Students'. Rows, in order: 55 - 64 with 8 students; 65 - 74 with 12 students; 75 - 84 with 20 students; 85 - 94 with 6 students; 95 - 100 with 4 students.] (1)",
+    "options": [
+      "25.0",
+      "75.5",
+      "77.0",
+      "79.5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-37",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Consider the following argument: � If he does not love her, she will not marry him. He loves her. Therefore, she will marry him. � If � p? he loves her and q ? she will marry him, which one of the following is the correct representation of the argument and its validty? (1)",
+    "options": [
+      ": valid argument",
+      "; invalid argument",
+      "; valid argument",
+      "; valid argument"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-39",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "A box contains 5 white, 6 red and 4 black balls of all identical size. If 3 balls are randomly taken out of the box after the other, what is the probability that the rst ball is white and both the second and third balls are red? (1)",
+    "options": [
+      "2/15",
+      "3/15",
+      "4/75",
+      "5/91"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-42",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Which one of the following is equal to ? (1)",
+    "options": [
+      "1",
+      "0",
+      "-1/2",
+      "Doesn � t exist"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-44",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Suppose f is dierentiable on and the graph of its derivative is as shown below. Which one of the following is true about f ? [Figure: A scanned sketch of a cubic-looking curve on x-y axes, labelled beside its upper-left branch. The x-axis carries marked dots and labels at -3, -2, -1, 1, 2 and 3; the y-axis is drawn as an upward arrow and the x-axis as a rightward arrow. The curve comes down steeply from the upper left, crosses the x-axis at , continues down to a local minimum at about (a dashed vertical segment runs from the tick at -1 down to that minimum), then rises, crossing the x-axis at the origin , reaches a local maximum above (a dashed vertical segment joins the tick at 1 to that peak), then falls, crossing the x-axis at and continuing steeply down to the lower right past . No y-axis values are marked.] (1)",
+    "options": [
+      "f is decreasing on",
+      "f has a local minimum at",
+      "f is concave down on",
+      "f is concave up on ¬p ⇒ ¬q, p ⊢ q ¬p ⇒ ¬q, p ⊢ q p ⇒ q, p ⊢ q p ⇒ q, p ⊢ q 2x cos x dx∫0 2 π π − 2 π/2 + 1 π + 2 π/2 − 1 f(x) = 1/(x + 1) + cos x (0, f(0)) x + y = 1 x − y = −2 x + y = 2 x + 4y = 2 lim x→1 x − 12 − 1x ∞ lim x→1 1 − x2 1 1 − x dx∫ xln(xe )x ln x +∣ ∣ e +21 x c (ln x) +21 2 x + c ln x +∣ ∣ e +2x c − +x21 ln x) +2 c (−∞, ∞) y = f (x)′ x = −2 x = −1 x = 0 x = 1 x = 2 x = 3 (−∞, −1) ∪ [1, ∞) x = −2 [0, ∞) (−1, 1)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-45",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Which one of the following is true about the derivative of ? (1)",
+    "options": [
+      "f is not dierentiable at",
+      ", for every",
+      ", for every",
+      ", for every x ?"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-46",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "What is the area of the region between the graphs of and , where ? (1)",
+    "options": [
+      "3",
+      "2",
+      "3/2",
+      "2/3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-47",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "For what value of b does the parabola pass through the points (-1, 5) and (2, -1)? (1)",
+    "options": [
+      "9",
+      "3",
+      "-3",
+      "-15"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-51",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "If and are vectors, what is the value of y so that ? (1)",
+    "options": [
+      "2/3",
+      "-10/3",
+      "-4",
+      "-22/3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-52",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Which one of the following points is closer to the sphere ? (1)",
+    "options": [
+      "(1, 0, 0)",
+      "(0, 0, 0)",
+      "(0, -1, 0)",
+      "(0, 0, -1)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-55",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "A line given by a vector equation r(t)=(0, 3) + t(1, 1) is tangent to a circle at point (0,3). If the radius of the circle is ?2 which one of the following is the center of the circle? (1)",
+    "options": [
+      "(1,4)",
+      "(1,-4)",
+      "(-1,2)",
+      "(1,2)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-56",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Suppose the following statements are the premises of an argument. � He was lazy or he did not like the classroom. If he was lazy, he could not pass the exam. He passed the exam. � Which one of the following can be a conclusion that makes the argument valid? (1)",
+    "options": [
+      "He did like the classroom.",
+      "He did not like the classroom.",
+      "If he was not lazy, he did like the classroom.",
+      "He was not lazy and he did like the classroom."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2005-58",
+    "subject": "Math",
+    "year": "2005",
+    "questionText": "Let and be vectors. If and which one of the following is a possible value of y? (1)",
+    "options": [
+      "-4",
+      "-1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-1",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "What is the determinant of the matrix: (1)",
+    "options": [
+      "47",
+      "37",
+      "-37",
+      "-47"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-2",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "The additive inverse of the complex number 3 - 4i is (1)",
+    "options": [
+      "3 - 4i",
+      "-3 + 4i",
+      "3 + 4i",
+      "-3 - 4i"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-3",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "What is the modulus of the complex number -6 + 8i? (1)",
+    "options": [
+      "10",
+      "8",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-4",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Given two vectors u = (1 , 3) and v= (-3, 5) in the plane. Then 6u + 2v is equal to (1)",
+    "options": [
+      "(2, 28)",
+      "(0, 28)",
+      "(0,18)",
+      "(3, 3)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-5",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which one of the following is the standard form of the equation ofthe circle centered at (2, -3) and radius 5? (1)",
+    "options": [
+      "(x - 2)^(2) + (y + 3)^(2) = 5",
+      "(x + 2)^(2) + (y + 3)^(2) = 25",
+      "(x - 2)^(2) + (y + 3)^(2) = 25",
+      "(x - 2)^(2) + (y - 3)^(2) = 25"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-6",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which of the following denes the equation of a sphere whose centeris at (0, -1, 2) and radius 6 units? (1)",
+    "options": [
+      "x^2 + (y + 1)^2 + (z - 2)^2 = 12",
+      "x^2 + (y + 1)^2 + (z + 2)^2 = 36",
+      "x^2 + (y + 1)^2 + (z - 2)^2 = 36",
+      "x^2 + (y - 1)^2 + (z - 2)^2 = 36"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-7",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which of the following represents the vector (3, -5, 7) in the spaceusing the standard unit vectors i, j and k ? (1)",
+    "options": [
+      "3i - 5j + 7k",
+      "-3i - 5j - 7k",
+      "3i - 51 - 7k",
+      "3i + 5j + 7k"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-8",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "What are the domain and range of the function f(x) = 2x3/4 respectively? (1)",
+    "options": [
+      "[0, ∞ ) and R",
+      "[0, ∞ ) and [0, ∞ )",
+      "R and [0, ∞ )",
+      "[0, ∞ ) and (0, ∞ )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-9",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which one of the following denes a one-to-one function? (1)",
+    "options": [
+      "f(x) = {(x, y): y = x^2 + 1}",
+      "f(x) = {(x, y): y is a father of x}",
+      "f(x) = {(x, y): y is a sister of x}",
+      "f(x) = {(x, y): y = 3x - 1} (16 −75 )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-10",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "The equation of a circle is given by (x - 3)2 + (y + 2)2 = 9. What arethe center and the radius of the circle representatively? (1)",
+    "options": [
+      "(3,-2) and 9",
+      "(3,2) and 9",
+      "(3,-2) and 3",
+      "(3,2) and 3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-11",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which of the following sentences has a truth value? (1)",
+    "options": [
+      "Man is mortal",
+      "Tomorrow is a beautiful day",
+      "Man is selsh",
+      "We shall win!"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-6",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "? (1)",
+    "options": [
+      "(y - 6)^2 = 48(x - 4)",
+      "(y - 6)^2 = -48(x - 4)",
+      "(x - 4)^2 = -12(y - 6)",
+      "(x - 4)2 = 12(y - 6)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-13",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which of the following is true about the hyperbola given by (x2/4) - y2 = 1? (1)",
+    "options": [
+      "Its center is at (2, 1).",
+      "An asymptote to the hyperbola is y = 2x",
+      "Its foci are at (-5, 0) and (5, 0).",
+      "Its vertices are at (-2, 0) and (2, O)."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-14",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Two statements P and q are given by: p: 22/7 is an irrational number. q: The sum of two odd integers is odd. Then which of the following has truth value T? (1)",
+    "options": [
+      "¬p ∧ q",
+      "p ∧ q",
+      "p ∧ ¬q",
+      "¬q ∨ p"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-15",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which one of the following is the contrapositive of the statement: lf 21 is a prime number, then 4 is an odd number? (1)",
+    "options": [
+      "If 4 is not an odd number, then 21 is not a prime number.",
+      "If 21 is not a prime number, then 4 is an even number.",
+      "If 4 is an odd number, then 21 is not a prime number.",
+      "If 4 is an odd number, then 21 is a prime number."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-16",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "In a certain health center there are 3 doctors, 8 nurses and 2 physicians. In how many ways one can form a group of 5 members consisting of 1 doctor, 3 nurses and 1 physician? (1)",
+    "options": [
+      "336",
+      "330",
+      "168",
+      "112"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-17",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which one of the following forms represents an exhaustive set of events if a die is thrown once? (1)",
+    "options": [
+      "{1, 2}, {2}, {4, 5}, {5, 6}",
+      "{1, 2}, {4}, {4, 5, 6}",
+      "{1, 2, 3}, {3, 4}, {6}",
+      "{1, 2, 3}, {4, 5}, {6}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-18",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "A bag contains 2 red, 3 yellow and 5 green balls. One ball is drawn at random. What is the probability that the drawn ball is NOT yellow? (1)",
+    "options": [
+      "4/5",
+      "7/10",
+      "3/10",
+      "1/5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2013-19",
+    "subject": "Math",
+    "year": "2013",
+    "questionText": "Which one of the following is NOT true about the determinant of a given square matrix A ? (1)",
+    "options": [
+      "The determinant of A is equal to the determinant of its transpose.",
+      "Interchanging two rows of A gives the same determinant.",
+      "If A contains a row of zeros, then its determinant is zero.",
+      "If A has identical rows, then its determinant is zero."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-1",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "what are the quotient and remainder respectively, when 75 divided by 20 ? (1)",
+    "options": [
+      "15 and 3",
+      "2 and 19",
+      "3 and 15",
+      "4 and 5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-2",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which of the following is the measure of an exterior angle of a 10 sided regular polygons? (1)",
+    "options": [
+      "72°",
+      "144°",
+      "180°",
+      "36°"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-3",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "The radian measure of an angle of 120° is equal to: (1)",
+    "options": [
+      "2 π / 3",
+      "π / 4",
+      "π / 2",
+      "π / 8"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-4",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "What is the dot (scalar) product of the vectors u = i + 2j and v = -2i + 4j ? (1)",
+    "options": [
+      "-8",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-5",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "If f(x) = x2 + px + 1 where f(0) and f(1) have opposite signs so that f has a root in (0, 1), then which one of the following number is a possible value P? (1)",
+    "options": [
+      "3",
+      "2",
+      "-2",
+      "-3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-6",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "item Which one of the following quantities represents a vector? (1)",
+    "options": [
+      "Weight of an object",
+      "Volume of a box",
+      "Speed of a motorbike",
+      "The width of your bedroom"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-7",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "What is the surface area of a sphere with radius 6 cm ? (1)",
+    "options": [
+      "144 π cm^2",
+      "48 π cm^2",
+      "36 π cm^2",
+      "24 π cm^2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-8",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "If the volume of a right circular cone is 64 π cm3 and the diameter of it base is 8 cm, what is the height of the cone? (1)",
+    "options": [
+      "3cm",
+      "8cm",
+      "12cm",
+      "4cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-9",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which one of the following is the derivative of f(x) = tan(x) + 3x? (1)",
+    "options": [
+      "sec^(x) x + 3^(x)",
+      "-csc^(2) x + 3^(x) ln(x)",
+      "-tan(x) + 3^x ln(x)",
+      "sec^(2) x + 3^(x) ln(x)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-10",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "In rolling a fair die, what is the probability of obtaining 3 or 5 ? (1)",
+    "options": [
+      "1/3",
+      "1/4",
+      "1/6",
+      "1/2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-11",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "What is the locus all points in the plane in which the sum of the distances from two xed points is constant? (1)",
+    "options": [
+      "Circle",
+      "Ellipse",
+      "Parabola",
+      "Hyperbola"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-12",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "The simplied form of the expression (6 √ (20) - 3 √ (45)) / (3 √ (75)) is: (1)",
+    "options": [
+      "√ 5",
+      "√ (15)/15",
+      "1/5",
+      "5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-13",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "In Δ ABC, if AB = 10 units, BC = 14 units and AC = 8 units, then the area of the triangle is (1)",
+    "options": [
+      "16 √ (2) square unit",
+      "16 √ (6) square unit",
+      "16 √ (3) square unit",
+      "4 √ (6) square unit"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-14",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which one of the following sets is the symmetric dierence, A Δ B, of the sets A = {1,3,5,6,8,10} B = {2,5,8,11}? (1)",
+    "options": [
+      "{1,3,6,10}",
+      "{1,2,3,6,10,11}",
+      "{2,11}",
+      "{1,2,3,5,6,8,10,11}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-15",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "The solution set of the equation given by log(x2 - 3)=2 log(x — 1) is: (1)",
+    "options": [
+      "{1/2}",
+      "{2}",
+      "{4}",
+      "∅"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-16",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "What is the product of the two complex number z = 2 — 3i and w = 5 + 2i ? (1)",
+    "options": [
+      "29",
+      "16 - 11i",
+      "4 - 11i",
+      "16 + 11i"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-17",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which one of the following is an onto functional from on to [0, ∞ ] ? (1)",
+    "options": [
+      "f(x) = 2^x",
+      "f(x) = |x| + 2",
+      "f(x) = x^2 + 1",
+      "f(x) = √ (x^2)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-18",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which one of the following interval is the solution set of the inequality x2 - 5x + 6 ≤ 0? (1)",
+    "options": [
+      "[0, 2]",
+      "[2, 3)",
+      "[ ∞ , 3]",
+      "[- ∞ , 2]"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-19",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "What is the seventh term of an arithmetic sequence whose third term is -4 and common dierence is 5 ? (1)",
+    "options": [
+      "15",
+      "-15",
+      "16",
+      "-16"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-20",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which one of the following trigonometric values is correct? (1)",
+    "options": [
+      "tan (-120°) = -1",
+      "cos (-60°) = √ (3) / 3",
+      "sin (-120°) = -0.5",
+      "cos (-120°) = -0.5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-21",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "What are the coordinates of a point that divides the line segment with end points P(0, 1) and Q(5, 6) in the ratio 2 from P? (1)",
+    "options": [
+      "(0,3)",
+      "(3,2)",
+      "(0,2)",
+      "(2,3)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-22",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "The distance from the point P (3, 4) to the line L with equation: 3x + 4y - 5 = 0 is (1)",
+    "options": [
+      "5 units",
+      "6 units",
+      "4 units",
+      "7 units"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-23",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which of the following is true about the trigonometric values of the given of angles? (1)",
+    "options": [
+      "sin (120°) = sin (60°)",
+      "sin(75°) = cos(105°)",
+      "cos(120°) = cos(60°)",
+      "tan(75°) = tan(105°)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-24",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "A line segment chord in an ellipse which passes through the center and perpendicular to (1)",
+    "options": [
+      "Latus rectum",
+      "Eccentricity",
+      "Minor axis",
+      "Semi - major axis"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-25",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "which of the following is true about bounded sequence? (1)",
+    "options": [
+      "Every bounded sequence is convergent.",
+      "every increasing hounded sequence converges to the greatest lower bound of the sequence.",
+      "Every decrensing bounded sequence nconverges to the least upper bound of the sequence.",
+      "Every monotone hounded sequence converges."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-26",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "In order to nd point P in space one can start from the origin O(0, 0, 0) move 5 units in the direction of negative x-axis, then move 5 units in the direction of positive Y-axis and nally move 5 units in the direction of negative z-axis. Which one of the following is the ordered triple of numbers represented by point P? (1)",
+    "options": [
+      "(5,5,5)",
+      "(-5, 5, -5)",
+      "(5, -5, 5)",
+      "(-5, -5, 5)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-27",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which of the following is the variance of the data given as: 2, 3, 4, 5, 7 (1)",
+    "options": [
+      "2.46",
+      "2.96",
+      "3.06",
+      "3.70"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-28",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which of the following is true about the Arithmetic Mean of a given data? (1)",
+    "options": [
+      "It is aected by extreme values",
+      "There can be two means for a given data",
+      "It can also be used for qualitative data",
+      "it can be obtained even in the absence of some of the values in the data"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2014-29",
+    "subject": "Math",
+    "year": "2014",
+    "questionText": "Which of the following pairs of events are depend? (1)",
+    "options": [
+      "Any events obtaining from tossing a coin and rolling a die at the same time.",
+      "Drawing two balls successively from a box containing balls having the same size and shape with replacement.",
+      "Drawing two cards one after the other from a well shuled pack of cards without replacement.",
+      "Tossing two coins simultaneously and obtaining head from one and tail from the other."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-1",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "In the set of natural numbers, which one of the following denes a composite number? (1)",
+    "options": [
+      "A number that has only two distinct factors",
+      "A number that is divisible by numbers from 2 to 9",
+      "A number that has two or more dierent factors",
+      "A number that has three or more dierent divisors"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-2",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which of the following is true about rationalizing the denominator? (1)",
+    "options": [
+      "Only denominators can be multiplied by an irrational number",
+      "Only numerators can be rationalized when there is a radical",
+      "It is a method of changing the denominator into a rational number",
+      "It is a technique of multiplying a given number by an irrational expression"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-3",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "When dividing 142 by 13 and expressed using the division algorithm, which is correct? (1)",
+    "options": [
+      "142 = 10(13) + 12",
+      "142 = 11(13) − 1",
+      "142 = 11(13) + 1",
+      "142 = 10(14) + 2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-4",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "The solution set of the system 2x − y = 5 and 3y + 15 = 6x is: (1)",
+    "options": [
+      "The empty set",
+      "{(t, 2t − 15): t ∈ R}",
+      "{(t, 2t − 5): t ∈ R}",
+      "{(0, −5), (1, −3), (2, −2), ...}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-5",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which one of the following refers to the denition of similar plane gures? (1)",
+    "options": [
+      "Figures whose corresponding angles have the same ratio",
+      "Figures where one is an enlargement of the other",
+      "Figures whose ratios of corresponding sides are dierent",
+      "Figures that have dierent shapes but same size"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-6",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "In a right triangle where angle A is 30° and side opposite it is 11 cm, what is the hypotenuse? (1)",
+    "options": [
+      "22 cm",
+      "22 √ 3 cm",
+      "11 √ 3 cm",
+      "33 cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-7",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "A circle has diameter 16 cm and a chord 6 cm from the center. What is the chord length? (1)",
+    "options": [
+      "2 √ 7 cm",
+      "8 cm",
+      "4 √ 7 cm",
+      "16 cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-8",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which of the following is the approximate surface area of the base of a regular pentagonal prism of radius 6 cm? (1)",
+    "options": [
+      "54 sq. cm",
+      "85.5 sq. cm",
+      "27 sq. cm",
+      "27.5 sq. cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-9",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "If each observation is multiplied by 0.5, what is the new mean? (1)",
+    "options": [
+      "1/2",
+      "1/2 x̄",
+      "2 x̄",
+      "x̄ - 0.5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-10",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "A regular triangular pyramid labeled 1, 2, and 3 is thrown twice. What is the probability that the sum of the numbers facing down is less than 5? (1)",
+    "options": [
+      "1/3",
+      "2/3",
+      "4/9",
+      "5/9"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-11",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Given vectors u with initial point (-1, 0) and terminal point (2, 3), and v with initial point (5, -2) and terminal point (2, 3), what is v - u? (1)",
+    "options": [
+      "(-6, 3)",
+      "(2, -6)",
+      "(0, -2)",
+      "(-6, 2)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-12",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which one of the following is the denition of a polynomial function? (1)",
+    "options": [
+      "A function f dened by f(x) = a_n x^n + a_{n-1} x^{n-1} + ... + a_1 x + a_0, where n is non-negative integer, a_n ≠ 0 and a_i ∈ R",
+      "A function f dened by f(x) = a_n x^n + a_{n-1} x^{n-1} + ... + a_1 x + a_0, where n is positive integer, a_n ≠ 0 and a_i ∈ R",
+      "A function f dened by f(x) = a_n x^n + a_{n-1} x^{n-1} + ... + a_1 x + a_0, where n is an integer, a_n ≠ 0 and a_i ∈ R",
+      "A function f dened by f(x) = a_n x^n + a_{n-1} x^{n-1} + ... + a_1 x + a_0, where n is a rational number, a_n ≠ 0 and a_i ∈ R"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-13",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "When f(x) = 4x + kx - 1 is divided by x - 1/2, the remainder is 3. What is the value of k? (1)",
+    "options": [
+      "14",
+      "7",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-14",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "What is the solution set of log4(x + 1) - 2 log4 x = 0.5? (1)",
+    "options": [
+      "{1, -1/2}",
+      "{1/2, -1}",
+      "{1/2}",
+      "None"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-15",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which of the following is the characteristic of log(20 + 1/5)? (1)",
+    "options": [
+      "-1",
+      "1",
+      "2.02",
+      "0.2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-16",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which of the following statements about trigonometric values is true? (1)",
+    "options": [
+      "sin 270° = 0",
+      "cos(-180°) = -1",
+      "tan(-90°) = 0",
+      "tan(540°) = -1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-17",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "For 0° ≤ θ ≤ 90°, which relationship describes the co-function of θ ? (1)",
+    "options": [
+      "cos θ = sec(90° - θ )",
+      "csc θ = sin(180° - θ )",
+      "cot θ = tan(90° - θ )",
+      "sec θ = sin(180° - θ )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-18",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "For 0° ≤ θ ≤ 90°, which of the following identities is correct? (1)",
+    "options": [
+      "csc²(90° - θ ) = 1 + tan² θ",
+      "sec² θ + tan² θ = 1",
+      "cot²(90° - θ ) = 1 + csc² θ",
+      "cot² θ + csc² θ = 1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-19",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Let ABCD be a rhombus and E be the midpoint of diagonal AC. Which of the following is NOT true? (1)",
+    "options": [
+      "Δ ABC is isosceles",
+      "AC is perpendicular to BD",
+      "Δ BEC is a right triangle",
+      "∠ DAB is acute"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-20",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "A regular hexagonal park has radius 12 m. What length of fencing material is needed? (1)",
+    "options": [
+      "72 √ 3",
+      "72",
+      "36 √ 3",
+      "36"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-21",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Given a right circular cylinder has radius 5 cm and lateral surface area 150 π cm². What is its volume? (1)",
+    "options": [
+      "375 π",
+      "350 π",
+      "315.5 π",
+      "200 π"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-22",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "A spherical container has diameter 3 m. What is the volume of water it holds? (1)",
+    "options": [
+      "27/4 π",
+      "27/2 π",
+      "9/2 π",
+      "9/4 π"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-23",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "The domain and range of f(x) = 1 + [2x - 4] are: (1)",
+    "options": [
+      "[2, ∞ ) and [1, ∞ )",
+      "ℝ and [2, ∞ )",
+      "[2, ∞ ) and ℝ",
+      "ℝ and [1, ∞ )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-24",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which of the following is the inverse of f(x) = √ (x - 3)? (1)",
+    "options": [
+      "f ⁻ ¹(x) = x² + 3, x ≥ 0",
+      "f ⁻ ¹(x) = x² + 3, x ≥ 3",
+      "f ⁻ ¹(x) = √ (x + 3)",
+      "f ⁻ ¹(x) = 1/ √ (x - 3)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-25",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which of the following is the simplied form of [x - (x + 3)/(x - 1)]² + (x - 3)/(x² - 2x + 1)? (1)",
+    "options": [
+      "(x² - 2x + 3)/(x - 1)",
+      "(x - 1)/(x - 3)",
+      "x² - 1",
+      "x² - 2x + 1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-26",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "A data on scores of 32 students is listed as follows: | Score | Number | |---|---| | 52 | 48 | | 76 | 35 | | 60 | 45 | | 50 | 75 | If the data is to be grouped in 6 classes, what has to be the class interval (w)? (1)",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-27",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Five English books (3 identical) and 3 dierent Mathematics books are arranged in a row. If one specic Math book is rst, how many arrangements are possible? (1)",
+    "options": [
+      "240",
+      "840",
+      "5040",
+      "6720"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-28",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Balls numbered 1 to 10 are placed in a box. What is the probability that a randomly selected ball is neither odd nor a multiple of 3? (1)",
+    "options": [
+      "3/10",
+      "2/5",
+      "3/5",
+      "2/5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-31",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Given the sequence −2, 0, 4, 10, … what can be the fth term? (1)",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-32",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Which one of the following gives the denition of integration for a function? (1)",
+    "options": [
+      "Reversing dierentiation",
+      "Derivative at a point",
+      "Rate of change",
+      "Derivative on an interval"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-33",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "What is the mean deviation about the mean of the data: 15, 12, 10, 13, 9, 12, 11, 15, 14, 9? (1)",
+    "options": [
+      "1.4",
+      "1.5",
+      "1.8",
+      "2.0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-34",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "Given the following grouped data | x | 8 – 12 | 13 – 17 | 18 – 22 | 23 – 27 | 28 – 32 | |---|---|---|---|---|---| | f | 3 | 4 | 5 | 6 | 2 | Which of the following is the standard deviation of the data? (1)",
+    "options": [
+      "6",
+      "6.5",
+      "\\sqrt{37}",
+      "\\sqrt{37.5} ⎩ ⎨ ⎧a + b − c = 31x 1y 1z a + b + c = −12x 2y 2z a + b + c = 23x 3y 3z 3 1 y a 1 −3 a 3 b 1 1 b 3 c 1 −2 c 3 a 1 a 2 a 3 3 −1 2 c 1 c 2 c 3 a 1 −3 a 3 b 1 1 b 3 c 1 −2 c 3 a 1 −3a 3 a 3 −3 1 −2 c 1 c 2 c 3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2016-36",
+    "subject": "Math",
+    "year": "2016",
+    "questionText": "in a homogenious population where there is a catagorical dierence items are selected randomely in each category Which sampling method selects items randomly within categories? (1)",
+    "options": [
+      "Simple random",
+      "Systematic",
+      "Stratied",
+      "Cluster"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-1",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If , then, the simplest form of is equal to: (1)",
+    "options": [
+      "3",
+      "7",
+      "-3",
+      "-7"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-2",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "For the greatest integer function , if , what is the value of (1)",
+    "options": [
+      "[-3,0)",
+      "[0,2)",
+      "[-3,-1)",
+      "[-1,0)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-3",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which of the following intervals is the solution set of the inequality (1)",
+    "options": [
+      "(-10,6)",
+      "(-6,10)",
+      "(-8,8)",
+      "(-6,12)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-4",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which one of the following is false about the relation and (1)",
+    "options": [
+      "Domain of R is [-4,2]",
+      "Range of R is [-12,4]",
+      "p(2,1) is a point on the graph of R^{-1}",
+      "Range of R^{-1}[-4,4]"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-5",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which of the following is equal to , for every ? (1)",
+    "options": [
+      "g(x) = x + 1",
+      "g(x) = x - 1",
+      "g(x) = |x - 1|",
+      "g(x) = |x| + 1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-6",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "The domain and range of the function are respectively (1)",
+    "options": [
+      "ℝ and ℝ",
+      "[0, ∞ ) and ℝ",
+      "ℝ and [0, ∞ )",
+      "[0, ∞ ) and [0, ∞ )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-7",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If the point is on the graph of , which point is on the graph of (1)",
+    "options": [
+      "(1/a, b)",
+      "(b, a)",
+      "(-a, -b)",
+      "(a, 1/b)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-8",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "What is the equation of the tangent line to the graph of at (1)",
+    "options": [
+      "x - y - 3 = 0",
+      "x - y + 3 = 0",
+      "x - y + 1 = 0",
+      "x + y + 1 = 0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-9",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If and have the same tangent line at , then the value of is equal to: (1)",
+    "options": [
+      "1",
+      "-2",
+      "0",
+      "3 x < 0 f(x) = 2x 4x+10∣x∣ f(x) = ∣x∣ ∣x∣ +2 5∣x∣ + 6 = 0 x? ∣2 − x∣ < 8? R = {(x, y)∣x, y ∈ ℜ, y ≤ −x +2 4 y ≥ 2x − 4? f(x) = (x − 1)2 x ∈ R f(x) = 2x 3 2 (a, b) y = f(x) y = f (x)?−1 f(x) = x −2 x + 2 (1, 2)? f(x) = x −2 ax + b g(x) = x +3 c p(1, 3) b"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-10",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If , then, which one of the following is the equation of the normal line to the graph of at (1)",
+    "options": [
+      "x + 3y + 10 = 0",
+      "3x + y + 10 = 0",
+      "x - 3y + 10 = 0",
+      "x + 3y - 10 = 0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-11",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let . For what value of does the graph of have a horizontal tangent line? (1)",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-12",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let be a line that passes through the points and and it is tangent to the graph of at , then, (1)",
+    "options": [
+      "-2",
+      "-4",
+      "-5",
+      "2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-13",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If and , then, what is the value of (1)",
+    "options": [
+      "6",
+      "4",
+      "29",
+      "21"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-14",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Given and , which one of the following is the domain of (1)",
+    "options": [
+      "{x ∈ℝ : -1 ≤ x ≤ 2}",
+      "{x ∈ℝ : 0 ≤ x ≤ 2}",
+      "{x ∈ℝ : x ≤ 0}",
+      "{x ∈ℝ : x ≥ 0}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-15",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If , then, (1)",
+    "options": [
+      "1/e",
+      "2",
+      "-2",
+      "1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-16",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let . Then, what is the range of ? (1)",
+    "options": [
+      "ℝ \\{2}",
+      "ℝ",
+      "ℝ \\{-3}",
+      "ℝ \\{1/3}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-17",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If is the greatest integer function and is an absolute value function, then, what is the value of ? (1)",
+    "options": [
+      "6",
+      "7",
+      "0",
+      "8"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-18",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let and be power functions where m and n are even natural numbers and . Which one of the following is true about and ? (1)",
+    "options": [
+      "If 0 ≤ x ≤ 1, f(x) ≤ g(x)",
+      "If x ≥ 1, f(x) ≥ g(x)",
+      "If 0 ≤ x ≤ 1, f(x) ≥ g(x)",
+      "The domain of f and g is ℝ"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-19",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let and be two functions. Which one of the following is false about the combination values of and at ? (1)",
+    "options": [
+      "(f g)(-3) = 6",
+      "(f/g)(-3) = 2/3",
+      "(f + g)(-3) = 5",
+      "(f - g)(-3) = -5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-20",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If and , then, is equal to (1)",
+    "options": [
+      "0",
+      "2x",
+      "-2x",
+      "x + x^2 f(x) = x +2 x + 1 f x = 1? f(x) = x −4 4x + 6 x f l P (−1, 2) Q(5, −10) y = f(x) x = −1 f (−1) =′ f(x) = 4x + 5 (f og)(x) = x +2 2x + 5 g(4)? f(x) = 4 − x2 g(x) = 2x f og? f(x) = 3 + ex 1 f (e +−1 2 3) = f(x) = x−2 1−3x f(x) f g f og +( ) ( 27 ) gof − ( ) ( 310 ) f(x) = x m 1 g(x) = x n 1 m > n f g f(x) = x+1 x−1 g(x) = 3 − 2x f g x = −3 x < 0 f(x) = ∣x∣ x − f(f(x))"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-21",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which one of the following is the sum of the series ? (1)",
+    "options": [
+      "0",
+      "5/4",
+      "3",
+      "∞"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-22",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If , then, (1)",
+    "options": [
+      "2/3",
+      "1",
+      "-3/4",
+      "3/2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-23",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If , then, the value of (1)",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "20"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-24",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let be a geometric progression with a common ratio r. which one of the following is false about the sequence ? (1)",
+    "options": [
+      "If |r|<1, as n →∞ G_n converges to 1",
+      "If r ≤ -1 as n →∞ G_n is vibrant",
+      "If r=1 as n →∞ G_n → 1",
+      "If r>1 as n →∞ G_n →∞"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-25",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "What is the simplied form of (1)",
+    "options": [
+      "(b^2 - a^2)/(ab)^2",
+      "(ab/(b-a))^2",
+      "((b-a)/(ab))^2",
+      "(ab)^2/(b^2 - a^2)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-26",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which one of the following is true about the function ? (1)",
+    "options": [
+      "f has a vertical asymptote",
+      "x=-1 is zero of f",
+      "f has a horizontal asymptote",
+      "x=1 is zero of f"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-27",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If and , then, what is the solution set of (1)",
+    "options": [
+      "{-1,0}",
+      "{1}",
+      "{0,1}",
+      "{}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-28",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "The value(s) of where the graph of the function crosses its horizontal asymptote is(are): (1)",
+    "options": [
+      "x=1",
+      "x=-1 and x=1",
+      "x=0",
+      "x=-1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-29",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If then, (1)",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "-2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-30",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which one of the following functions has no vertical asymptote? (1)",
+    "options": [
+      "f(x)=(x^2-1)/(x^2-x)",
+      "f(x)=x/(x^3+x)",
+      "f(x)=4/(3x+1)",
+      "f(x)=x^{-3}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-31",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which of the following is false about the graph of ? (1)",
+    "options": [
+      "The graph has a hole at x=2",
+      "The vertical asymptotes of the graph are x=2 and x=-2",
+      "The horizontal asymptote of the graph is y=1",
+      "The graph has y-intercept at (0, -3/2) ∑n=1∞ ( 6n3 +4n n ) 2 ×k 2 ×k2 2 ×k3 … × 2 ×kn … = 8 1 k = =∑n=1k ( 2n−13 ) −25 k = G =n rn G n a +b−2 −2 a −b−4 −4 f(x) = x −x2 x −x3 p(x) = 3x2 q(x) = x +2 x =3q(x)p(x) −x1 q(x)1 x y = x +14 x −13 =x +x31−x +xA x +12Bx+C A + B + C = f(x) = x −42 x −5x+62"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-32",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let A and B be 3×3 matrices such that A = [[2,0,0],[1,5,0],[0,-1,1/2]] and |B| = 1/2. Which of the following is equal to |AB^{-1}| ? (1)",
+    "options": [
+      "1",
+      "4",
+      "10",
+      "5/2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-33",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If A is 3×3 matrix with |A| = 1/2, then, |2 adj A| = (1)",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-34",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let A and B be 3×3 matrices with |A| = m, and |B| = 1/n, m ≠ 0, n ≠ 0. What is the value of det(A^T B^{-1})? (1)",
+    "options": [
+      "m/n",
+      "mn",
+      "n/m",
+      "2mn"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-35",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If A = [[3,1],[5,2]] then, A^{-1} is equal to (1)",
+    "options": [
+      "[[2,-1],[-5,3]]",
+      "[[-2,1],[5,-3]]",
+      "[[2,1],[5,3]]",
+      "[[-2,-1],[-5,-3]]"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-36",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let A = [[2, x+y],[6,4]] and B = [[2,8],[6, x-y]]. If A = B, then x^2 - y^2 = (1)",
+    "options": [
+      "32",
+      "36",
+      "4",
+      "48"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-37",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "What is the sum of the series ? (1)",
+    "options": [
+      "35/101",
+      "35/101",
+      "35/101",
+      "35/102"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-38",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If the fourth term of an arithmetic sequence is -1 and the tenth term is 35, what is the sum of the rst 20 terms? (1)",
+    "options": [
+      "1520",
+      "1420",
+      "860",
+      "760"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-39",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If the sum of the rst n-terms of an arithmetic progression is S_n = n + 2n^2, which of the following is the 21th term (a_21) of the sequence? (1)",
+    "options": [
+      "903",
+      "820",
+      "83",
+      "63"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-40",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If x, x+2, and x+6 are consecutive terms of a geometric progression, then the value of x is equal to (1)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-41",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which one of the following is a false statement? (1)",
+    "options": [
+      "Σ (a_i - b_i)= Σ a_i - Σ b_i",
+      "Σ (a_i × b_i)= Σ a_i × Σ b_i",
+      "Σ (c a_i)= c Σ a_i",
+      "Σ (i=1 to n) c = n c"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-42",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If a, b, c, d are the four geometric means between 1/3 and 81, what is the common ratio of the geometric progression 1/3, a, b, c, d, 81? (1)",
+    "options": [
+      "√ 3",
+      "1/3",
+      "3",
+      "9 (−1) + ∑n=3101 n ( n1 n+11 )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-43",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If {a_n} is an arithmetic sequence whose third term and the tenth term are 3 and 24 respectively, then, the 50th term of the sequence, a_50, is equal to (1)",
+    "options": [
+      "156",
+      "150",
+      "144",
+      "141"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-44",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "A single square is made from 4 matchsticks. To make two squares in a row takes 7 Matchsticks, while three squares in a row takes 10 matchsticks. How many matchsticks are in a row of 90 squares? (1)",
+    "options": [
+      "211",
+      "271",
+      "291",
+      "298"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-45",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "(1)",
+    "options": [
+      "1/81",
+      "4",
+      "-4",
+      "3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-46",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "The fth and tenth terms of a geometric sequence are 640 and 20 respectively, then, the common ratio of the sequence is equal to: (1)",
+    "options": [
+      "2",
+      "1/2",
+      "-1/2",
+      "-2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-47",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Which one of the following is the fractional form of the recurring decimal 0.23? (1)",
+    "options": [
+      "23/100",
+      "23/90",
+      "23/99",
+      "23/900"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-48",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If Σ _{n=1}^ ∞ a_n is a convergent series such that Σ _{n=1}^ ∞ (a_n - 3/4^n) = 12, then Σ _{n=1}^ ∞ a_n is equal to: (1)",
+    "options": [
+      "11",
+      "112",
+      "13",
+      "14"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-49",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "A certain meeting hall has n rows of seats and 120 total numbers of seats. There are 3 seats in the rst row, 5 seats in the second row, 7 seats in the third row, and so on. How many seats are there in the last row (nth row) of the hall? (1)",
+    "options": [
+      "21",
+      "23",
+      "32",
+      "41"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-50",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If f(x) = √π , then f'(4) is equal to: (1)",
+    "options": [
+      "1/4",
+      "1/2",
+      "0",
+      "1/(2 √π )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-51",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "Let f(x) = 6x/(x+a). For what value of a is f'(2a)=2? (1)",
+    "options": [
+      "1/3",
+      "2/3",
+      "3/2",
+      "3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-52",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If h(x) = f(x)/g(x) + f(x)g(x), f(1)=3, f'(1)=-2, g'(1)=4, g(1)=2, then h'(1) is equal to: (1)",
+    "options": [
+      "4",
+      "-10.4",
+      "5",
+      "16"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2017-53",
+    "subject": "Math",
+    "year": "2017",
+    "questionText": "If g(x) = f(x^2+4x), f(-3)=6, f'(-3)=-5, then g'(-1) = (1)",
+    "options": [
+      "-2",
+      "-10",
+      "-30",
+      "-5 (log ) =∑i=180 3i+1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-1",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Consider the data: 11, 13, 15, 17, 19, 21. Which one of the following is the mean deviation from the mean? (1)",
+    "options": [
+      "4",
+      "3.5",
+      "4.5",
+      "3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-2",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Consider the quadrilateral ABCD where A=(0,0), B=(-1,1)), C=(0,2) and D=(2,2). Which one of the following is true? (1)",
+    "options": [
+      "CD is perpendicular to AB.",
+      "BC is parallel to AD.",
+      "CD is perpendicular to BE.",
+      "AB is parallel to CD."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-3",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Consider the greatest integer function dened by . Which of the following sets is the domain of f? (1)",
+    "options": [
+      "The set of rational numbers.",
+      "The set of integers.",
+      "The set of real numbers.",
+      "The set of natural numbers."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-5",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which one of the following is a source of cash loan? (1)",
+    "options": [
+      "Non-government organization to alleviate public problems.",
+      "Investors involved in home construction for a community.",
+      "Group of investors commied to drilling out underground water.",
+      "A money line group investing in health improvement sectors."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-7",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which one of the following sets is the solution of ? (1)",
+    "options": [
+      "{-1,3}",
+      "{3}",
+      "{2}",
+      "{0,2} f(x) = [x − 1] y =2 x y = x2 R = {(x, y) : x, y ∈ R and y =4 x} y = f(x) [a, b] 2 f(b)+f(a) f(b)−f(a) b−a 2 f(b)−f(a) b−a f(b)−f(a) log x +3 log (x −3 2) = 1"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-8",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Given the functions and , for and . Which of the following statements is true about the graph of and ? (1)",
+    "options": [
+      "The graph of f is an upward parabola, and the graph of g is obtained from that of f by shifting it downward by cc units.",
+      "The graph of f is a downward parabola, and the graph of g is obtained from that of f by shifting it to the right by cc units.",
+      "The graph of f is an upward parabola, and the graph of g is obtained from that of f by shifting it upward by cc units.",
+      "The graph of f is a downward parabola, and the graph of g is obtained from that of f by shifting it upward by cc units."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-9",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Consider the test results of 20 students in a given class. 13 14 14 15 19 18 13 15 16 16 13 14 14 15 19 18 13 15 16 16 17 18 15 13 14 16 14 18 16 16 \\nWhich one of the following numbers is the mode of the above data? (1)",
+    "options": [
+      "16",
+      "15",
+      "14",
+      "18"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-12",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "What is the coeicient of in the expansion of (1)",
+    "options": [
+      "35",
+      "70",
+      "560",
+      "-280"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-13",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which one of the following is NOT a power function? (1)",
+    "options": [
+      "f(x)=",
+      "f(x)=3x",
+      "f(x)=",
+      "f(x)="
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-14",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Given the problem: Maximize Z=3x+y subject to: \\nWhich one of the following is the maximum value of Z? (1)",
+    "options": [
+      "2",
+      "5.5",
+      "4",
+      "5.8 f(x) = ax2 g(x) = ax +2 c a c > 0 f g AB +→ CD +→ BC→ CD AC AD BD x + y − 1 = 0 x + y + 1 = 0 x − y − 1 = 0 x − y + 1 = 0 x y3 4 (x − 2y)7 x3 4x−6 7x−1/3 ⎩ ⎨ ⎧x + y ≥ 2 y + 2x ≤ 4 y ≥ 1, x ≥ 0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-15",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Let r1 and r2 be the roots of the quadratic equation . Which one of the following is equal to (1)",
+    "options": [
+      "3/4",
+      "25/16",
+      "3/16",
+      "1/4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-16",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Consider the matrix \\nWhich of the following statements is true about the minor of the entries of A? (1)",
+    "options": [
+      "The cofactor of 3 is 9.",
+      "The cofactor of 4 is -6.",
+      "The minor of 4 is 6.",
+      "The minor of 3 is -9."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-20",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which of the following statements denes a circle? (1)",
+    "options": [
+      "It is the set of points in a plane formed by the intersection of two secants in the plane.",
+      "It is the set of points in a space formed by the intersection of two secants in the space.",
+      "It is the set of points in a space each of which is equidistant from a xed point in the space.",
+      "It is the set of points in a plane each of which is equidistant from a xed point in the plane. 2x +2 3x − 4 = 0 +r 1 2 1 ?r 2 2 1 A = −1 3 1 2 4 1 1 2 5 ∠DAC ΔABC AC = 5cm BC = 4cm f(x)dx =∫ab 0, a = 0 (f(x) +∫ab g(x))dx = f(x)dx +∫ab g(x)dx∫ab f(x)dx =∫a b g(x)dx∫a b (f(x) −∫a b g(x))dx = (g(x) −∫a b f(x))dx"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-22",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which one of the following sets is the domain of the rational function (1)",
+    "options": [
+      "R\\{1}",
+      "R\\{-1,1}",
+      "R\\{-3,1}",
+      "R\\{-1,1,-3}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-23",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which of the following statements is true in borrowing money? (1)",
+    "options": [
+      "The borrower only pays back the principal amount.",
+      "The lender assumes no risk when giving out a loan.",
+      "Borrowing money involves an agreement to repay the principal amount along with accrued interestz",
+      "Collateral is always required for any type of nancial borrowing."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-24",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Let f(x)=2x+1/x–1. Which of the following equations is the equation of the tangent line to the graph of f at (2,f(2))? (1)",
+    "options": [
+      "3x+y=11",
+      "y–3x=–1",
+      "x+3y=17",
+      "3x–y=13"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-28",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Given the set B={ ,{–2,0}}, what is the power set of B? (1)",
+    "options": [
+      "{ ,{–2,0}}",
+      "{ ,{ },{{–2,0}},{ ,{–2,0}}}",
+      "{{ },{{–2,0}}}",
+      "{ ,{–2},{0},{–2,0}} M = ? 1 0 2 2 −1 1 1 3 5 1 2 1 0 −1 3 2 1 5 1 2 0 2 −1 1 1 3 5 2 0 1 1 −1 2 5 3 1 1 0 1 2 −1 3 2 1 5 f(x) = ?x + 2x − 34 2 x + x3 2 144∘ 150∘ 156∘ 162∘ f(x) = x +3 4x g(x) = 3x −3 x2 12x −2 2x + 4 4x −3 x +2 4x 12x −2 x + 4 9x −2 2x + 4 x ∈ R : x −3 x = 0 x ∈ Z : −1 ≤ x ∅ ∅ ∅ ∅ ∅ ∅ ∅ ∅"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-30",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which statement is true about the graphs of the exponential functions f(x)= and g(x)= where a>1? (1)",
+    "options": [
+      "They are reections of each other across the x-axis.",
+      "They are reections of each other across the y-axis.",
+      "They never intersect each other.",
+      "Both functions are monotonically increasing."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-31",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which of the following statements is NOT true about the mean of a given data set? (1)",
+    "options": [
+      "It is highly aected by extreme values (outliers).",
+      "The sum of the deviations of the items from the mean is always zero.",
+      "It must always be one of the actual data values present in the set.",
+      "It uses every value in the data set for its calculation."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-35",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "What is the simplied form of the expression ( ? (1)",
+    "options": [
+      "16",
+      "-16",
+      "8",
+      "-8"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-36",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "In statistical sampling, if a population is divided into homogeneous groups and a random sample is drawn from each group, this method is known as: (1)",
+    "options": [
+      "Simple random sampling",
+      "Cluster sampling",
+      "Stratied sampling",
+      "Systematic sampling"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-38",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "A translation vector maps the origin (0,0) to the point (-2,4). Under this same translation, what is the image of the point (3,1)? (1)",
+    "options": [
+      "(5,-3)",
+      "(1,5)",
+      "(-6,4)",
+      "(-5,3)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-41",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Consider the rational function f(x)= -4/x-2. The domain of f is the set of all real numbers EXCEPT: (1)",
+    "options": [
+      "-2",
+      "2",
+      "0",
+      "The domain is all real numbers."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-44",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Let AA be a 3×3 invertible matrix with determinant |A|=4. What is the determinant of ? (1)",
+    "options": [
+      "1/2",
+      "2",
+      "8",
+      "1/4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-45",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "What is the solution set for the radical equation (1)",
+    "options": [
+      "{1,-4}",
+      "{1,4}",
+      "{-1,4}",
+      "{-1,-4}"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-46",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Given the exponential functions and , which statement describes their monotonicity? (1)",
+    "options": [
+      "Both functions are increasing.",
+      "Both functions are decreasing.",
+      "f(x) is decreasing and g(x) is increasing.",
+      "f(x)is increasing and g(x)is decreasing."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-48",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "In a geometric sequence, the rst term is and the fth term is (assume the common ratio is positive). What is the value of the 13th term ( )? (1)",
+    "options": [
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-49",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "The innite repeating decimal 0.373737... can be expressed as which rational fraction in lowest terms? (1)",
+    "options": [
+      "37/100",
+      "37/99",
+      "37/90",
+      "1/3"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-51",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Three vertices of a parallelogram ABCD are A(0,0), B(5,0), and C(7,4). If AD is parallel to BC, what are the coordinates of vertex D? (1)",
+    "options": [
+      "(2,4)",
+      "(-2,4)",
+      "(12,4)",
+      "(2,-4)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-53",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "In descriptive statistics, the third decile ( ) corresponds to which percentile? (1)",
+    "options": [
+      "3rd percentile",
+      "30th percentile",
+      "33rd percentile",
+      "70th percentile"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-54",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which one of the following statements denes a matrix? (1)",
+    "options": [
+      "A matrix is a rectangular array of numbers.",
+      "A matrix is a vertical array of leers.",
+      "A matrix is a horizontal array of leers.",
+      "A matrix is a circular array of numbers."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-56",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "A farmer having a total capital of Birr 400,000 bought oxen and sheep. An ox costs Birr 60,000 and a sheep Birr 5,000. He sold each ox at Birr 65,000 and each sheep at Birr 6,000. Which one of the following is a representation of the problem in order to maximize his prot, assuming uniform prices where x is the number of oxen and y is the number of sheep? (1)",
+    "options": [
+      "Z(x,y)=6000x+5000y subject to",
+      "Z(x,y)=60000x+5000y subject to",
+      "Z(x,y)=5000x+1000ysubject to",
+      "Z(x,y)=5000x+1000ysubject to g =1 2 g =5 8 g 13 (3f(x) −∫ g(x))dx 3 f(x)dx ⋅∫ g(x)dx∫ 3f(x)dx −∫ g(x)dx∫ 3( f(x)dx −∫ g(x)dx)∫ f(x)dx −∫ 3 g(x)dx∫ α β α + β = 90∘ sin(α) = sin(β) tan(α) = tan(β) sin(α) = cos(β) sec(α) = cos(β) D 3 3x +2 5x − 1/(x + 2)(x + 1)2 +x+22 +x+13 (x+1)21 −x+23 (x+1)23 +x+21 −x+12 (x+1)23 +x+25 (x+1)24 x + y ≤ 35, 12x + y ≤ 80, x ≥ 0, y ≥ 0 x + y ≤ 35, 12x + y ≤ 80, x ≥ 0, y ≥ 0 x + y ≤ 35, 12x + y ≤ 800, x ≥ 0, y ≥ 0 x + y ≤ 35, 12x + y ≤ 80, x ≥ 0, y ≥ 0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Math-2018-57",
+    "subject": "Math",
+    "year": "2018",
+    "questionText": "Which one of the following statements is true about the given numbers and points on the number line? (1)",
+    "options": [
+      "There is a one-to-one correspondence between the set of natural numbers and points on the number line.",
+      "There is a one-to-one correspondence between the set of rational numbers and points on the number line.",
+      "There is a one-to-one correspondence between the set of irrational numbers and points on the number line.",
+      "There is a one-to-one correspondence between the set of real numbers and points on the number line."
+    ],
+    "correctAnswer": "A"
+  }
+]

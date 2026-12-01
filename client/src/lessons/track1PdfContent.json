@@ -1,0 +1,1466 @@
+{
+  "M_T1_2_L1": {
+    "filename": "Track1_Unit1_2_Lesson1_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.2: The Real Number System",
+    "subtitle": "Lesson 1: Natural Numbers and Integers",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Part 1: Natural Numbers, Integers & Euclid’s Division Lemma\n1. Revision on Natural Numbers (ℕ) and Integers (ℤ)\nDEFINITION • SETS OF NATURAL NUMBERS & INTEGERS (P. 29)\nSet: A collection of well-defined, distinct objects.\nNatural Numbers (ℕ): The set of positive counting numbers, expressed as ℕ = {1, 2, 3,\n...}.\nIntegers (ℤ): The set containing all negative whole numbers, zero, and positive whole\nnumbers, expressed as ℤ = {..., -2, -1, 0, 1, 2, 3, ...}.\nSubset Relationship: Every natural number is an integer (ℕ ⊂ ℤ), whereas integers such\nas 0 and -7 are not natural numbers.\nFigure 1.1: Relationship between Natural\nNumbers (ℕ) and Integers (ℤ)\nTEXTBOOK WORKED EXAMPLES • CLASSIFICATION & CLOSURE (PP. 29–30)\nExample 1 (Categorizing Numbers): Categorize each of the following as natural numbers\nand integers: 3, -2, 11, 0, -18, 15, 7.\nIntegers (ℤ): All seven numbers (3, -2, 11, 0, -18, 15, 7) are integers.\nNatural Numbers (ℕ): Only the positive counting numbers 3, 11, 15, and 7 are natural\nnumbers.\nExample 2 (Closure Properties of ℕ): Consider any two natural numbers n1 and n2. Both\ntheir sum (n1 + n2) and their product (n1n2) are always natural numbers. However, n1 − n2 is \nnot always a natural number (for instance, 3 − 5 = -2 ∉ ℕ).\n• \n• \n• \n• \nIntegers (ℤ)\n..., -3, -2, -1, 0\nNatural Numbers (ℕ)\n1, 2, 3, 4, ...\n• \n•",
+      "2. Euclid’s Division Lemma\nTHEOREM 2.1 • EUCLID’S DIVISION LEMMA (P. 30)\nGiven a non-negative integer a and a positive integer b, there exist unique non-negative\nintegers q and r satisfying:\na = b × q + r    with    0 ≤ r < b\na is called the dividend, b is the divisor, q is the quotient, and r is the remainder.\nDivisibility: For two positive integers a and b, we say a is divisible by b if and only if the\nremainder r = 0.\nTEXTBOOK WORKED EXAMPLES • APPLYING THE DIVISION ALGORITHM (P. 31)\nFind the unique quotient q and remainder r for each division:\na. 38 divided by 4: Dividing 38 by 4 gives quotient q = 9 and remainder r = 2, written as \n38 = 4 × 9 + 2.\nb. 5 divided by 14: Since 5 is smaller than the divisor 14, the quotient is 0 and the\nremainder is 5: 5 = 14 × 0 + 5.\nc. 12 divided by 3: Dividing 12 by 3 gives quotient q = 4 and remainder r = 0: 12 = 3 ×\n4 + 0 (so 12 is divisible by 3).\nd. 2,574 divided by 8: Using long division gives quotient q = 321 and remainder r = 6: \n2,574 = 8 × 321 + 6.\nPart 2: Prime Numbers, Divisibility, Prime Factorization, GCF & LCM\n3. Prime Numbers, Composite Numbers & Divisibility Tests\nDEFINITION 2.1 • PRIME AND COMPOSITE NUMBERS (PP. 33–35)\nMultiple & Factor: Given natural numbers h and p, if h = p × q for some natural number\nq, then h is a multiple of p (divisible by p), and p and q are factors (divisors) of h.\nPrime Number: A natural number that has exactly two distinct factors, namely 1 and \nitself (e.g., 2, 3, 5, 7, 11, 13, 17, 19, 23, 53).\nComposite Number: A natural number that has more than two factors (e.g., 4, 6, 8, 9,\n10, 12, 18, 51, 52).\nIMPORTANT NOTES ON PRIMES & FACTORS (P. 35)\n1 is neither prime nor composite because it has only one factor.\n2 is the smallest prime number and the only even prime number.\nAll factors of a natural number are less than or equal to the number itself.\n• \n• \n• \n• \n• \n• \n• \n• \n• \n• \n• \n•",
+      "TEXTBOOK WORKED EXAMPLES • IDENTIFYING PRIMES & COMPOSITES (P. 34)\nExample 1: Is 18 prime or composite? Since 18 = 1 × 18 = 2 × 9 = 3 × 6, its factors are\n{1, 2, 3, 6, 9, 18}. Because 18 has 6 factors (more than two), it is a composite number.\nExample 2: Find prime number(s) strictly between 50 and 55. T esting 51, 52, 53, and 54:\n51 = 3 × 17, 52 = 2 × 26, and 54 = 2 × 27 are all composite. Only 53 = 1 × 53 has two\nfactors, so 53 is prime.\nDivisibility Rules (Without Long Division)\nDivisor Divisibility Test Rule (pp. 35–36) Example Check on2,334\n2 Unit (last) digit is even (0, 2, 4, 6, or 8). Unit digit is 4 → Divisible\n3 Sum of all digits is divisible by 3. 2 + 3 + 3 + 4 = 12 → Divisible\n4 Number formed by the last two digits is divisible by 4. Last two digits = 34 →Not divisible\n5 Unit digit is either 0 or 5. Unit digit is 4 → Notdivisible\n6 Divisible by both 2 and 3. Divisible by 2 & 3 → Divisible\n8 Number formed by the last three digits is divisible by 8. Last three digits = 334 →Not divisible\n9 Sum of all digits is divisible by 9. Digit sum = 12 → Notdivisible\n10 Unit digit is 0. Unit digit is 4 → Notdivisible\n4. Prime Factorization, GCF & LCM\nDEFINITION 2.2 & THEOREM 2.2 • PRIME FACTORIZATION (PP. 37–38)\nPrime Factorization: Expressing a composite number as a product of prime numbers.\nFundamental Theorem of Arithmetic: Every composite number can be expressed\n(factored) as a product of primes, and this factorization is unique (apart from the order in\nwhich the prime factors occur).\n• \n• \n• \n•",
+      "Factor Tree: 72 = 23 × 32\nWORKED EXAMPLES • PRIME FACTORIZATION\nExample 1a: 6 = 2 × 3 (both prime).\nExample 1b: 30 = 2 × 15 = 2 × 3 × 5.\nExample 1c: 72 = 8 × 9 = 2 × 2 × 2 × 3 ×\n3 = 23 × 32.\nExample 2 (456): 456 ÷ 2 = 228 → 228 ÷ 2\n= 114 → 114 ÷ 2 = 57 → 57 ÷ 3 = 19\n(prime). Thus, 456 = 23 × 3 × 19.\nDEFINITIONS 2.3 & 2.4 • GCF AND LCM (PP. 40–44)\nGreatest Common Factor (GCF / HCF): The greatest natural number that is a common\nfactor of two or more given numbers, denoted GCF(a, b). Using prime factorization, take\nthe product of common prime factors with the smallest power.\nLeast Common Multiple (LCM): The smallest natural number that is a multiple of two or\nmore given numbers, denoted LCM(a, b). Using prime factorization, take the product of all\nprime factors appearing with the highest power.\nFundamental Relationship: For any two natural numbers a and b:   GCF(a, b) ×\nLCM(a, b) = a × b.\nFigure 2.1 (p. 40): GCF(36, 56) = 4\nWORKED EXAMPLES • GCF & LCM (PP. 41–44)\nGCF(12, 18, 36): 12 = 22 × 31, 18 = 21 ×\n32, 36 = 22 × 32. Common primes with least\npower give 21 × 31 = 6.\nLCM(6, 10, 16): 6 = 2 × 3, 10 = 2 × 5, 16 =\n24. Highest powers give 24 × 3 × 5 = 240.\nProduct Property: GCF(12, 18) × LCM(12,\n18) = 12 × 18 = 216.\nLESSON 1 PRACTICE CHECK (TEXTBOOK EXERCISES 2.1 – 2.7)\nFind q and r when 987 is divided by 16 using Euclid’s Division Lemma. (Exercise 2.2 Q1e)\nA man has Birr 68 and buys items costing Birr 7 each. If he needs Birr 5 to remain in his\npocket, what is the maximum number of items he can buy? (Exercise 2.2 Q4)\nGiven 74,3x2 is divisible by 8, what are the possible digit values of x? (Exercise 2.4 Q2)\nIn a school, participants in Sport, Mini-media, and Anti-AIDS clubs are 60, 84, and 108\nrespectively. Find the minimum number of rooms required if each room seats the same\nnumber of participants from the same club. (Exercise 2.7 Q4)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1) q = 61, r = 11  |  2) 9 items (68 = 7 × 9 + 5)  |  3) x ∈ {1, 5, 9}  |  4) GCF(60, 84, 108) = 12\nstudents/room → (60 + 84 + 108) ÷ 12 = 21 rooms.\n72\n2 36\n2 18\n2 9 (3×3)\n• \n• \n• \n• \n• \n• \n• \nFactors of 36 Factors of 56\n3, 6, 9,\n12, 18,\n36\n1\n2\n4\n7, 8,\n14, 28,\n56\n• \n• \n• \n1. \n2. \n3. \n4."
+    ]
+  },
+  "M_T1_2_L2": {
+    "filename": "Track1_Unit1_2_Lesson2_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.2: The Real Number System",
+    "subtitle": "Lesson 2: Rational and Irrational Numbers",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Part 1: Rational Numbers (ℚ) & Decimal Representations\n1. Definition of Rational Numbers & Fraction Types\nDEFINITION 2.5 • RATIONAL NUMBERS (ℚ) (PP. 45–46)\nAny number that can be written in the form a / b, where a and b are integers and b ≠ 0, is\ncalled a rational number. The set of rational numbers is denoted by ℚ:\nℚ = { a / b : a, b ∈ ℤ and b ≠ 0 }\nProper Fraction: If 0 ≤ a < b (for positive a, b), then a / b is a proper fraction (e.g., 7/8,\n2/9).\nImproper Fraction: If a ≥ b, then a / b is an improper fraction (e.g., 7/3, and 6 = 6/1).\nMixed Fraction (Mixed Number): Written as c (a/b) where c ∈ ℤ and a/b is proper (e.g.,\n5¼). Convert to improper form via l(m/n) = (l × n + m) / n.\nSimplest (Lowest) Form: a / b is in simplest form when a and b are relatively prime, i.e., \nGCF(a, b) = 1.\nFigure 2.2 (p. 45): Number Hierarchy\nℕ ⊂ ℤ ⊂ ℚ\nTEXTBOOK WORKED EXAMPLES • FRACTIONS\n(PP. 45–46)\nExample 1: Numbers like 3/4, -6, 0, and\n-13/10 are all rational because -6 = -6/1 and\n0 = 0/1. Every natural number and integer is\na rational number.\nExample 2: Categorize 7/8, 2/9, 5¼, 7/3,\nand 6:\n• Proper fractions: 7/8 and 2/9\n• Improper fractions: 7/3 and 6 (since 6 =\n6/1)\n• Mixed fraction: 5¼\nExample 3: Express 3¼ as an improper\nfraction:\n3¼ = (3 × 4 + 1) / 4 = 13/4.\n• \n• \n• \n• \nRational(ℚ)\n-13/10 3/4,0.3 ̄ \nIntegers(ℤ)\n..., -3, -2, -1\nWhole(0)\nNatural\n1,2,3...\n• \n• \n•",
+      "2. Terminating & Repeating Decimals and the Number Line\nDECIMAL FORMS & BAR NOTATION (PP. 47–51)\nTerminating Decimal: When dividing numerator a by denominator b ends with a\nremainder of 0 (e.g., 3/5 = 0.6). Convert to fraction by multiplying numerator and\ndenominator by 10k (where k is the number of decimal places).\nRepeating Decimal: When long division never terminates and a digit or block of digits\nrepeats endlessly. Use bar notation above the repeating block (e.g., 1/3 = 0.333... = 0.3̄;  \n23/99 = 0.232323... = 0.23̅̅).\nTEXTBOOK WORKED EXAMPLES • CONVERTING DECIMALS TO FRACTIONS (PP. 48–51)\nTerminating Decimals (Example 2, p. 48):\na. 7.3 = (7.3 × 10) / 10 = 73/10      b. -0.18 = (-0.18 × 100) / 100 = -18/100 = -9/50.\nPure Repeating Decimals (Example 2, p. 50):\na. Convert 0.5̄: Let d = 0.5̄ ⇒ 10d = 5.5̄. Subtracting d gives 9d = 5 ⇒ d = 5/9.\nb. Convert 2.12̅̅: Let d = 2.12̅̅ ⇒ 100d = 212.12̅̅. Subtracting d gives 99d = 210 ⇒ d =\n210/99 = 70/33.\nMixed Repeating Decimals (Example 3, p. 50–51):\na. Convert 0.12̄: Let d = 0.12̄. Multiply by 100 and 10: 100d = 12.2̄ minus 10d = 1.2̄ ⇒ 90d\n= 11 ⇒ d = 11/90.\nb. Convert 1.216̅̅: Let d = 1.216̅̅. Multiply by 1000 and 10: 1000d = 1216.16̅̅ minus 10d =\n12.16̅̅ ⇒ 990d = 1204 ⇒ d = 602/495.\nFigure 2.3 (p. 49): Locating -5, -5/2 (-2.5), 4/3 (1.3̄), and 3 on\nthe Number Line\n• \n• \n• \n• \n• \n-5 -4 -3 -2 -1 0 1 2 3 4\n-5/2 4/3",
+      "Part 2: Irrational Numbers & Radical Operations\n3. Irrational Numbers & Number Line Construction\nDEFINITION 2.6 • IRRATIONAL NUMBERS (PP. 51–55)\nPerfect Square & Square Root: A perfect square is a product of two equal integers (e.g.,\n1, 4, 9, 16, 25). A square root of x is a number y such that y2 = x; the symbol √ is the \nradical sign.\nIrrational Number: A decimal number that is neither terminating nor repeating\n(cannot be expressed as a/b for a, b ∈ ℤ).\nGeneral Rule: If a is a natural number that is not a perfect square, then √a is an irrational\nnumber (e.g., √2, √3, √5, √7). Other examples include π and non-repeating patterns like \n0.010110111....\nComparing Square Roots: When a > 0 and b > 0, if a < b, then √a < √b.\nTEXTBOOK WORKED EXAMPLES • RATIONAL VS. IRRATIONAL (PP. 52–54)\nSimplifying Square Roots: √4 = 2;   -√9 = -3;   √0.0016 = √(0.04)2 = 0.04 = 1/25.\nClassifying Numbers (p. 54):\n• √25 = 5 (Rational)  |  √0.09 = 0.3 (Rational)  |  22/7 (Rational, fraction form)\n• 0.12345... (Irrational)  |  0.010110111... (Irrational)  |  π (Irrational)\nFigure 2.5 (p. 55): Locating √2 on the Number Line Using\nPythagorean Theorem (12 + 12 = c2)\n• \n• \n• \n• \n• \n• \n-1 0 1 2\nc=√2\n1\n1\n√2",
+      "4. Operations on Irrational Numbers\nRADICAL LAWS & SIMPLIFICATION RULES (PP. 57–60)\nMultiplication Rule: When a > 0 and b > 0, √a × √b = √(ab).\nDivision Rule: When a > 0 and b > 0, √a / √b = √(a / b).\nExtracting & Inserting Factors: When a > 0 and b > 0, √(a2b) = a√b and a√b =\n√(a2b).\nAddition & Subtraction: Simplify radicals into a√b form first, then add or subtract\ncoefficients of like radicals (same radicand).\nNon-Closure of Irrationals: The sum, difference, product, and quotient of two irrational\nnumbers can be rational (e.g., √2 × √2 = 2 ∈ ℚ).\nTEXTBOOK WORKED EXAMPLES • RADICAL ARITHMETIC (PP. 57–60)\nMultiplication & Expansion:\n• √2 × √3 = √(2 × 3) = √6\n• (2 + √2)(1 + √5) = 2(1) + 2(√5) + √2(1) + √2(√5) = 2 + 2√5 + √2 + √10\n• (√5 + √3)2 = (√5)2 + 2√5√3 + (√3)2 = 5 + 2√15 + 3 = 8 + 2√15\nDivision & Radicand Conversion:\n• -√18 / √2 = -√(18 / 2) = -√9 = -3   |   3√2 = √(32 × 2) = √18\nAddition & Subtraction of Radicals:\n• √8 + √2 = √(4 × 2) + √2 = 2√2 + √2 = 3√2\n• √12 − 5√3 = √(4 × 3) − 5√3 = 2√3 − 5√3 = -3√3\n• √72 − √8 = √(36 × 2) − √(4 × 2) = 6√2 − 2√2 = 4√2\nLESSON 2 PRACTICE CHECK (TEXTBOOK EXERCISES 2.8 – 2.16)\nA rope of 5⅓ meters is cut into 4 pieces of equal length. Find the length of each piece.\n(Exercise 2.8 Q5)\nRepresent each repeating decimal in simplest fraction form:   a) 0.716̅̅     b) 1.3212̅̅\n(Exercise 2.10 Q2)\nConvert -3√7 into -√a form. (Exercise 2.15 Q2c)\nSimplify:   a) 5√8 + 6√32     b) √12 − √48 + √(3/4) (Exercise 2.16)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1) 4/3 m (1⅓ m)  |  2a) 709/990   2b) 218/165  |  3) -√63  |  4a) 34√2   4b) (-3√3)/2.\n• \n• \n• \n• \n• \n• \n• \n• \n1. \n2. \n3. \n4."
+    ]
+  },
+  "M_T1_2_L3": {
+    "filename": "Track1_Unit1_2_Lesson3_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.2: The Real Number System",
+    "subtitle": "Lesson 3: Properties and Operations of Real Numbers",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Part 1: The Set of Real Numbers (ℝ), Intervals & Absolute Value\n1. Real Numbers (ℝ) & Order Properties\nDEFINITION 2.7 • SET OF REAL NUMBERS (ℝ) & ORDER LAWS (PP. 61–64)\nReal Numbers (ℝ): A number is a real number if and only if it is either a rational number\nor an irrational number. Mathematically, ℝ = { x : x is a rational number or an\nirrational number }.\nCompleteness of the Number Line: Every point on the number line corresponds to a\nunique real number, and every real number corresponds to a unique point on the number\nline.\nTrichotomy Property: For any two real numbers a and b, exactly one of the following\nholds: a < b, a = b, or a > b.\nTransitive Property of Order: For any real numbers a, b, and c, if a < b and b < c, then \na < c.\nSquaring Property: For any two non-negative real numbers a and b, if a2 < b2, then a <\nb.\nDensity of ℝ: Between any two distinct real numbers a and b, there exist infinitely many\nreal numbers (for instance, their average (a + b) / 2 lies strictly between them).\nFigure 2.7 (p. 62): Real Numbers (ℝ)\nTEXTBOOK WORKED EXAMPLES • COMPARING\nREALS (PP. 63–64)\nComparing √3 / 6 and 2 / 3 (Example 1d):\nSquare both positive numbers:\n(√3 / 6)2 = 3 / 36   and   (2 / 3)2 = 4 / 9 = 16\n/ 36.\nSince 3 / 36 < 16 / 36, it follows that √3 / 6 <\n2 / 3.\nComparing √2 / 3 and 0.34 (Example 1c):\nApproximating √2 / 3 ≈ 0.4714 shows √2 / 3\n> 0.34.\nFinding Reals Between 2 and 4.2\n(Example, p. 64): T ake the midpoint: (2 +\n4.2) / 2 = 3.1. Repeating gives (2 + 3.1)/2 = \n2.55 and (3.1 + 4.2)/2 = 3.65.\n• \n• \n• \n• \n• \n• \nRealNumbers(ℝ)\nIrrationalNumbers(√2,π)\nRationalNumbers(ℚ)\nIntegers(ℤ)\nWholeNumbers\nNaturalNumbers(ℕ)\n• \n• \n•",
+      "2. Real Intervals & Number Line Graphs\nTABLES 2.1 & 2.2 • REAL INTERVAL NOTATION (PP. 65–67)\nA real interval is a connected subset of ℝ containing all real numbers between two endpoints\n(or extending toward ∞ or -∞). Square brackets [ ] (filled circle •) indicate the endpoint is \nincluded; parentheses ( ) (open circle ○) indicate the endpoint is excluded.\nInequality Interval Number Line Representation Description\na < x < b (a, b) Open circles at a and b, shadedbetween Open interval: strictlybetween a and b\na ≤ x < b [a, b) Filled circle at a, open circle at b Half-open: includes a,excludes b\na < x ≤ b (a, b] Open circle at a, filled circle at b Half-open: excludes a,includes b\na ≤ x ≤ b [a, b] Filled circles at both a and b Closed interval: includesboth a and b\nx > a  /  x ≥ a (a, ∞) / [a, ∞) Ray extending right from a (open/ filled) Unbounded to the right\nx < a  /  x ≤ a (-∞, a) / (-∞, a] Ray extending left from a (open /filled) Unbounded to the left\nFigure 2.8(b) (p. 67): Graph of [-2, 3/2) — Filled Circle at -2\n(Included), Open Circle at 3/2 (Excluded)\n3. Absolute Value of a Real Number\nDEFINITION 2.8 • ABSOLUTE VALUE & DISTANCE (PP. 68–69)\nThe absolute value of a real number x, denoted by |x|, represents its non-negative distance\nfrom 0 on the number line:\n|x| = x   if x ≥ 0,      and      |x| = -x   if x < 0\nDistance Formula: The distance between any two real numbers a and b on the number\nline is |a − b| = |b − a|.\n-3 -2 -1 0 1 2 3\n[-2,3/2)\n•",
+      "TEXTBOOK WORKED EXAMPLES • EVALUATING ABSOLUTE VALUES (P. 68)\na. |4| = 4 (since 4 ≥ 0)   |   b. |-2| = -(-2) = 2   |   c. |1/2| = 1/2   |   d. |-0.4| = 0.4   |   e.\n|-√2| = √2.\nf. Evaluate |2 − √8|: Since √8 = 2√2 ≈ 2.828 > 2, the expression inside is negative (2 −\n√8 < 0). Therefore, |2 − √8| = -(2 − √8) = √8 − 2.\nPart 2: Exponents, Field Properties, Accuracy, Scientific Notation &\nRationalization\n4. Laws of Exponents, Radicals & Field Properties of ℝ\nDEFINITIONS 2.9–2.13 • EXPONENTS & PRINCIPAL N TH ROOTS (PP. 70–76)\nZero & Negative Exponents: For any real number a ≠ 0 and positive integer n:   a0 = 1\n and  a-n = 1 / an.\nPrincipal nth Root (n√b): If an = b, a is an nth root of b. For n > 1, n√b is the positive nth\nroot when b > 0, the negative nth root when b < 0 and n is odd, and 0 when b = 0. Here n\nis the index and b is the radicand.\nRational Exponents: b1/n = n√b  and  bm/n = (n√b)m = n√(bm).\nLaws of Exponents:   (1) an × am = an+m  |  (2) an / am = an-m (a ≠ 0)  |  (3) (an)m =\nanm  |  (4) (ab)n = anbn  |  (5) (a/b)n = an / bn (b ≠ 0).\nLike Radicals: Radicals with the same index and same radicand (e.g., 2√5 and -4√5) can\nbe combined by adding/subtracting their coefficients.\nTEXTBOOK WORKED EXAMPLES • EXPONENT & RADICAL SIMPLIFICATION (PP. 72–76)\nPrincipal Roots: √0.01 = 0.1;   4√81 = 3;   5√(-100,000) = -10;   1 / 4√10 = 10-1/4.\nApplying Exponent Laws:\n• 71/2 × 73/2 = 7(1/2 + 3/2) = 72 = 49   |   (25 × 9)1/2 = 251/2 × 91/2 = 5 × 3 = 15.\n• (8 / 27)1/3 = (23)1/3 / (33)1/3 = 2 / 3   |   (8 + 3√27)1/3 = (8 + 3)1/3 = 3√11.\nCombining Radicals: 2√18 − √2 + √8 = 2(3√2) − √2 + 2√2 = (6 − 1 + 2)√2 = 7√2.\n• \n• \n• \n• \n• \n• \n• \n• \n• \n•",
+      "Basic Properties of Addition & Multiplication in ℝ (pp. 77–80)\nProperty Addition in ℝ (for all a, b, c ∈ℝ) Multiplication in ℝ (for all a, b, c∈ ℝ)\nClosure a + b ∈ ℝ a × b ∈ ℝ\nCommutative a + b = b + a ab = ba\nAssociative (a + b) + c = a + (b + c) (ab)c = a(bc)\nIdentity Element 0 is additive identity: a + 0 = 0 + a= a 1 is multiplicative identity: a × 1 = 1× a = a\nInverse Element Additive inverse (opposite) is -a: a+ (-a) = 0 For a ≠ 0, reciprocal is 1/a: a × (1/a)= 1\nDistributive Law Multiplication distributes over addition:   a(b + c) = ab + ac  and  (b +c)a = ba + ca\nRATIONAL & IRRATIONAL COMBINATION RULES (P. 77)\nThe sum and difference of a rational number and an irrational number is always irrational\n(e.g., π + 2, √2 − 1).\nThe product and quotient of a non-zero rational number and an irrational number is \nalways irrational (e.g., √5 / 2).\n5. Limits of Accuracy & Scientific Notation\nDEFINITIONS 2.14 & 2.15 • BOUNDS OF ACCURACY & STANDARD FORM (PP. 81–92)\nDecimal Places (d.p.) & Significant Figures (s.f.): Round up if the next digit is 5 or\ngreater. For significant figures, start counting from the first non-zero digit on the left\n(e.g., 0.0062 = 0.006 to 1 s.f.;   0.3041 = 0.30 to 2 s.f.).\nLower & Upper Bounds: Identify the place value of the degree of accuracy and divide it\nby 2. Subtract this half-unit to get the Lower Bound and add it to get the Upper Bound:   \nLower Bound ≤ x < Upper Bound.\nOperations on Bounds:\n• Sum (a + b): Lower = Lower(a) + Lower(b);   Upper = Upper(a) + Upper(b).\n• Product (a × b, positive): Lower = Lower(a) × Lower(b);   Upper = Upper(a) × Upper(b).\n• Difference (a − b): Lower = Lower(a) − Upper(b);   Upper = Upper(a) − Lower(b).\nScientific (Standard) Notation: Expressed as a × 10n where 1 ≤ a < 10 and n ∈ ℤ.\nMoving the decimal left gives n > 0; moving right gives n < 0.\n• \n• \n• \n• \n• \n•",
+      "Bounds Example (pp. 88–89): Area\nRange\nWORKED EXAMPLES • BOUNDS & SCIENTIFIC\nNOTATION\nTree Weight (p. 86): 872 kg to nearest kg\n(half-unit = 0.5 kg) ⇒ 871.5 ≤ wt < 872.5.\n1 d.p. Number (p. 87): 10.7 to 1 d.p. (half-\nunit = 0.05) ⇒ 10.65 ≤ x < 10.75.\nFarmland Area (pp. 88–89): l = 12 m, w =\n6 m ⇒ Min Area = 11.5 × 5.5 = 63.25 m2;\nMax Area = 12.5 × 6.5 = 81.25 m2.\nScientific Notation (pp. 91–92):\n1,856,700,000 = 1.8567 × 109;  \n0.000000314 = 3.14 × 10-7.\n6. Rationalizing Denominators & Real-World Applications\nTABLE 2.3 • RATIONALIZING FACTORS (PP. 93–95)\nRationalizing the denominator removes radical expressions from the denominator by\nmultiplying numerator and denominator by a rationalizing factor equivalent to 1:\nMonomial Radical: For 1 / √a, multiply by √a / √a. For 1 / 3√a, multiply by 3√(a2) / \n3√(a2).\nBinomial Radical (Conjugates): Use the difference of squares (x − y)(x + y) = x2 − y2:\n• For 1 / (√a − √b), multiply by (√a + √b) / (√a + √b).\n• For 1 / (a + √b), multiply by (a − √b) / (a − √b).\nTEXTBOOK WORKED EXAMPLES • RATIONALIZATION & APPLICATIONS (PP. 93–97)\nMonomial Rationalization:   2 / √3 = (2 / √3) × (√3 / √3) = (2√3) / 3;    1 / 3√2 = (1 / \n3√2) × (3√4 / 3√4) = 3√4 / 2.\nBinomial Rationalization:   3 / (√5 − √3) = [3(√5 + √3)] / [(√5)2 − (√3)2] = 3(√5 + √3) /\n2.\nTrinomial Denominator (Example c, p. 95): Group terms first: 1 / [(√3 − √2) + 1].\nMultiply by [(√3 − √2) − 1] to get (√3 − √2 − 1) / [2(2 − √6)], then multiply by (2 + √6) / (2\n+ √6) to obtain (√2 − √6 − 2) / -4.\nApplication 1 (Division Lemma, p. 95–96): 530 flower pots arranged in rows of 21 →\n530 = 21 × 25 + 5 → 25 completed rows and 5 pots left over.\nApplication 2 (GCF Tiling, pp. 96–97): Covering a 50 cm by 20 cm whiteboard with the\nlargest possible equal natural-number squares → GCF(50, 20) = 10 cm side length.\nl=12m[11.5,12.5)\nw=6m\nMinArea=63.25m²\nMaxArea=81.25m²\n5.5 ≤ w < 6.5 (nearest meter)\n• \n• \n• \n• \n• \n• \n• \n• \n• \n• \n•",
+      "LESSON 3 PRACTICE CHECK (TEXTBOOK EXERCISES 2.19 – 2.32)\nFind the distance between -49 and -100 on the number line. (Exercise 2.20 Q2c)\nSimplify:   a) (5-1)3 × 55/4 × √25 × (3√125)3     b) (5.0 × 105) ÷ (2 × 10-2) in scientific\nnotation.\nCalculate the upper and lower bounds for the area of a football field measuring 102.6 m by\n49.5 m (both correct to 1 d.p.). (Exercise 2.28 Q3)\nRationalize the denominator:   a) 3 / (2 + √5)     b) (1 + √2) / (√3 − 1). (Exercise 2.31)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1) |-49 − (-100)| = 51  |  2a) 5-3 + 5/4 + 1 + 3 = 59/4   2b) 2.5 × 107  |  3) Lower: 102.55 × 49.45\n= 5071.0975 m2, Upper: 102.65 × 49.55 = 5086.3075 m2  |  4a) 3(√5 − 2)   4b) (1 + √2)(√3 + 1) / 2.\n1. \n2. \n3. \n4."
+    ]
+  },
+  "M_T1_2_Q1": {
+    "filename": "Track1_Unit1_2_Quiz1_2_Textbook.pdf",
+    "kind": "quiz",
+    "heading": "Unit 1.2: The Real Number System",
+    "subtitle": "Quiz 1.2 (Textbook Assessment)",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Source: Grade 9 Mathematics Student Textbook — Unit 2 Exercises (2.1 – 2.32) & Review Exercise\n(pp. 102–104)\nInstructions: Select the single best option (A, B, C, or D) for each question. Check the Answer Key\n& Step-by-Step Explanations on the final page only after completing all 12 questions."
+    ],
+    "questions": [
+      {
+        "id": "question-1",
+        "exercise": "Review Exercise Q20",
+        "question": "According to the division algorithm, what should be the values of q and r respectively so that 736 = 12q + r?",
+        "options": [
+          "60 and -4",
+          "54 and 8",
+          "60 and 4",
+          "61 and 4"
+        ],
+        "correctAnswer": "D",
+        "answerText": "61 and 4",
+        "explanation": "Dividing 736 by 12 gives 12 × 61 = 732 with remainder 736 − 732 = 4. Since 0 ≤ 4 < 12, q = 61 and r = 4."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Review Exercise Q2",
+        "question": "A four-digit number has the form ‘a4b2’. If it is divisible by 3, which of the following is a possible value of a + b?",
+        "options": [
+          "4",
+          "6",
+          "7",
+          "10"
+        ],
+        "correctAnswer": "B",
+        "answerText": "6",
+        "explanation": "A number is divisible by 3 if the sum of its digits is divisible by 3: a + 4 + b + 2 = (a + b) + 6. Since 6 is already divisible by 3, a + b must be a multiple of 3 (0, 3, 6, 9, ...), so 6 is valid."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Review Exercise Q6",
+        "question": "The GCF of two numbers is 9 and the LCM of these two numbers is 54. If one of the numbers is 27, what is the other number?",
+        "options": [
+          "6",
+          "12",
+          "18",
+          "24"
+        ],
+        "correctAnswer": "C",
+        "answerText": "18",
+        "explanation": "Using the identity GCF(a, b) × LCM(a, b) = a × b: 9 × 54 = 27 × b ⇒ 486 = 27b ⇒ b = 18."
+      },
+      {
+        "id": "question-4",
+        "exercise": "Review Exercise Q8b",
+        "question": "Express the repeating decimal 2.12̅̅ as a fraction in simplest form.",
+        "options": [
+          "212 / 99",
+          "70 / 33",
+          "210 / 100",
+          "106 / 45"
+        ],
+        "correctAnswer": "B",
+        "answerText": "70 / 33",
+        "explanation": "Let d = 2.12̅̅. Then 100d = 212.12̅̅. Subtracting d gives 99d = 210 ⇒ d = 210 / 99. Dividing numerator and denominator by 3 yields 70 / 33."
+      },
+      {
+        "id": "question-5",
+        "exercise": "Review Exercise Q19",
+        "question": "On the number line, which one of the following real numbers is found farthest from the origin?",
+        "options": [
+          "√1.44",
+          "-√3",
+          "√5 / 7",
+          "-√0.0001"
+        ],
+        "correctAnswer": "B",
+        "answerText": "-√3",
+        "explanation": "Distance from the origin is |x|: |√1.44| = 1.2, |-√3| = √3 ≈ 1.732, |√5 / 7| ≈ 0.319, and |- √0.0001| = 0.01. Thus, -√3 is farthest from 0."
+      },
+      {
+        "id": "question-6",
+        "exercise": "Review Exercise Q21",
+        "question": "Suppose x is a rational number and y is an irrational number. Which one of the following is necessarily true?",
+        "options": [
+          "xy is rational.",
+          "x / y is an irrational number.",
+          "y / x is a real number (for x ≠ 0).",
+          "xy is irrational for any x."
+        ],
+        "correctAnswer": "C",
+        "answerText": "y / x is a real number (for x ≠ 0).",
+        "explanation": "If x = 0, then xy = 0 and x/y = 0 (both rational), eliminating A, B, and D. For any non-zero rational x and irrational y, their quotient y / x is guaranteed to be a real number."
+      },
+      {
+        "id": "question-7",
+        "exercise": "Review Exercise Q22",
+        "question": "Which one of the following statements is true about the set of real numbers ℝ?",
+        "options": [
+          "Every real number has a multiplicative inverse.",
+          "Subtraction is associative over ℝ.",
+          "-a is the additive inverse of a for every a ∈ ℝ.",
+          "Division is commutative over ℝ."
+        ],
+        "correctAnswer": "C",
+        "answerText": "-a is the additive inverse of a for every a ∈ ℝ.",
+        "explanation": "Zero has no multiplicative inverse (A is false), and neither subtraction nor division is associative or commutative (B and D are false). Every real number a has additive inverse -a since a + (-a) = 0."
+      },
+      {
+        "id": "question-8",
+        "exercise": "Review Exercise Q16a",
+        "question": "Simplify the radical expression: 7√2 + √8 − √18.",
+        "options": [
+          "5√2",
+          "6√2",
+          "12√2",
+          "6"
+        ],
+        "correctAnswer": "B",
+        "answerText": "6√2",
+        "explanation": "Simplify each radical to like radicals: √8 = 2√2 and √18 = 3√2. Combining coefficients gives (7 + 2 − 3)√2 = 6√2."
+      },
+      {
+        "id": "question-9",
+        "exercise": "Review Exercise Q15",
+        "question": "Given (√2 + √3) / (4 + √3) = a√2 + b√3 + c√6 + d, find the value of a + d.",
+        "options": [
+          "1 / 13",
+          "3 / 13",
+          "4 / 13",
+          "7 / 13"
+        ],
+        "correctAnswer": "A",
+        "answerText": "1 / 13",
+        "explanation": "Multiply numerator and denominator by the conjugate (4 − √3): [(√2 + √3)(4 − √3)] / (16 − 3) = (4√2 − √6 + 4√3 − 3) / 13. Thus a = 4/13 and d = -3/13, giving a + d = 1 / 13."
+      },
+      {
+        "id": "question-10",
+        "exercise": "Review Exercise Q17c",
+        "question": "The number 2.0 is correct to one decimal place. Using x as the number, express the range in which x lies as an inequality.",
+        "options": [
+          "1.5 ≤ x < 2.5",
+          "1.95 ≤ x < 2.05",
+          "1.995 ≤ x < 2.005",
+          "1.9 ≤ x < 2.1"
+        ],
+        "correctAnswer": "B",
+        "answerText": "1.95 ≤ x < 2.05",
+        "explanation": "For 1 decimal place (unit = 0.1), divide 0.1 by 2 to get 0.05. Subtracting and adding 0.05 gives 1.95 ≤ x < 2.05."
+      },
+      {
+        "id": "question-11",
+        "exercise": "Review Exercise Q18c",
+        "question": "Express the number 154.6 × 105 in scientific notation.",
+        "options": [
+          "1.546 × 103",
+          "15.46 × 106",
+          "1.546 × 107",
+          "1.546 × 108"
+        ],
+        "correctAnswer": "C",
+        "answerText": "1.546 × 107",
+        "explanation": "Rewrite 154.6 in standard form as 1.546 × 102, then multiply by 105: 1.546 × 102+5 = 1.546 × 107."
+      },
+      {
+        "id": "question-12",
+        "exercise": "Review Exercise Q24",
+        "question": "There are 14 girls and 21 boys in a school who must be divided into teams with an equal number of boys and girls in each team. What is the greatest number of teams the director can make if every student is in a team?",
+        "options": [
+          "3 teams",
+          "5 teams",
+          "7 teams",
+          "14 teams"
+        ],
+        "correctAnswer": "C",
+        "answerText": "7 teams",
+        "explanation": "The greatest number of equal teams is GCF(14, 21) = 7 teams (each team having 2 girls and 3 boys)."
+      }
+    ],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "D",
+        "answerText": "Dividing 736 by 12 gives 12 × 61 = 732 with remainder 736 − 732 = 4. Since 0 ≤ 4 < 12, q =",
+        "explanation": "61 and r = 4."
+      },
+      "2": {
+        "correctAnswer": "B",
+        "answerText": "A number is divisible by 3 if the sum of its digits is divisible by 3: a + 4 + b + 2 = (a + b) + 6.",
+        "explanation": "Since 6 is already divisible by 3, a + b must be a multiple of 3 (0, 3, 6, 9, ...), so 6 is valid."
+      },
+      "3": {
+        "correctAnswer": "C",
+        "answerText": "Using the identity GCF(a, b) × LCM(a, b) = a × b: 9 × 54 = 27 × b ⇒ 486 = 27b ⇒ b = 18.",
+        "explanation": ""
+      },
+      "4": {
+        "correctAnswer": "B",
+        "answerText": "Let d = 2.12̅̅. Then 100d = 212.12̅̅. Subtracting d gives 99d = 210 ⇒ d = 210 / 99. Dividing",
+        "explanation": "numerator and denominator by 3 yields 70 / 33."
+      },
+      "5": {
+        "correctAnswer": "B",
+        "answerText": "Distance from the origin is |x|: |√1.44| = 1.2, |-√3| = √3 ≈ 1.732, |√5 / 7| ≈ 0.319, and |-",
+        "explanation": "√0.0001| = 0.01. Thus, -√3 is farthest from 0."
+      },
+      "6": {
+        "correctAnswer": "C",
+        "answerText": "If x = 0, then xy = 0 and x/y = 0 (both rational), eliminating A, B, and D. For any non-zero",
+        "explanation": "rational x and irrational y, their quotient y / x is guaranteed to be a real number."
+      },
+      "7": {
+        "correctAnswer": "C",
+        "answerText": "Zero has no multiplicative inverse (A is false), and neither subtraction nor division is associative",
+        "explanation": "or commutative (B and D are false). Every real number a has additive inverse -a since a + (-a) = 0."
+      },
+      "8": {
+        "correctAnswer": "B",
+        "answerText": "Simplify each radical to like radicals: √8 = 2√2 and √18 = 3√2. Combining coefficients gives (7",
+        "explanation": "+ 2 − 3)√2 = 6√2."
+      },
+      "9": {
+        "correctAnswer": "A",
+        "answerText": "Multiply numerator and denominator by the conjugate (4 − √3): [(√2 + √3)(4 − √3)] / (16 − 3)",
+        "explanation": "= (4√2 − √6 + 4√3 − 3) / 13. Thus a = 4/13 and d = -3/13, giving a + d = 1 / 13."
+      },
+      "10": {
+        "correctAnswer": "B",
+        "answerText": "For 1 decimal place (unit = 0.1), divide 0.1 by 2 to get 0.05. Subtracting and adding 0.05",
+        "explanation": "gives 1.95 ≤ x < 2.05."
+      },
+      "11": {
+        "correctAnswer": "C",
+        "answerText": "Rewrite 154.6 in standard form as 1.546 × 102, then multiply by 105: 1.546 × 102+5 = 1.546",
+        "explanation": "× 107."
+      },
+      "12": {
+        "correctAnswer": "C",
+        "answerText": "The greatest number of equal teams is GCF(14, 21) = 7 teams (each team having 2 girls and",
+        "explanation": "3 boys)."
+      }
+    },
+    "inlineAnswers": []
+  },
+  "M_T1_3_L1": {
+    "filename": "Track1_Unit1_3_Lesson1_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.3: Linear & Non-Linear Equations",
+    "subtitle": "Lesson 1: Linear Equations in One Variable",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Part 1: Concept & Standard Form of Linear Equations\n1. Equations & Standard Form (ax + b = 0)\nAn equation is a mathematical statement asserting that two algebraic expressions have equal\nvalue (like a balanced weighing scale). Whatever operation is performed on one side of the equal\nsign must also be performed on the other side to keep the equation balanced.\nDEFINITION 3.1 • LINEAR EQUATION IN ONE VARIABLE (P. 107)\nDefinition: When an equation in one variable has the highest exponent of the variable\nequal to 1, it is called a linear equation in one variable.\nStandard Form: ax + b = 0, where x is the variable, a and b are real coefficients, and a\n≠ 0.\nUnique Solution: Every standard linear equation ax + b = 0 (with a ≠ 0) has exactly one\nsolution:   x = -b / a.\nFigure 3.0 (p. 106): Balance Scale Model of an\nEquation (LHS = RHS)\nACTIVITY 3.1 CHECK • IDENTIFYING LINEAR EQUATIONS IN ONE VARIABLE (P. 106)\nLinear Equations in One Variable: 10x = 20,   22x − 11 = 0,   4x + 9 = -11,   7x = 0,  \n2a + 3 = 4,   3(n + 5) = 2(-6 − n) − 2n (each has one variable with exponent 1).\nNot Linear Equations in One Variable: x2 + x = 2 (degree 2, quadratic);   x + 2y = 1\nand y = x (two variables);   4y + 5 − 18 (algebraic expression, no equal sign).\n• \n• \n• \n3x+4 10=\n• \n•",
+      "Part 2: Step-by-Step Solving Procedure & Geometric Applications\n2. 4-Step Procedure for Solving Linear Equations\n4-STEP SOLUTION STRATEGY (P. 107)\nClear Fractions: Multiply every term on both sides by the Least Common Multiple (LCM) of\nall denominators, if any fractions are present.\nSimplify Both Sides: Expand parentheses using the distributive property and combine\nlike terms on each side.\nIsolate the Variable: Use addition/subtraction properties to collect variable terms on one\nside and constants on the other, then divide by the variable’s coefficient.\nVerify Your Answer: Substitute the solution back into the original equation to confirm\nthat Left-Hand Side (LHS) = Right-Hand Side (RHS).\nTEXTBOOK WORKED EXAMPLES • SOLVING LINEAR EQUATIONS (PP. 107–108)\nExample 1a: Solve x + 2 = 0.\nAdd -2 to both sides: x + 2 + (-2) = 0 + (-2) ⇒ x = -2.\nExample 1b: Solve 3x + 4 = 10.\nSubtract 4 from both sides: 3x = 6 ⇒ divide by 3: x = 6 / 3 ⇒ x = 2.\nExample 2 (Clearing Fractions): Solve (5/4)x + 1/2 = 2x − 1/2.\n• Step 1 (LCM = 4): Multiply both sides by 4:   4[(5/4)x + 1/2] = 4[2x − 1/2] ⇒ 5x + 2 = 8x\n− 2.\n• Step 2 & 3 (Isolate x): Subtract 8x from both sides: -3x + 2 = -2 ⇒ subtract 2: -3x = -4 ⇒ \nx = 4/3.\n• Step 4 (Verify): LHS = (5/4)(4/3) + 1/2 = 5/3 + 1/2 = 13/6;   RHS = 2(4/3) − 1/2 = 8/3 −\n1/2 = 13/6. Since LHS = RHS, x = 4/3 is verified.\n3. Geometric & Number Word Problems\nFigure 3.1 (p. 108): Isosceles\nTriangle\nTEXTBOOK WORKED EXAMPLE 3 • ISOSCELES\nTRIANGLE (PP. 108–109)\nProblem: The length of each leg of an isosceles\ntriangle is 6 cm more than its base length. If the\nperimeter is 54 cm, find the side lengths.\nSolution: Let base = a cm, so each leg is b = a + 6\ncm. Perimeter = sum of all three sides:\na + 2(a + 6) = 54 ⇒ 3a + 12 = 54 ⇒ 3a = 42 ⇒ a\n= 14 cm.\nEach leg is b = 14 + 6 = 20 cm. Thus, the sides are \n14 cm, 20 cm, and 20 cm.\n1. \n2. \n3. \n4. \n• \n• \n• \nb=a+6 b=a+6\nBase=a",
+      "LESSON 1 PRACTICE CHECK (TEXTBOOK EXERCISE 3.1)\nSolve for the variable:   a) 5x − 8 = 2x − 2     b) 10(x + 10) − 7 = 13     c) 7(y − 2) + 21 =\n(2y)(3) (Exercise 3.1 Q1)\nVerify whether x = -3 is a solution of the linear equation 10x + 7 = 13 − 5x. (Exercise 3.1\nQ2)\nIf the sum of two consecutive integers is 67, find the two numbers. (Exercise 3.1 Q3)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1a) x = 2   1b) x = -8   1c) y = -7  |  2) LHS = -23, RHS = 28 ⇒ No, x = -3 is not a solution  |  3) n\n+ (n + 1) = 67 ⇒ 33 and 34.\n1. \n2. \n3."
+    ]
+  },
+  "M_T1_3_L2": {
+    "filename": "Track1_Unit1_3_Lesson2_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.3: Linear & Non-Linear Equations",
+    "subtitle": "Lesson 2: Systems of Linear Equations in T wo",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Variables\nPart 1: Systems of Linear Equations & Algebraic Methods\n1. Definition & Solving Using Tables\nDEFINITION 3.2 • LINEAR SYSTEM IN TWO VARIABLES (PP. 109–111)\nLinear Equation in Two Variables: An equation of the form ax + by = c, where a, b, c\nare constants and a ≠ 0, b ≠ 0. Its graph is a straight line with infinitely many points.\nSystem of Linear Equations: T wo or more linear equations considered simultaneously:   \n{ a1x + b1y = c1 ;   a2x + b2y = c2 }.\nSolution: Any ordered pair (x, y) that satisfies every equation in the system\nsimultaneously.\nTEXTBOOK WORKED EXAMPLE 1 • SOLVING USING TABLES (PP. 110–111)\nSolve the system { 2x + y = 15 ;   3x − y = 5 } by rewriting each equation in terms of y:   y\n= -2x + 15 and y = 3x − 5.\nx 0 1 2 3 4 5 6\ny = -2x + 15 15 13 11 9 7 5 3\ny = 3x − 5 -5 -2 1 4 7 10 13\nBoth equations share the ordered pair (4, 7), so x = 4, y = 7 is the solution.\n2. Substitution & Elimination (Addition) Methods\nSUBSTITUTION METHOD (P. 112)\nSolve one equation for one variable in\nterms of the other (e.g., y = mx + b).\nSubstitute that expression into the other\nequation and solve for the remaining\nvariable.\nBack-substitute to find the first variable\nand check in both equations.\nADDITION / ELIMINATION METHOD (P.\n114)\nAlign both equations in standard form ax +\nby = c.\nMultiply one or both equations by non-zero\nconstants so one variable has opposite\ncoefficients.\nAdd the equations to eliminate that\nvariable, solve, and back-substitute.\n• \n• \n• \n1. \n2. \n3. \n1. \n2. \n3.",
+      "TEXTBOOK WORKED EXAMPLES • SUBSTITUTION & ELIMINATION (PP. 112–117)\nSubstitution Example (p. 112–113): Solve { -x + y = -5 ;   2x − 5y = 1 }.\nFrom equation 1, y = x − 5. Substitute into equation 2: 2x − 5(x − 5) = 1 ⇒ -3x + 25 = 1 ⇒\n-3x = -24 ⇒ x = 8. Then y = 8 − 5 = 3. Solution: (8, 3).\nElimination Example 1 (p. 116): Solve { 3x + 4y = 2 ;   x − 2y = 4 }.\nMultiply the second equation by -3 to get -3x + 6y = -12. Adding to 3x + 4y = 2 eliminates\nx: 10y = -10 ⇒ y = -1. Back-substituting gives x − 2(-1) = 4 ⇒ x = 2. Solution: (2, -1).\nElimination Example 2 (p. 117): Solve { 2x + 3y = -2 ;   5x + 2y = 17 }.\nMultiply equation 1 by 2 (4x + 6y = -4) and equation 2 by -3 (-15x − 6y = -51). Adding\ngives -11x = -55 ⇒ x = 5. Substituting back gives 2(5) + 3y = -2 ⇒ 3y = -12 ⇒ y = -4.\nSolution: (5, -4).\nPart 2: Graphical Method & Classification of Linear Systems\n3. Graphical Solution & Number of Solutions\nCLASSIFYING 2×2 LINEAR SYSTEMS (PP. 121, 147)\nFor the system a1x + b1y = c1 and a2x + b2y = c2, graphing both lines reveals three\npossible cases:\n1. One Unique Solution (Independent System): Different slopes (a1/a2 ≠ b1/b2). The\ntwo lines intersect at exactly one point (x, y).\n2. No Solution (Inconsistent System): Equal slopes, different y-intercepts (a1/a2 = b1/\nb2 ≠ c1/c2). The lines are parallel and never intersect.\n3. Infinitely Many Solutions (Dependent System): Equal slopes and equal y-intercepts\n(a1/a2 = b1/b2 = c1/c2). The two equations represent the exact same coinciding line.\nFigure 3.4 (p. 122): Intersecting Lines (1 Solution), Parallel Lines\n(0 Solutions), Coinciding Lines (∞ Solutions)\n• \n• \n• \n• \n• \n• \na) One Solution b) No Solution c) Infinite Solutions",
+      "TEXTBOOK WORKED EXAMPLES • GRAPHICAL CLASSIFICATION (PP. 119–121)\nExample 1 (Intersecting): { 2x + y = -8 ;   x = y − 1 } ⇒ y = -2x − 8 and y = x + 1\nintersect at (-3, -2).\nExample 2 (Parallel / Inconsistent): { 2x − y = -1 ;   4x − 2y = -8 } ⇒ y = 2x + 1 and y\n= 2x + 4 have the same slope (m = 2) but different y-intercepts (1 ≠ 4) ⇒ No solution.\nExample 3 (Coinciding / Dependent): { 3x + y = 6 ;   6x + 2y = 12 } ⇒ Both simplify to\ny = -3x + 6 ⇒ Infinitely many solutions.\nLESSON 2 PRACTICE CHECK (TEXTBOOK EXERCISES 3.3 – 3.7)\nSolve by substitution:   { x/3 + y/6 = 3 ;   x/2 − y/4 = 1 }. (Exercise 3.3 Q1i)\nSolve by elimination:   { 2x + 3y = 5 ;   3x + 5y = 7 }. (Exercise 3.5 Q1c)\nFind the value(s) of k so that { x − y = 3 ;   2x − 2y = k } has:   i) infinitely many solutions   \nii) no solution    iii) a unique solution. (Exercise 3.7 Q3)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1) (5, 8)  |  2) (4, -1)  |  3i) k = 6   3ii) k ≠ 6   3iii) Impossible for any k (slopes are always equal).\n• \n• \n• \n1. \n2. \n3."
+    ]
+  },
+  "M_T1_3_L3": {
+    "filename": "Track1_Unit1_3_Lesson3_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.3: Linear & Non-Linear Equations",
+    "subtitle": "Lesson 3: Solving Non-Linear Equations",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Part 1: Equations Involving Absolute Value & Quadratic Equations\n1. Equations Involving Absolute Value\nPROPERTIES OF ABSOLUTE VALUE EQUATIONS (PP. 123–126)\nGeometric Meaning: If Q is a point on a number line with coordinate q, its distance from\nthe origin 0 is |q| (always non-negative: |p| ≥ 0 and |p| = |-p|).\nSplitting Rule: For any non-negative real number p ≥ 0,   |x| = p  ⇔  x = p  or  x = -p.\nZero Case & Negative Case: If |expression| = 0, then expression = 0 (one solution). If |\nexpression| = negative number (e.g., |x| = -1), there is no solution.\nFigure 3.5 (pp. 123–124): Solutions of |x| = 5 at Equal\nDistance (5 Units) from Origin\nTEXTBOOK WORKED EXAMPLES • ABSOLUTE VALUE EQUATIONS (PP. 125–126)\nExample 2: Solve |x + 7| = 14.\nSplit into two equations:   x + 7 = 14 ⇒ x = 7   or   x + 7 = -14 ⇒ x = -21.\nExample 3 (Isolate First): Solve 2|2x − 1| − 1 = 5.\nAdd 1 and divide by 2:   2|2x − 1| = 6 ⇒ |2x − 1| = 3.\nSplit:   2x − 1 = 3 ⇒ x = 2   or   -(2x − 1) = 3 ⇒ 2x − 1 = -3 ⇒ x = -1.\n• \n• \n• \n-5 0 5\n|-5|=5units |5|=5units\n• \n•",
+      "2. Quadratic Equations (ax2 + bx + c = 0)\nDEFINITION 3.3 • STANDARD QUADRATIC FORM & THREE METHODS (PP. 127–133)\nStandard Form: ax2 + bx + c = 0 where a, b, c ∈ ℝ and a ≠ 0 (a = leading coefficient, b\n= middle coefficient, c = constant term).\nMethod 1 — Factorization (Zero-Product Property, ab = 0 ⇔ a = 0 or b = 0): Move\nall terms to one side, factor into linear factors, and set each factor equal to 0.\nMethod 2 — Completing the Square: Rewrite ax2 + bx + c = 0 as (x + b / 2a)2 + (4ac\n− b2) / 4a2 = 0 by adding and subtracting (b / 2a)2.\nMethod 3 — Quadratic Formula: x = [ -b ± √(b2 − 4ac) ] / (2a).\nTEXTBOOK WORKED EXAMPLES • THREE QUADRATIC METHODS (PP. 128–132)\nFactorization (p. 128–129):\n• x2 + 3x = 0 ⇒ x(x + 3) = 0 ⇒ x = 0 or x = -3.\n• x2 − 6x − 16 = 0 ⇒ (x − 8)(x + 2) = 0 ⇒ x = 8 or x = -2.\n• 4x2 + 4x + 1 = 0 ⇒ (2x + 1)2 = 0 ⇒ x = -1/2 (single repeated root).\nCompleting the Square (p. 130–131): Solve x2 + 6x + 4 = 0.\nHalf of 6 is 3, and 32 = 9:   (x2 + 6x + 9) + 4 − 9 = 0 ⇒ (x + 3)2 = 5 ⇒ x + 3 = ±√5 ⇒ x =\n-3 ± √5.\nQuadratic Formula (p. 132): Solve x2 − 6x + 3 = 0 (a = 1, b = -6, c = 3).\nx = [ 6 ± √((-6)2 − 4(1)(3)) ] / 2(1) = (6 ± √24) / 2 = (6 ± 2√6) / 2 = 3 ± √6.\n3. The Discriminant (D) & Vieta’s Root-Coefficient Relations\nDISCRIMINANT & SUM / PRODUCT OF ROOTS (PP. 133–136)\nDiscriminant (D = b2 − 4ac): Determines the nature of the roots of ax2 + bx + c = 0:\n• D > 0: T wo distinct real roots.\n• D = 0: Exactly one real root (two real and equal roots).\n• D < 0: No real roots.\nSum & Product of Roots: If r1 and r2 are the roots of ax2 + bx + c = 0, then:\nr1 + r2 = -b / a      and      r1 · r2 = c / a.\n• \n• \n• \n• \n• \n• \n• \n• \n•",
+      "TEXTBOOK WORKED EXAMPLES • DISCRIMINANT & VIETA’S FORMULAS (PP. 133–136)\nDiscriminant Check: For x2 + 2x + 2 = 0, D = 22 − 4(1)(2) = -4 < 0 ⇒ No real roots.\nFor x2 + 18x + 81 = 0, D = 182 − 4(1)(81) = 0 ⇒ One real root (x = -9).\nFinding Coefficients (Example 1, p. 135): In ax2 + 6x + c = 0, if r1 + r2 = -6/5 and r1r2\n= 1/5, then -6/a = -6/5 ⇒ a = 5, and c/5 = 1/5 ⇒ c = 1 (5x2 + 6x + 1 = 0).\nRoot Difference (Example 2, p. 135–136): For x2 − 13x + k = 0, if r1 − r2 = 7,\ncombining with r1 + r2 = 13 gives r1 = 10, r2 = 3 ⇒ k = r1r2 = 30.\nPart 2: Equations Involving Exponents and Radicals\n4. Exponential & Rational-Exponent Equations\nEXPONENTIAL EQUALITY & POWER PRINCIPLES (PP. 137–140)\nOne-to-One Exponential Property: For any base a > 0 (a ≠ 1),   ax = ay  ⇔  x = y.\nRewrite both sides with a common prime base, then equate exponents.\nEven vs. Odd Powers (xn = k): If n is even (k ≥ 0), x = ±n√k; if n is odd, x = n√k.\nRational Exponents: T o solve (expression)m/n = k, isolate the power term and raise both\nsides to the reciprocal exponent n/m (always check for extraneous signs when m is even).\nTEXTBOOK WORKED EXAMPLES • EXPONENTIAL EQUATIONS (PP. 137–140)\nCommon Base (Examples 1 & 2):\n• 3x = 1 / 27 ⇒ 3x = 3-3 ⇒ x = -3   |   8x = 16 ⇒ 23x = 24 ⇒ 3x = 4 ⇒ x = 4/3.\n• 9x+4 = 27 ⇒ 32(x+4) = 33 ⇒ 2x + 8 = 3 ⇒ x = -5/2.\nFractional Exponents (Examples 1 & 2, p. 139–140):\n• (x2 + 6x)1/4 = 2 ⇒ raise to 4th power: x2 + 6x = 16 ⇒ (x + 8)(x − 2) = 0 ⇒ x = -8 or x =\n2 (both verify).\n• 5y2/3 + 3 = 23 ⇒ 5y2/3 = 20 ⇒ y2/3 = 4 ⇒ cube both sides: y2 = 64 ⇒ y = ±8.\n• \n• \n• \n• \n• \n• \n• \n•",
+      "5. Equations Involving Radicals\nDEFINITION 3.4 • RADICAL EQUATIONS & DOMAIN RESTRICTIONS (PP. 140–142)\nRadical equations contain variables inside the radicand (e.g., √(3x + 18) = x). Because\nsquaring both sides can introduce extraneous roots, always follow these steps:\nSpecify the Domain: Require every even-index radicand ≥ 0 and the isolated radical’s\nother side ≥ 0.\nIsolate & Square: Isolate one radical on one side and square both sides (repeat if a\nsecond radical remains).\nSolve & Check: Solve the resulting polynomial equation and reject any root outside the\ndomain or failing LHS = RHS.\nTEXTBOOK WORKED EXAMPLES • SOLVING RADICAL EQUATIONS (PP. 141–142)\nExample 1: Solve √(15 − 2x) = x.\nDomain: 15 − 2x ≥ 0 and x ≥ 0 ⇒ 0 ≤ x ≤ 15/2. Square both sides: 15 − 2x = x2 ⇒ (x − 3)\n(x + 5) = 0 ⇒ x = 3 or x = -5. Since -5 is outside [0, 15/2], the only solution is x = 3.\nExample 2: Solve √(x + 3) = 3x − 1.\nDomain: x + 3 ≥ 0 and 3x − 1 ≥ 0 ⇒ x ≥ 1/3. Squaring: x + 3 = 9x2 − 6x + 1 ⇒ (x − 1)(9x\n+ 2) = 0 ⇒ x = 1 or x = -2/9. Only x = 1 satisfies x ≥ 1/3.\nExample 3 (Two Radicals): Solve √(2x + 3) + √(x − 2) = 4.\nDomain: x ≥ 2 and √(x − 2) ≤ 4. Isolate √(2x + 3) = 4 − √(x − 2) and square twice: x − 11\n= -8√(x − 2) ⇒ x2 − 86x + 249 = 0 ⇒ (x − 3)(x − 83) = 0. Checking both shows only x = 3\nis valid (for x = 83, √169 + √81 = 13 + 9 = 22 ≠ 4).\nLESSON 3 PRACTICE CHECK (TEXTBOOK EXERCISES 3.9 – 3.18)\nSolve:   a) 3|5 + 3x| + 1 = 7     b) 4 − 6|4 + 8x| = -116 (Exercise 3.9 Q2j, k)\nSolve by quadratic formula:   2x2 − 3x − 1 = 0 (Exercise 3.13 Q1c)\nSolve:   a) 252x-1 = 1253x+4     b) (x + 5)3/2 = 8     c) √(3x − 2) = x (Exercises 3.17 & 3.18)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1a) x = -1 or x = -7/3   1b) x = 2 or x = -3  |  2) x = (3 ± √17) / 4  |  3a) x = -14/5   3b) x = -1  \n3c) x = 1 or x = 2.\n1. \n2. \n3. \n• \n• \n• \n1. \n2. \n3."
+    ]
+  },
+  "M_T1_3_L4": {
+    "filename": "Track1_Unit1_3_Lesson4_Upgraded.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.3: Linear & Non-Linear Equations",
+    "subtitle": "Lesson 4: Applications of Equations",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Part 1: Applications of Systems of Linear Equations\n1. Translating Real-World Problems into Linear Systems\n4-STEP WORD PROBLEM MODELING STRATEGY\nDefine Variables: Assign clear letters (such as c and a, or p and b) to the two unknown\nquantities.\nForm Two Equations: Translate the two independent conditions (e.g., total quantity and\ntotal cost/revenue) into two linear equations.\nSolve the System: Use substitution or elimination to find the values of both variables.\nInterpret & Verify: Check that the answers make practical sense and satisfy all wording\nin the original problem.\nTEXTBOOK WORKED EXAMPLES • COST, TICKET & DIGIT PROBLEMS (PP. 118, 143–144)\nExample 1 — Stationery Prices (p. 118): Three pens and two books cost Birr 118, and\none pen and two books cost Birr 106. Find the cost of one pen (p) and one book (b).\nSystem: { 3p + 2b = 118 ;   p + 2b = 106 }. Subtracting the second equation from the first\ngives 2p = 12 ⇒ p = Birr 6. Substituting back: 6 + 2b = 106 ⇒ 2b = 100 ⇒ b = Birr 50.\nExample 2 — Circus Gate Revenue (pp. 143–144): Circus tickets cost Birr 25.00 for\nchildren (c) and Birr 50.00 for adults (a). T otal attendance is 2,000 and total revenue is Birr\n70,000.\nSystem: { c + a = 2,000 ;   25c + 50a = 70,000 }.\nSubstitute a = 2,000 − c into the revenue equation: 25c + 50(2,000 − c) = 70,000 ⇒ -25c\n+ 100,000 = 70,000 ⇒ -25c = -30,000 ⇒ c = 1,200 children, and a = 2,000 − 1,200 = \n800 adults.\nExample 3 — Two-Digit Number Problem (Exercise 3.6 Q5, p. 118): In a two-digit\nnumber (10t + u), the sum of digits is 13 (t + u = 13), and twice the tens digit exceeds the\nunits digit by 2 (2t − u = 2). Adding both equations gives 3t = 15 ⇒ t = 5, u = 8 ⇒ the\nnumber is 58.\n1. \n2. \n3. \n4. \n• \n• \n•",
+      "Part 2: Applications of Quadratic Equations (Projectile Motion &\nGeometry)\n2. Modeling Vertical Motion & Area Problems\nQUADRATIC MOTION MODELS & PHYSICAL DOMAIN (PP. 145–146)\nFree-Fall Height Model: An object dropped from height h0 has height h = h0 − 16t2\nafter t seconds.\nLaunched Projectile Model: A projectile launched upward with initial velocity v0 from\nheight h0 follows h = -16t2 + v0t + h0.\nGround Impact & Positive Time: The object hits the ground when h = 0. Because time\nis a measurable physical quantity, always reject negative roots and retain only t > 0.\nExample 2 (p. 145): Rocket\nTrajectory\nTEXTBOOK WORKED EXAMPLES • MOTION\nMODELS (PP. 145–146)\nExample 1 (Dropped Object): Given h = 600\n− 16t2, find t when h = 200 m.\nSolving for t > 0: 16t2 = 600 − h ⇒ t = √(600 −\nh) / 4.\nAt h = 200: t = √(600 − 200) / 4 = √400 / 4 =\n20 / 4 = 5 seconds.\nExample 2 (Launched Rocket): Given h =\n-16t2 + 48t + 64, find how long the rocket is in\nthe air (set h = 0):\n0 = -16t2 + 48t + 64 ⇒ 0 = -16(t2 − 3t − 4) =\n-16(t + 1)(t − 4).\nRejecting t = -1 (< 0), the rocket hits the\nground after 4 seconds.\nLESSON 4 PRACTICE CHECK (TEXTBOOK EXERCISES 3.19, 3.20 & REVIEW)\nFootball match tickets cost Birr 50.00 for children and Birr 75.00 for adults. If 25,000 people\nattended and total gate revenue was Birr 1,375,000, how many children and adults bought\ntickets? (Exercise 3.19 Q1)\nA ball is shot into the air with height modeled by h = -16t2 + 32t + 48. How long does it\ntake for the ball to hit the ground? (Exercise 3.20)\nWe want to fence a rectangular field whose length is three times its width using 100 meters\nof fencing material. Find the dimensions of the field. (Review Exercise Q43)"
+    ],
+    "questions": [],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {},
+    "inlineAnswers": [
+      "1) 20,000 children and 5,000 adults  |  2) -16(t − 3)(t + 1) = 0 ⇒ 3 seconds  |  3) 2(3w + w)\n= 100 ⇒ width = 12.5 m, length = 37.5 m.\n• \n• \n• \n64m\nt=4s(h=0)\nh=-16t²+48t+64\n• \n• \n1. \n2. \n3."
+    ]
+  },
+  "M_T1_3_Q1": {
+    "filename": "Track1_Unit1_3_Quiz1_3_Textbook.pdf",
+    "kind": "quiz",
+    "heading": "Unit 1.3: Linear & Non-Linear Equations",
+    "subtitle": "Quiz 1.3 (Textbook Assessment)",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Source: Grade 9 Mathematics Student Textbook — Unit 3 Exercises (3.1 – 3.20) & Review Exercise\n(pp. 148–150)\nInstructions: Select the single best option (A, B, C, or D) for each question. Check the Answer Key\n& Step-by-Step Explanations on the final page only after completing all 12 questions."
+    ],
+    "questions": [
+      {
+        "id": "question-1",
+        "exercise": "Review Exercise Q2",
+        "question": "Which of the following is the solution of the linear equation x + 2 = -x − 4?",
+        "options": [
+          "x = 3",
+          "x = -3",
+          "x = -10",
+          "x = -1/2"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x = -3",
+        "explanation": "Add x and subtract 2 on both sides: x + x = -4 − 2 ⇒ 2x = -6 ⇒ x = -3."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Review Exercise Q3",
+        "question": "Which of the following is the solution of the equation -2x + 2 = x + 4 − 3x?",
+        "options": [
+          "x = 1",
+          "x = 0",
+          "x = -1",
+          "No solution"
+        ],
+        "correctAnswer": "D",
+        "answerText": "No solution",
+        "explanation": "Simplifying the RHS gives -2x + 2 = -2x + 4. Adding 2x to both sides produces the false statement 2 = 4, so there is No solution."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Review Exercise Q45",
+        "question": "Which of the following is the solution for the system of linear equations { 3x + y = 11 ;   y = x + 2 }?",
+        "options": [
+          "x = 3, y = 2",
+          "x = 3, y = 5",
+          "x = 9/4, y = 17/4",
+          "x = 17/4, y = 9/4"
+        ],
+        "correctAnswer": "C",
+        "answerText": "x = 9/4, y = 17/4",
+        "explanation": "Substitute y = x + 2 into 3x + y = 11: 3x + (x + 2) = 11 ⇒ 4x = 9 ⇒ x = 9/4, and y = 9/4 + 2 = 17/4."
+      },
+      {
+        "id": "question-4",
+        "exercise": "Review Exercise Q6",
+        "question": "Classify the system of linear equations { 3x + 9y = -6 ;   -4x − 12y = 8 }.",
+        "options": [
+          "Independent system with unique solution (0, -2/3)",
+          "Inconsistent system with no solution",
+          "Dependent system with infinitely many solutions",
+          "Independent system with unique solution (-2, 0)"
+        ],
+        "correctAnswer": "C",
+        "answerText": "Dependent system with infinitely many solutions",
+        "explanation": "Compare coefficient ratios: a1/a2 = 3/(-4) = -3/4, b1/b2 = 9/(-12) = -3/4, and c1/c2 = -6/8 = -3/4. Because all three ratios are equal, the lines coincide (dependent system with infinitely many\nsolutions)."
+      },
+      {
+        "id": "question-5",
+        "exercise": "Review Exercise Q47",
+        "question": "What is the solution set of the absolute value equation |-2x + 8| = 12?",
+        "options": [
+          "x = 2, x = 10",
+          "x = -2, x = 10",
+          "x = 2, x = -10",
+          "x = -2, x = -10"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x = -2, x = 10",
+        "explanation": "Split |-2x + 8| = 12 into -2x + 8 = 12 (⇒ -2x = 4 ⇒ x = -2) or -2x + 8 = -12 (⇒ -2x = -20 ⇒ x = 10)."
+      },
+      {
+        "id": "question-6",
+        "exercise": "Review Exercise Q46",
+        "question": "What is the solution for the quadratic equation x2 + 10x = -25?",
+        "options": [
+          "x = 10",
+          "x = -5",
+          "x = -10",
+          "x = 5"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x = -5",
+        "explanation": "Rewrite as x2 + 10x + 25 = 0 ⇒ (x + 5)2 = 0 ⇒ x = -5."
+      },
+      {
+        "id": "question-7",
+        "exercise": "Review Exercise Q27",
+        "question": "Solve the quadratic equation 2x2 − 7x − 1 = 0 using the quadratic formula.",
+        "options": [
+          "x = (7 ± √57) / 4",
+          "x = (-7 ± √57) / 4",
+          "x = (7 ± √41) / 4",
+          "x = (7 ± √57) / 2"
+        ],
+        "correctAnswer": "A",
+        "answerText": "x = (7 ± √57) / 4",
+        "explanation": "Using a = 2, b = -7, c = -1 in the quadratic formula: x = [7 ± √((-7)2 − 4(2)(-1))] / (2 × 2) = (7 ± √57) / 4."
+      },
+      {
+        "id": "question-8",
+        "exercise": "Review Exercise Q31",
+        "question": "Solve the exponential equation 64 · 43x = 16 for x.",
+        "options": [
+          "x = 1/3",
+          "x = -1/3",
+          "x = -2/3",
+          "x = 2/3"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x = -1/3",
+        "explanation": "Express all terms in base 4: 43 · 43x = 42 ⇒ 43 + 3x = 42 ⇒ 3 + 3x = 2 ⇒ 3x = -1 ⇒ x = -1/3."
+      },
+      {
+        "id": "question-9",
+        "exercise": "Review Exercise Q34",
+        "question": "Solve the rational-exponent equation (x − 4)2/3 = 25.",
+        "options": [
+          "x = 129 only",
+          "x = 129 or x = -121",
+          "x = 29 or x = -21",
+          "x = 629 or x = -621"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x = 129 or x = -121",
+        "explanation": "Cube both sides: (x − 4)2 = 253 = 15,625. T aking square roots gives x − 4 = ±125 ⇒ x = 4 + 125 = 129 or x = 4 − 125 = -121."
+      },
+      {
+        "id": "question-10",
+        "exercise": "Review Exercise Q37",
+        "question": "Find the solution set of the radical equation √(3x + 18) = x.",
+        "options": [
+          "{ 6, -3 }",
+          "{ -3 }",
+          "{ 6 }",
+          "∅ (No solution)"
+        ],
+        "correctAnswer": "C",
+        "answerText": "{ 6 }",
+        "explanation": "Domain requires x ≥ 0. Squaring both sides gives 3x + 18 = x2 ⇒ x2 − 3x − 18 = 0 ⇒ (x − 6) (x + 3) = 0 ⇒ x = 6 or x = -3. Rejecting x = -3 (< 0) leaves { 6 }."
+      },
+      {
+        "id": "question-11",
+        "exercise": "Review Exercise Q44",
+        "question": "Three coffees and two macchiatos cost a total of Birr 17, while two coffees and four macchiatos cost a total of Birr 18. What is the price of a single coffee and a single macchiato, respectively?",
+        "options": [
+          "Birr 3.50 and Birr 3.25",
+          "Birr 4.00 and Birr 2.50",
+          "Birr 3.00 and Birr 4.00",
+          "Birr 4.50 and Birr 1.75"
+        ],
+        "correctAnswer": "B",
+        "answerText": "Birr 4.00 and Birr 2.50",
+        "explanation": "Solve { 3c + 2m = 17 ; 2c + 4m = 18 }. Multiply the first equation by 2 (6c + 4m = 34) and subtract the second: 4c = 16 ⇒ c = Birr 4.00, and 2(4) + 4m = 18 ⇒ m = Birr 2.50."
+      },
+      {
+        "id": "question-12",
+        "exercise": "Review Exercise Q50",
+        "question": "A quadratic equation with rational coefficients has one root equal to 1 / (2 + √5). Which equation has this root?",
+        "options": [
+          "x2 + 4x − 1 = 0",
+          "x2 − 4x − 1 = 0",
+          "x2 + 4x + 1 = 0",
+          "x2 − 4x + 1 = 0"
+        ],
+        "correctAnswer": "A",
+        "answerText": "x2 + 4x − 1 = 0",
+        "explanation": "Rationalize the given root: 1 / (2 + √5) = (2 − √5) / (4 − 5) = -2 + √5. Its conjugate root is -2 − √5. Sum of roots = -4 (-b/a) and product of roots = (-2)2 − (√5)2 = -1 (c/a), giving x2 + 4x − 1 = 0."
+      }
+    ],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "B",
+        "answerText": "Add x and subtract 2 on both sides: x + x = -4 − 2 ⇒ 2x = -6 ⇒ x = -3.",
+        "explanation": ""
+      },
+      "2": {
+        "correctAnswer": "D",
+        "answerText": "Simplifying the RHS gives -2x + 2 = -2x + 4. Adding 2x to both sides produces the false",
+        "explanation": "statement 2 = 4, so there is No solution."
+      },
+      "3": {
+        "correctAnswer": "C",
+        "answerText": "Substitute y = x + 2 into 3x + y = 11: 3x + (x + 2) = 11 ⇒ 4x = 9 ⇒ x = 9/4, and y = 9/4 + 2",
+        "explanation": "= 17/4."
+      },
+      "4": {
+        "correctAnswer": "C",
+        "answerText": "Compare coefficient ratios: a1/a2 = 3/(-4) = -3/4, b1/b2 = 9/(-12) = -3/4, and c1/c2 = -6/8 =",
+        "explanation": "-3/4. Because all three ratios are equal, the lines coincide (dependent system with infinitely many\nsolutions)."
+      },
+      "5": {
+        "correctAnswer": "B",
+        "answerText": "Split |-2x + 8| = 12 into -2x + 8 = 12 (⇒ -2x = 4 ⇒ x = -2) or -2x + 8 = -12 (⇒ -2x = -20 ⇒ x =",
+        "explanation": "10)."
+      },
+      "6": {
+        "correctAnswer": "B",
+        "answerText": "Rewrite as x2 + 10x + 25 = 0 ⇒ (x + 5)2 = 0 ⇒ x = -5.",
+        "explanation": ""
+      },
+      "7": {
+        "correctAnswer": "A",
+        "answerText": "Using a = 2, b = -7, c = -1 in the quadratic formula: x = [7 ± √((-7)2 − 4(2)(-1))] / (2 × 2) = (7",
+        "explanation": "± √57) / 4."
+      },
+      "8": {
+        "correctAnswer": "B",
+        "answerText": "Express all terms in base 4: 43 · 43x = 42 ⇒ 43 + 3x = 42 ⇒ 3 + 3x = 2 ⇒ 3x = -1 ⇒ x = -1/3.",
+        "explanation": ""
+      },
+      "9": {
+        "correctAnswer": "B",
+        "answerText": "Cube both sides: (x − 4)2 = 253 = 15,625. T aking square roots gives x − 4 = ±125 ⇒ x = 4 +",
+        "explanation": "125 = 129 or x = 4 − 125 = -121."
+      },
+      "10": {
+        "correctAnswer": "C",
+        "answerText": "Domain requires x ≥ 0. Squaring both sides gives 3x + 18 = x2 ⇒ x2 − 3x − 18 = 0 ⇒ (x − 6)",
+        "explanation": "(x + 3) = 0 ⇒ x = 6 or x = -3. Rejecting x = -3 (< 0) leaves { 6 }."
+      },
+      "11": {
+        "correctAnswer": "B",
+        "answerText": "Solve { 3c + 2m = 17 ; 2c + 4m = 18 }. Multiply the first equation by 2 (6c + 4m = 34) and",
+        "explanation": "subtract the second: 4c = 16 ⇒ c = Birr 4.00, and 2(4) + 4m = 18 ⇒ m = Birr 2.50."
+      },
+      "12": {
+        "correctAnswer": "A",
+        "answerText": "Rationalize the given root: 1 / (2 + √5) = (2 − √5) / (4 − 5) = -2 + √5. Its conjugate root is -2",
+        "explanation": "− √5. Sum of roots = -4 (-b/a) and product of roots = (-2)2 − (√5)2 = -1 (c/a), giving x2 + 4x − 1 = 0."
+      }
+    },
+    "inlineAnswers": []
+  },
+  "M_T1_4_L1": {
+    "filename": "Track1_Unit1.4_Lesson1_Linear_Inequalities.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.4: Inequalities",
+    "subtitle": "Lesson 1: Linear Inequalities in One and Two Variables",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Aligned with Ethiopian Grade 9 Mathematics Curriculum (Unit 4, Sections 4.1 & 4.2)\nPart 1: Linear Inequalities in One Variable & Interval Notation\nAn algebraic inequality is a mathematical sentence that compares two expressions using one of the four\ninequality symbols: < (less than), ≤ (less than or equal to), > (greater than), or ≥ (greater than or equal to).\nPROPERTIES OF INEQUALITIES\nFor any real numbers a, b, c, and m:\nAddition & Subtraction: If a > b, then a + c > b + c and a − c > b − c (sign stays the same).\nPositive Multiplication & Division: If a > b and m > 0, then ma > mb and a/m > b/m (sign stays the\nsame).\nNegative Multiplication & Division: If a > b and m < 0, then ma < mb and a/m < b/m (the\ninequality sign reverses).\nInterval Notation & Number Line Representation\nSolutions to linear inequalities in one variable are continuous sets of real numbers that can be written\nconcisely using interval notation and graphed on a number line.\nInterval Type IntervalNotation Set-Builder Form Number Line Endpoint\nClosed Interval [a, b] {x ∈ ℝ | a ≤ x ≤ b} Filled-in (closed) dots at a and b\nOpen Interval (a, b) {x ∈ ℝ | a < x < b} Open (unfilled) dots at a and b\nHalf-Open\nIntervals [a, b) or (a, b] {x | a ≤ x < b} or {x | a <x ≤ b} Closed dot on bracket side, open dot onparenthesis side\nUnbounded\nRays\n(−∞, a) or [b,\n∞) {x | x < a} or {x | x ≥ b} Arrow extending left (−∞) or right (+∞)\nKEY RULE FOR INFINITY SYMBOLS\nAlways use parentheses ( or ) next to −∞ and ∞, because infinity is a direction rather than an included\nreal number endpoint. \n• \n• \n•",
+      "WORKED EXAMPLE 1: SOLVING A FRACTIONAL LINEAR INEQUALITY\nProblem: Solve −(2/3)x + 1/2 ≤ 5/6, write the solution in interval notation, and graph it on a number\nline.\nStep-by-Step Solution:\nMultiply every term by the least common denominator (6) to clear fractions: 6(−(2/3)x + 1/2) ≤\n6(5/6) ⇒ −4x + 3 ≤ 5.\nSubtract 3 from both sides: −4x ≤ 2.\nDivide both sides by −4 and reverse the inequality sign: x ≥ −1/2.\nInterval Notation: [−1/2, ∞) (closed dot at −0.5 shading to the right).\nNumber line graph for x ≥ -1/2, interval [-1/2, ∞)\nPart 2: Systems of Linear Inequalities in Two Variables\nA linear inequality in two variables (such as ax + by < c) divides the coordinate plane into two half-planes\nseparated by a boundary line.\n4-STEP GRAPHICAL PROCEDURE\nDraw the Boundary Line: Replace the inequality sign with = and graph the line.\nChoose Line Style: Use a solid line for ≤ or ≥ (points on the line are solutions). Use a dashed line\nfor < or > (points on the line are excluded).\nTest a Point: Pick a point not on the line—usually (0, 0)—and substitute it into the inequality. If true,\nshade the half-plane containing the test point; if false, shade the opposite side.\nFind the System Overlap: For a system of inequalities, the solution set is the common shaded\nregion (intersection) where all inequalities hold true simultaneously.\nWORKED EXAMPLE 2: SOLVING A SYSTEM OF TWO LINEAR INEQUALITIES\nProblem: Solve the system graphically: y < 2x + 5 and y > −x.\nInequality 1 (y < 2x + 5): Draw the boundary line y = 2x + 5 as a dashed line. Testing (0, 0)\ngives 0 < 5 (True), so shade the region below the line.\nInequality 2 (y > −x): Draw the boundary line y = −x as a dashed line. Testing (1, 1) gives 1 >\n−1 (True), so shade the region above the line.\nCommon Region: The overlapping shaded wedge to the right of their intersection point (−5/3,\n5/3) contains all ordered pairs (x, y) that satisfy both inequalities.\n1. \n2. \n3. \n4. \n-4\n-3\n-2\n-1\n0\n1\n2\n3\n4\n1. \n2. \n3. \n4. \n• \n• \n•",
+      "Figure 1.4.1: Graphical solution of the system y < 2x + 5 and y > -x (dashed boundary lines indicate strict inequalities).\n-6\n-4\n-2\n2\n4\n6\n-4\n-2\n2\n4\nx\ny\ny=2x+5\ny=-x\nSolutionRegion\n(y < 2x + 5 and y > -x)"
+    ],
+    "questions": [],
+    "practiceIntro": "Practice Check: Lesson 1 Mastery Questions\nSelect the best answer for each question. Verify your work using the step-by-step Answer Key on the final\npage.",
+    "practiceQuestions": [
+      {
+        "id": "question-1",
+        "exercise": "Textbook Exercise 4.2 #2k",
+        "question": "What is the solution set of the linear inequality (x + 2)/5 ≥ (2x)/3 in interval notation?",
+        "options": [
+          "[6/7, ∞)",
+          "(−∞, 6/7]",
+          "(−∞, −6/7]",
+          "(6/7, ∞)"
+        ],
+        "correctAnswer": "B",
+        "answerText": "(−∞, 6/7]",
+        "explanation": "Step 1: Multiply both sides of (x + 2)/5 ≥ (2x)/3 by 15 (the LCM of 5 and 3): 3(x + 2) ≥ 5(2x).\nStep 2: Expand and simplify: 3x + 6 ≥ 10x ⇒ 6 ≥ 7x ⇒ x ≤ 6/7.\nStep 3: Since x is less than or equal to 6/7, the interval extends from −∞ up to 6/7 inclusive: (−∞, 6/7]."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Textbook Exercise 4.1.2 #1b",
+        "question": "A number line shows a closed (filled) dot at 2, a red segment extending to the right, and an open dot at 7. Which interval represents this graph?",
+        "options": [
+          "(2, 7]",
+          "(2, 7)",
+          "[2, 7]",
+          "[2, 7)"
+        ],
+        "correctAnswer": "D",
+        "answerText": "[2, 7)",
+        "explanation": "Step 1: A closed (filled) dot at 2 means 2 is included in the solution set, represented by a square bracket [2.\nStep 2: An open dot at 7 means 7 is excluded from the solution set, represented by a parenthesis 7).\nStep 3: Combining both endpoints gives the half-open interval [2, 7)."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Textbook Activity 4.2 #3",
+        "question": "A boundary line passes through (−2, 0) and (0, 2) with a solid line, and the region above the line (containing (−3, 3)) is shaded. Which inequality does this graph represent?",
+        "options": [
+          "−x + y ≤ 2",
+          "x − y ≥ 2",
+          "−x + y ≥ 2",
+          "x + y ≥ 2"
+        ],
+        "correctAnswer": "C",
+        "answerText": "−x + y ≥ 2",
+        "explanation": "Step 1: Find the boundary line equation through (−2, 0) and (0, 2). Slope m = (2 − 0)/(0 − (−2)) = 1\nand y-intercept b = 2, giving y = x + 2, or −x + y = 2.\nStep 2: Because the line is solid, use ≤ or ≥. Test the shaded point (−3, 3): −(−3) + 3 = 6 ≥ 2 (True). Thus,\nthe inequality is −x + y ≥ 2."
+      },
+      {
+        "id": "question-4",
+        "exercise": "Textbook Review Exercise #10",
+        "question": "Which ordered pair is a solution to the system of inequalities x − 2y > −1 and 3x − y < −3?",
+        "options": [
+          "(2, 1)",
+          "(−2, 1)",
+          "(2, −1)",
+          "(−2, −1)"
+        ],
+        "correctAnswer": "D",
+        "answerText": "(−2, −1)",
+        "explanation": "Step 1: Substitute (−2, −1) into the first inequality: −2 − 2(−1) = −2 + 2 = 0 > −1 (True).\nStep 2: Substitute (−2, −1) into the second inequality: 3(−2) − (−1) = −6 + 1 = −5 < −3 (True).\nStep 3: Both inequalities are satisfied only by (−2, −1). (Note: (−2, 1) fails the first inequality because −2 − 2 =\n−4 is not greater than −1.)"
+      }
+    ],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "B",
+        "answerText": "(−∞, 6/7]",
+        "explanation": "Step 1: Multiply both sides of (x + 2)/5 ≥ (2x)/3 by 15 (the LCM of 5 and 3): 3(x + 2) ≥ 5(2x).\nStep 2: Expand and simplify: 3x + 6 ≥ 10x ⇒ 6 ≥ 7x ⇒ x ≤ 6/7.\nStep 3: Since x is less than or equal to 6/7, the interval extends from −∞ up to 6/7 inclusive: (−∞, 6/7]."
+      },
+      "2": {
+        "correctAnswer": "D",
+        "answerText": "[2, 7)",
+        "explanation": "Step 1: A closed (filled) dot at 2 means 2 is included in the solution set, represented by a square bracket [2.\nStep 2: An open dot at 7 means 7 is excluded from the solution set, represented by a parenthesis 7).\nStep 3: Combining both endpoints gives the half-open interval [2, 7)."
+      },
+      "3": {
+        "correctAnswer": "C",
+        "answerText": "−x + y ≥ 2",
+        "explanation": "Step 1: Find the boundary line equation through (−2, 0) and (0, 2). Slope m = (2 − 0)/(0 − (−2)) = 1\nand y-intercept b = 2, giving y = x + 2, or −x + y = 2.\nStep 2: Because the line is solid, use ≤ or ≥. Test the shaded point (−3, 3): −(−3) + 3 = 6 ≥ 2 (True). Thus,\nthe inequality is −x + y ≥ 2."
+      },
+      "4": {
+        "correctAnswer": "D",
+        "answerText": "(−2, −1)",
+        "explanation": "Step 1: Substitute (−2, −1) into the first inequality: −2 − 2(−1) = −2 + 2 = 0 > −1 (True).\nStep 2: Substitute (−2, −1) into the second inequality: 3(−2) − (−1) = −6 + 1 = −5 < −3 (True).\nStep 3: Both inequalities are satisfied only by (−2, −1). (Note: (−2, 1) fails the first inequality because −2 − 2 =\n−4 is not greater than −1.) \nKALAB Academy • Track 1: Foundations, Numbers & Algebra • Page 5 of 5"
+      }
+    },
+    "inlineAnswers": []
+  },
+  "M_T1_4_L2": {
+    "filename": "Track1_Unit1.4_Lesson2_Absolute_Value_Inequalities.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.4: Inequalities",
+    "subtitle": "Lesson 2: Inequalities Involving Absolute Value",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Aligned with Ethiopian Grade 9 Mathematics Curriculum (Unit 4, Section 4.3)\nPart 1: Fundamental Rules & Geometric Meaning\nThe absolute value of an expression |k| represents its distance from zero on the real number line. Solving\nan absolute value inequality translates that distance condition into a compound linear inequality.\nCORE EQUIVALENCE RULES (FOR C > 0)\nInequality\nForm\nEquivalent Compound\nForm\nLogical\nConnector Typical Solution Shape\n|k| < c −c < k < c AND (Intersection) Single bounded open interval\n|k| ≤ c −c ≤ k ≤ c AND (Intersection) Single bounded closedinterval\n|k| > c k < −c  or  k > c OR (Union) Two disjoint outer open rays\n|k| ≥ c k ≤ −c  or  k ≥ c OR (Union) Two disjoint outer closed rays\nWORKED EXAMPLE 1: BOUNDED \"LESS THAN\" INEQUALITY\nProblem: Solve |x + 2| < 4, write the solution in interval notation, and graph it.\nApply the rule |k| < c ⇔ −c < k < c: −4 < x + 2 < 4.\nSubtract 2 from all three parts: −4 − 2 < x < 4 − 2 ⇒ −6 < x < 2.\nInterval Notation: (−6, 2).\nNumber line graph for |x + 2| < 4, interval (-6, 2)\n1. \n2. \n3. \n-8\n-7\n-6\n-5\n-4\n-3\n-2\n-1\n0\n1\n2\n3\n4",
+      "WORKED EXAMPLE 2: UNBOUNDED \"GREATER THAN OR EQUAL TO\" INEQUALITY\nProblem: Solve |3x − 2| ≥ 7 and graph the solution set.\nApply the rule |k| ≥ c ⇔ k ≤ −c or k ≥ c: 3x − 2 ≤ −7  or  3x − 2 ≥ 7.\nSolve the left branch: 3x ≤ −5 ⇒ x ≤ −5/3.\nSolve the right branch: 3x ≥ 9 ⇒ x ≥ 3.\nInterval Notation: (−∞, −5/3] ∪ [3, ∞).\nNumber line graph for |3x - 2| ≥ 7, interval (-∞, -5/3] ∪ [3, ∞)\nPart 2: Special Cases (Zero & Negative Right-Hand Sides)\nAlways isolate the absolute value expression first. Because |k| ≥ 0 for every real number, inequalities where\nthe right-hand side is zero or negative resolve immediately without splitting into two branches.\nSUMMARY OF SPECIAL CASES (FOR ANY ALGEBRAIC EXPRESSION K)\n|k| < 0 or |k| < negative (e.g., |−x + 4| < 0): No solution (∅), because distance cannot be\nnegative.\n|k| ≤ 0 (e.g., |−5x − 7| ≤ 0): One exact solution found by solving k = 0 (here, x = −7/5).\n|k| ≥ 0 or |k| > negative (e.g., |6x + 8| > −2): All real numbers (−∞, ∞), because every\nabsolute value is at least 0.\n|k| > 0: All real numbers except where k = 0, written as (−∞, r) ∪ (r, ∞) where r is the root\nof k.\n1. \n2. \n3. \n4. \n-4\n-3\n-2\n-1\n0\n1\n2\n3\n4\n5\n• \n• \n• \n•"
+    ],
+    "questions": [],
+    "practiceIntro": "Practice Check: Lesson 2 Mastery Questions\nSelect the best answer for each question. Verify your work using the step-by-step Answer Key on the final\npage.",
+    "practiceQuestions": [
+      {
+        "id": "question-1",
+        "exercise": "Textbook Review Exercise #9",
+        "question": "Which of the following is the solution set for the inequality |3x + 7| ≤ 5?",
+        "options": [
+          "−4 ≤ x ≤ −2/3",
+          "−2/3 ≤ x ≤ 4",
+          "x ≤ −4 or x ≥ −2/3",
+          "x ≤ −4"
+        ],
+        "correctAnswer": "A",
+        "answerText": "−4 ≤ x ≤ −2/3",
+        "explanation": "Step 1: Rewrite |3x + 7| ≤ 5 as a double inequality: −5 ≤ 3x + 7 ≤ 5.\nStep 2: Subtract 7 from all three parts: −12 ≤ 3x ≤ −2.\nStep 3: Divide all three parts by 3: −4 ≤ x ≤ −2/3."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Textbook Review Exercise #7a",
+        "question": "Solve the absolute value inequality |2x − 1| − 7 ≤ −5.",
+        "options": [
+          "[−3/2, 1/2]",
+          "(−∞, −1/2] ∪ [3/2, ∞)",
+          "[−1/2, 3/2]",
+          "No solution"
+        ],
+        "correctAnswer": "C",
+        "answerText": "[−1/2, 3/2]",
+        "explanation": "Step 1: Isolate the absolute value term first by adding 7 to both sides: |2x − 1| ≤ 2.\nStep 2: Rewrite without absolute value bars: −2 ≤ 2x − 1 ≤ 2.\nStep 3: Add 1 across all parts: −1 ≤ 2x ≤ 3, then divide by 2: −1/2 ≤ x ≤ 3/2, or [−1/2, 3/2]."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Textbook Exercise 4.7 #f",
+        "question": "What is the solution set of |3 − x| ≤ 0?",
+        "options": [
+          "(−∞, 3]",
+          "{3}",
+          "∅ (No solution)",
+          "(−∞, ∞)"
+        ],
+        "correctAnswer": "B",
+        "answerText": "{3}",
+        "explanation": "Step 1: Because an absolute value is never negative, |3 − x| < 0 is impossible.\nStep 2: Therefore, |3 − x| ≤ 0 holds only when |3 − x| = 0.\nStep 3: Solving 3 − x = 0 yields the single solution x = 3, or set {3}."
+      },
+      {
+        "id": "question-4",
+        "exercise": "Textbook Activity 4.4",
+        "question": "A number line is shaded in red between open dots at −7 and −1. Which absolute value inequality matches this graph?",
+        "options": [
+          "|x + 4| > 3",
+          "|x + 4| ≤ 3",
+          "|x − 4| < 3",
+          "|x + 4| < 3"
+        ],
+        "correctAnswer": "D",
+        "answerText": "|x + 4| < 3",
+        "explanation": "Step 1: The interval between −7 and −1 with open endpoints is −7 < x < −1.\nStep 2: Find the midpoint (center): (−7 + (−1)) / 2 = −4, and the half-width (radius): −1 − (−4) = 3.\nStep 3: Distance from −4 is strictly less than 3: |x − (−4)| < 3 ⇒ |x + 4| < 3."
+      }
+    ],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "A",
+        "answerText": "−4 ≤ x ≤ −2/3",
+        "explanation": "Step 1: Rewrite |3x + 7| ≤ 5 as a double inequality: −5 ≤ 3x + 7 ≤ 5.\nStep 2: Subtract 7 from all three parts: −12 ≤ 3x ≤ −2.\nStep 3: Divide all three parts by 3: −4 ≤ x ≤ −2/3."
+      },
+      "2": {
+        "correctAnswer": "C",
+        "answerText": "[−1/2, 3/2]",
+        "explanation": "Step 1: Isolate the absolute value term first by adding 7 to both sides: |2x − 1| ≤ 2.\nStep 2: Rewrite without absolute value bars: −2 ≤ 2x − 1 ≤ 2.\nStep 3: Add 1 across all parts: −1 ≤ 2x ≤ 3, then divide by 2: −1/2 ≤ x ≤ 3/2, or [−1/2, 3/2]."
+      },
+      "3": {
+        "correctAnswer": "B",
+        "answerText": "{3}",
+        "explanation": "Step 1: Because an absolute value is never negative, |3 − x| < 0 is impossible.\nStep 2: Therefore, |3 − x| ≤ 0 holds only when |3 − x| = 0.\nStep 3: Solving 3 − x = 0 yields the single solution x = 3, or set {3}."
+      },
+      "4": {
+        "correctAnswer": "D",
+        "answerText": "|x + 4| < 3",
+        "explanation": "Step 1: The interval between −7 and −1 with open endpoints is −7 < x < −1.\nStep 2: Find the midpoint (center): (−7 + (−1)) / 2 = −4, and the half-width (radius): −1 − (−4) = 3.\nStep 3: Distance from −4 is strictly less than 3: |x − (−4)| < 3 ⇒ |x + 4| < 3. \nKALAB Academy • Track 1: Foundations, Numbers & Algebra • Page 4 of 4"
+      }
+    },
+    "inlineAnswers": []
+  },
+  "M_T1_4_L3": {
+    "filename": "Track1_Unit1.4_Lesson3_Quadratic_Inequalities_Applications-v2.pdf",
+    "kind": "lesson",
+    "heading": "Unit 1.4: Inequalities",
+    "subtitle": "Lesson 3: Quadratic Inequalities and Applications",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "Aligned with Ethiopian Grade 9 Mathematics Curriculum (Unit 4, Sections 4.4 & 4.5)\nPart 1: Solving Quadratic Inequalities (Product Properties & Sign Charts)\nA quadratic inequality is an inequality that can be written in one of the standard forms ax² + bx + c < 0, ax²\n+ bx + c ≤ 0, ax² + bx + c > 0, or ax² + bx + c ≥ 0, where a, b, c ∈ ℝ and a ≠ 0.\nMETHOD 1: PRODUCT PROPERTIES\nAfter writing the inequality with 0 on the right-hand side and factoring into two linear factors m · n:\nPositive Product (m · n > 0): Both factors have the same sign ⇒ (m > 0 and n > 0)  or  (m < 0 and \nn < 0).\nNegative Product (m · n < 0): The factors have opposite signs ⇒ (m > 0 and n < 0)  or  (m < 0\nand n > 0).\nMETHOD 2: SIGN CHART PROCEDURE\nStandard Form: Move all terms to the left-hand side so the right-hand side is 0.\nFactor & Find Key Points: Factor the quadratic into linear binomials and find the roots (zeros) of\neach factor.\nBuild Columns: Order the key points from smallest to largest on a number line/table to divide ℝ\ninto intervals.\nDetermine Signs & Multiply: Record the sign (−, 0, or +) of each factor in every interval, then\nmultiply down each column to find the sign of the full product.\nWORKED EXAMPLE 1: SOLVING VIA SIGN CHART & NUMBER LINE\nProblem: Solve x² − x < 12 using a sign chart and express the solution in interval notation.\nStep 1 & 2: Rewrite as x² − x − 12 < 0 and factor: (x − 4)(x + 3) < 0. The key points\n(roots) are x = −3 and x = 4.\nFactors / Intervals x < −3 x = −3 −3 < x < 4 x = 4 x > 4\nx − 4 − − − − − − − 0 + + +\nx + 3 − − − 0 + + + + + + +\n(x − 4)(x + 3) + + + 0 − − − 0 + + +\nStep 3: We want (x − 4)(x + 3) < 0 (strictly negative), which occurs in the middle column −3 <\nx < 4, or (−3, 4).\n• \n• \n1. \n2. \n3. \n4.",
+      "Number line graph for x² - x < 12, interval (-3, 4)\nFigure 1.4.2: Graphical interpretation of (x - 4)(x + 3) < 0. The parabola dips below the x-axis strictly between its roots x = -3\nand x = 4.\nPart 2: Real-World Applications of Inequalities\nReal-life constraints involving budgets, tolerances, speeds, and geometric areas translate directly into linear,\nabsolute value, or quadratic inequalities.\nEveryday Phrase Symbol Everyday Phrase Symbol\n\"is less than\" / \"fewer than\" < \"is greater than\" / \"more than\" / \"exceeds\" >\n\"is at most\" / \"no more than\" / \"maximum\" ≤ \"is at least\" / \"no less than\" / \"minimum\" ≥\nWORKED EXAMPLE 2: GEOMETRIC QUADRATIC APPLICATION\nProblem (Textbook Exercise 4.11 #6): One leg of a right triangle is 3 cm longer than the other leg.\nHow long should the shorter leg be to ensure the area of the triangle is at least 14 cm²?\nDefine Variables: Let x be the length of the shorter leg (x > 0). Then the longer leg is x + 3.\nSet Up Inequality: Area = (1/2) · base · height ≥ 14 ⇒ (1/2)x(x + 3) ≥ 14.\nSolve Quadratic Inequality: Multiply by 2: x(x + 3) ≥ 28 ⇒ x² + 3x − 28 ≥ 0 ⇒ (x + 7)\n(x − 4) ≥ 0.\nInterpret Physically: The mathematical solution is x ≤ −7 or x ≥ 4. Since a triangle side length\nmust be positive (x > 0), we reject x ≤ −7. Thus, the shorter leg must be at least 4 cm (x ≥ 4).\n-6\n-5\n-4\n-3\n-2\n-1\n0\n1\n2\n3\n4\n5\n6\n-5\n-4\n-3\n-2\n-1\n1\n2\n3\n4\n5\n6\n-12\n-8\n-4\n4\n8\nx\ny\ny<0on(-3,4)\ny=x²-x-12\n1. \n2. \n3. \n4.",
+      "TOLERANCE & MEASUREMENT ERROR MODEL\nWhen a measurement x has an ideal target value T with a maximum allowable error (tolerance) E,\nmodel it using the absolute value inequality: |x − T| ≤ E ⇔ T − E ≤ x ≤ T + E."
+    ],
+    "questions": [],
+    "practiceIntro": "Practice Check: Lesson 3 Mastery Questions\nSelect the best answer for each question. Verify your work using the step-by-step Answer Key on the final\npage.",
+    "practiceQuestions": [
+      {
+        "id": "question-1",
+        "exercise": "Textbook Exercise 4.10 #f",
+        "question": "What is the solution set of the quadratic inequality 5 − 4x − x² > 0?",
+        "options": [
+          "(−∞, −5) ∪ (1, ∞)",
+          "(−5, 1)",
+          "(−1, 5)",
+          "[−5, 1]"
+        ],
+        "correctAnswer": "B",
+        "answerText": "(−5, 1)",
+        "explanation": "Step 1: Multiply 5 − 4x − x² > 0 by −1 to make the leading coefficient positive (reversing the inequality sign): \nx² + 4x − 5 < 0.\nStep 2: Factor the quadratic: (x + 5)(x − 1) < 0, giving roots x = −5 and x = 1.\nStep 3: Testing intervals shows the product is negative strictly between the roots: (−5, 1)."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Textbook Review Exercise #8f",
+        "question": "Solve the quadratic inequality x² + 8x + 16 ≥ 0.",
+        "options": [
+          "{−4}",
+          "∅ (No solution)",
+          "(−∞, −4) ∪ (−4, ∞)",
+          "(−∞, ∞) (All real numbers)"
+        ],
+        "correctAnswer": "D",
+        "answerText": "(−∞, ∞) (All real numbers)",
+        "explanation": "Step 1: Factor the left-hand side as a perfect square trinomial: x² + 8x + 16 = (x + 4)².\nStep 2: The inequality becomes (x + 4)² ≥ 0.\nStep 3: Because the square of any real number is always greater than or equal to 0, this holds true for all real\nnumbers (−∞, ∞)."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Textbook Review Exercise #13",
+        "question": "A technician measures an electric current of 0.036 A with a possible error of ±0.002 A. Which absolute value inequality models the actual current i?",
+        "options": [
+          "|i + 0.036| ≤ 0.002",
+          "|i − 0.002| ≤ 0.036",
+          "|i − 0.036| ≤ 0.002",
+          "|i − 0.036| ≥ 0.002"
+        ],
+        "correctAnswer": "C",
+        "answerText": "|i − 0.036| ≤ 0.002",
+        "explanation": "Step 1: The difference between the actual current i and the measured value 0.036 A cannot exceed 0.002 A.\nStep 2: Using the tolerance model |measurement − target| ≤ error gives |i − 0.036| ≤ 0.002 (which\nexpands to 0.034 ≤ i ≤ 0.038)."
+      },
+      {
+        "id": "question-4",
+        "exercise": "Textbook Exercise 4.11 #7",
+        "question": "Fatima wants to build a rectangular coffee plot with an area of at most 18 m². If the length must be 3 m longer than the width w, what is the range of possible widths w?",
+        "options": [
+          "0 < w ≤ 3",
+          "−6 ≤ w ≤ 3",
+          "w ≥ 3",
+          "0 < w ≤ 6"
+        ],
+        "correctAnswer": "A",
+        "answerText": "0 < w ≤ 3",
+        "explanation": "Step 1: Let width be w > 0 and length be w + 3. Area at most 18 gives w(w + 3) ≤ 18 ⇒ w² + 3w − 18 ≤ 0.\nStep 2: Factor: (w + 6)(w − 3) ≤ 0, which gives the algebraic interval −6 ≤ w ≤ 3.\nStep 3: Since width must be positive (w > 0), restrict the lower bound to 0: 0 < w ≤ 3."
+      }
+    ],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "B",
+        "answerText": "(−5, 1)",
+        "explanation": "Step 1: Multiply 5 − 4x − x² > 0 by −1 to make the leading coefficient positive (reversing the inequality sign): \nx² + 4x − 5 < 0.\nStep 2: Factor the quadratic: (x + 5)(x − 1) < 0, giving roots x = −5 and x = 1.\nStep 3: Testing intervals shows the product is negative strictly between the roots: (−5, 1)."
+      },
+      "2": {
+        "correctAnswer": "D",
+        "answerText": "(−∞, ∞) (All real numbers)",
+        "explanation": "Step 1: Factor the left-hand side as a perfect square trinomial: x² + 8x + 16 = (x + 4)².\nStep 2: The inequality becomes (x + 4)² ≥ 0.\nStep 3: Because the square of any real number is always greater than or equal to 0, this holds true for all real\nnumbers (−∞, ∞)."
+      },
+      "3": {
+        "correctAnswer": "C",
+        "answerText": "|i − 0.036| ≤ 0.002",
+        "explanation": "Step 1: The difference between the actual current i and the measured value 0.036 A cannot exceed 0.002 A.\nStep 2: Using the tolerance model |measurement − target| ≤ error gives |i − 0.036| ≤ 0.002 (which\nexpands to 0.034 ≤ i ≤ 0.038)."
+      },
+      "4": {
+        "correctAnswer": "A",
+        "answerText": "0 < w ≤ 3",
+        "explanation": "Step 1: Let width be w > 0 and length be w + 3. Area at most 18 gives w(w + 3) ≤ 18 ⇒ w² + 3w − 18 ≤ 0.\nStep 2: Factor: (w + 6)(w − 3) ≤ 0, which gives the algebraic interval −6 ≤ w ≤ 3.\nStep 3: Since width must be positive (w > 0), restrict the lower bound to 0: 0 < w ≤ 3. \nKALAB Academy • Track 1: Foundations, Numbers & Algebra • Page 5 of 5"
+      }
+    },
+    "inlineAnswers": []
+  },
+  "M_T1_4_Q1": {
+    "filename": "Track1_Unit1.4_Quiz1.4_Inequalities.pdf",
+    "kind": "quiz",
+    "heading": "Quiz 1.4: Linear, Absolute Value & Quadratic Inequalities",
+    "subtitle": "",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "TRACK 1: FOUNDATIONS, NUMBERS & ALGEBRA • UNIT 1.4 ASSESSMENT\nComprehensive Unit 1.4 Assessment • 10 Multiple-Choice Questions • Ethiopian Grade 9 Unit 4\nASSESSMENT INSTRUCTIONS\nComplete all 10 questions covering linear inequalities, systems of linear inequalities, absolute value\ninequalities, quadratic inequalities, and real-world modeling. Check your solutions against the full Step-\nby-Step Answer Key on the final page."
+    ],
+    "questions": [
+      {
+        "id": "question-1",
+        "exercise": "Textbook Review Exercise #2",
+        "question": "If x is a natural number (x ∈ ℕ = {1, 2, 3, ...}), what is the solution set for the inequality 3x + 7 < 16?",
+        "options": [
+          "{1, 2, 3}",
+          "{1, 2}",
+          "{0, 1, 2}",
+          "{4, 5, 6, ...}"
+        ],
+        "correctAnswer": "B",
+        "answerText": "{1, 2}",
+        "explanation": "Subtract 7: 3x < 9 ⇒ x < 3. Since x must be a natural number (1, 2, 3, ...), the only natural numbers strictly less than 3\nare {1, 2}."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Textbook Review Exercise #4c",
+        "question": "Solve the linear inequality (3x + 1)/7 − (2 − 4x)/3 ≥ (−5x − 4)/14 + (7/6)x.",
+        "options": [
+          "x ≥ 1/4",
+          "x ≤ 1/4",
+          "x ≥ −1/4",
+          "x ≤ 4"
+        ],
+        "correctAnswer": "A",
+        "answerText": "x ≥ 1/4",
+        "explanation": "Multiply every term by LCM(7, 3, 14, 6) = 42: 6(3x + 1) − 14(2 − 4x) ≥ 3(−5x − 4) + 49x ⇒ 18x + 6 − 28\n+ 56x ≥ −15x − 12 + 49x ⇒ 74x − 22 ≥ 34x − 12 ⇒ 40x ≥ 10 ⇒ x ≥ 1/4."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Textbook Review Exercise #5b",
+        "question": "What is the solution set of the simultaneous linear inequalities 3x + 2 > 7 and x + 1 < 5?",
+        "options": [
+          "(5/3, 4)",
+          "[5/3, 4]",
+          "(−∞, 5/3) ∪ (4, ∞)",
+          "(3, 4)"
+        ],
+        "correctAnswer": "A",
+        "answerText": "(5/3, 4)",
+        "explanation": "First inequality: 3x + 2 > 7 ⇒ 3x > 5 ⇒ x > 5/3. Second inequality: x + 1 < 5 ⇒ x < 4. The intersection\nof x > 5/3 and x < 4 is (5/3, 4)."
+      },
+      {
+        "id": "question-4",
+        "exercise": "Textbook Review Exercise #11",
+        "question": "A shaded region in the xy-plane is bounded above by a dashed line y = 2x + 2 and bounded below by a solid line y = x − 2. Which system of inequalities describes this region?",
+        "options": [
+          "y > x − 2 and y ≤ 2x + 2",
+          "y ≥ x − 2 and y ≤ 2x + 2",
+          "y > x − 2 and y > 2x + 2",
+          "y ≥ x − 2 and y < 2x + 2"
+        ],
+        "correctAnswer": "D",
+        "answerText": "y ≥ x − 2 and y < 2x + 2",
+        "explanation": "Above a solid boundary line y = x − 2 corresponds to y ≥ x − 2. Below a dashed boundary line y = 2x + 2\ncorresponds to y < 2x + 2."
+      },
+      {
+        "id": "question-5",
+        "exercise": "Textbook Review Exercise #7d",
+        "question": "Solve the absolute value inequality |(2x − 9)/3| < 4.",
+        "options": [
+          "(−3/2, 21/2)",
+          "[−3/2, 21/2]",
+          "(−∞, −3/2) ∪ (21/2, ∞)",
+          "(5/2, 13/2)"
+        ],
+        "correctAnswer": "A",
+        "answerText": "(−3/2, 21/2)",
+        "explanation": "Rewrite as −4 < (2x − 9)/3 < 4. Multiply by 3: −12 < 2x − 9 < 12. Add 9: −3 < 2x < 21. Divide by 2: −3/2\n< x < 21/2, or (−3/2, 21/2)."
+      },
+      {
+        "id": "question-6",
+        "exercise": "Textbook Review Exercise #7b & #7c",
+        "question": "Which statement is TRUE regarding the inequalities (I) |x − 1| ≥ −3 and (II) |x − 1| ≤ −3?",
+        "options": [
+          "(I) has no solution, and (II) holds for all real numbers.",
+          "(I) holds for all real numbers, and (II) has no solution.",
+          "Both (I) and (II) have the single solution x = 1.",
+          "(I) holds for x ≥ 4, and (II) holds for x ≤ −2."
+        ],
+        "correctAnswer": "B",
+        "answerText": "(I) holds for all real numbers, and (II) has no solution.",
+        "explanation": "Because |x − 1| ≥ 0 for every real number x, it is always greater than −3 (all real numbers) and can never be less\nthan or equal to −3 (no solution)."
+      },
+      {
+        "id": "question-7",
+        "exercise": "Textbook Review Exercise #12",
+        "question": "What is the solution set for the quadratic inequality x² − x > 12?",
+        "options": [
+          "−3 < x < 4",
+          "x < −4 or x > 3",
+          "x < −3 or x > 4",
+          "x ≤ −3 or x ≥ 4"
+        ],
+        "correctAnswer": "C",
+        "answerText": "x < −3 or x > 4",
+        "explanation": "Rewrite as x² − x − 12 > 0 ⇒ (x − 4)(x + 3) > 0. A positive product occurs outside the roots −3 and 4: x <\n−3 or x > 4."
+      },
+      {
+        "id": "question-8",
+        "exercise": "Textbook Review Exercise #8e",
+        "question": "Solve the quadratic inequality 4x − x² > 12.",
+        "options": [
+          "(−2, 6)",
+          "(−∞, −2) ∪ (6, ∞)",
+          "(−∞, ∞)",
+          "∅ (No solution)"
+        ],
+        "correctAnswer": "D",
+        "answerText": "∅ (No solution)",
+        "explanation": "Rearrange to x² − 4x + 12 < 0. Completing the square gives (x − 2)² + 8 < 0. Since (x − 2)² + 8 ≥ 8 >\n0 for all real x, there is no solution (∅)."
+      },
+      {
+        "id": "question-9",
+        "exercise": "Textbook Exercise 4.10 #h",
+        "question": "Using a sign chart or product properties, find the solution set of 10x² − 19x + 6 ≤ 0.",
+        "options": [
+          "[2/5, 3/2]",
+          "(−∞, 2/5] ∪ [3/2, ∞)",
+          "[−3/2, −2/5]",
+          "(2/5, 3/2)"
+        ],
+        "correctAnswer": "A",
+        "answerText": "[2/5, 3/2]",
+        "explanation": "Factor 10x² − 19x + 6 ≤ 0 into (5x − 2)(2x − 3) ≤ 0. The roots are x = 2/5 and x = 3/2. The product is ≤\n0 between and including the roots: [2/5, 3/2]."
+      },
+      {
+        "id": "question-10",
+        "exercise": "Textbook Exercise 4.11 #8",
+        "question": "Almaz sells small sambusas (1 scoop of beans, Birr 3 each) and large sambusas (2 scoops of beans, Birr 5 each). She has at most 70 scoops of beans and wants to earn at least Birr 120. If x is the number of small sambusas and y is the number of large sambusas (with x, y ≥ 0), which system of inequalities models this situation?",
+        "options": [
+          "x + 2y ≥ 70 and 3x + 5y ≤ 120",
+          "x + 2y ≤ 70 and 3x + 5y ≥ 120",
+          "3x + 5y ≤ 70 and x + 2y ≥ 120",
+          "x + 2y < 70 and 3x + 5y > 120"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x + 2y ≤ 70 and 3x + 5y ≥ 120",
+        "explanation": "Total scoops used is 1x + 2y, which must be at most 70 (x + 2y ≤ 70). Total revenue is 3x + 5y, which must be at\nleast 120 (3x + 5y ≥ 120)."
+      }
+    ],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "B",
+        "answerText": "{1, 2}",
+        "explanation": "Subtract 7: 3x < 9 ⇒ x < 3. Since x must be a natural number (1, 2, 3, ...), the only natural numbers strictly less than 3\nare {1, 2}."
+      },
+      "2": {
+        "correctAnswer": "A",
+        "answerText": "x ≥ 1/4",
+        "explanation": "Multiply every term by LCM(7, 3, 14, 6) = 42: 6(3x + 1) − 14(2 − 4x) ≥ 3(−5x − 4) + 49x ⇒ 18x + 6 − 28\n+ 56x ≥ −15x − 12 + 49x ⇒ 74x − 22 ≥ 34x − 12 ⇒ 40x ≥ 10 ⇒ x ≥ 1/4."
+      },
+      "3": {
+        "correctAnswer": "A",
+        "answerText": "(5/3, 4)",
+        "explanation": "First inequality: 3x + 2 > 7 ⇒ 3x > 5 ⇒ x > 5/3. Second inequality: x + 1 < 5 ⇒ x < 4. The intersection\nof x > 5/3 and x < 4 is (5/3, 4)."
+      },
+      "4": {
+        "correctAnswer": "D",
+        "answerText": "y ≥ x − 2 and y < 2x + 2",
+        "explanation": "Above a solid boundary line y = x − 2 corresponds to y ≥ x − 2. Below a dashed boundary line y = 2x + 2\ncorresponds to y < 2x + 2."
+      },
+      "5": {
+        "correctAnswer": "A",
+        "answerText": "(−3/2, 21/2)",
+        "explanation": "Rewrite as −4 < (2x − 9)/3 < 4. Multiply by 3: −12 < 2x − 9 < 12. Add 9: −3 < 2x < 21. Divide by 2: −3/2\n< x < 21/2, or (−3/2, 21/2)."
+      },
+      "6": {
+        "correctAnswer": "B",
+        "answerText": "(I) holds for all real numbers, and (II) has no solution.",
+        "explanation": "Because |x − 1| ≥ 0 for every real number x, it is always greater than −3 (all real numbers) and can never be less\nthan or equal to −3 (no solution)."
+      },
+      "7": {
+        "correctAnswer": "C",
+        "answerText": "x < −3 or x > 4",
+        "explanation": "Rewrite as x² − x − 12 > 0 ⇒ (x − 4)(x + 3) > 0. A positive product occurs outside the roots −3 and 4: x <\n−3 or x > 4."
+      },
+      "8": {
+        "correctAnswer": "D",
+        "answerText": "∅ (No solution)",
+        "explanation": "Rearrange to x² − 4x + 12 < 0. Completing the square gives (x − 2)² + 8 < 0. Since (x − 2)² + 8 ≥ 8 >\n0 for all real x, there is no solution (∅)."
+      },
+      "9": {
+        "correctAnswer": "A",
+        "answerText": "[2/5, 3/2]",
+        "explanation": "Factor 10x² − 19x + 6 ≤ 0 into (5x − 2)(2x − 3) ≤ 0. The roots are x = 2/5 and x = 3/2. The product is ≤\n0 between and including the roots: [2/5, 3/2]."
+      },
+      "10": {
+        "correctAnswer": "B",
+        "answerText": "x + 2y ≤ 70 and 3x + 5y ≥ 120",
+        "explanation": "Total scoops used is 1x + 2y, which must be at most 70 (x + 2y ≤ 70). Total revenue is 3x + 5y, which must be at\nleast 120 (3x + 5y ≥ 120).\nKALAB Academy • Track 1: Foundations, Numbers & Algebra • Page 4 of 4"
+      }
+    },
+    "inlineAnswers": []
+  },
+  "M_T1_TEST": {
+    "filename": "Track1_Mastery_Test_Foundations_Numbers_Algebra.pdf",
+    "kind": "test",
+    "heading": "Track 1 Mastery Test: Foundations, Numbers & Algebra",
+    "subtitle": "Cumulative Assessment",
+    "track": "Track 1: Foundations, Numbers & Algebra",
+    "pages": [
+      "TRACK 1: FOUNDATIONS, NUMBERS & ALGEBRA • CUMULATIVE ASSESSMENT\nComprehensive Assessment Across Units 1.1–1.4 (Grade 9 Units 1–4) • 16 Multiple-Choice Questions\nMASTERY TEST INSTRUCTIONS\nThis cumulative test evaluates mastery across all four units of Track 1: Sets & Set Operations (1.1), The\nReal Number System (1.2), Linear & Non-Linear Equations (1.3), and Inequalities (1.4). Complete all 16\nquestions and verify your work using the step-by-step Answer Key at the end. \nPart 1: Sets & Set Operations (Unit 1.1 • Grade 9 Unit 1)"
+    ],
+    "questions": [
+      {
+        "id": "question-1",
+        "exercise": "Unit 1.1 • Set Builder & Cardinality",
+        "question": "Let A = {x ∈ ℤ | x² < 10}. How many proper subsets does set A have?",
+        "options": [
+          "127",
+          "63",
+          "128",
+          "31"
+        ],
+        "correctAnswer": "A",
+        "answerText": "127",
+        "explanation": "Integers satisfying x² < 10 are A = {−3, −2, −1, 0, 1, 2, 3}, so n(A) = 7. The number of proper subsets is 27 −\n1 = 128 − 1 = 127."
+      },
+      {
+        "id": "question-2",
+        "exercise": "Unit 1.1 • Set Operations & De Morgan's Laws",
+        "question": "Let the universal set be U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {2, 4, 6, 8}, and B = {3, 4, 5, 6}. What is (A ∪ B)'?",
+        "options": [
+          "{4, 6}",
+          "{1, 7}",
+          "{1, 2, 3, 5, 7, 8}",
+          "{2, 8}"
+        ],
+        "correctAnswer": "B",
+        "answerText": "{1, 7}",
+        "explanation": "A ∪ B = {2, 3, 4, 5, 6, 8}. The complement in U = {1..8} contains the elements not in A ∪ B, which is {1, 7}."
+      },
+      {
+        "id": "question-3",
+        "exercise": "Unit 1.1 • Venn Diagram Applications",
+        "question": "Based on the Venn diagram above for 50 students, how many students take Mathematics or Physics, but NOT both (n(M Δ P))?",
+        "options": [
+          "45",
+          "12",
+          "33",
+          "30"
+        ],
+        "correctAnswer": "C",
+        "answerText": "33",
+        "explanation": "The symmetric difference M Δ P includes students in M only (18) plus students in P only (15): 18 + 15 = 33.",
+        "diagram": {
+          "type": "venn",
+          "universe": "50 students",
+          "leftLabel": "Mathematics (M)",
+          "rightLabel": "Physics (P)",
+          "leftOnly": "18",
+          "intersection": "12",
+          "rightOnly": "15",
+          "outside": "5"
+        }
+      },
+      {
+        "id": "question-4",
+        "exercise": "Unit 1.1 • Inclusion-Exclusion Principle",
+        "question": "In a class of 40 students, 24 play football, 19 play basketball, and 6 play neither sport. How many students play both football and basketball?",
+        "options": [
+          "9",
+          "3",
+          "15",
+          "10"
+        ],
+        "correctAnswer": "A",
+        "answerText": "9",
+        "explanation": "Students playing at least one sport: 40 − 6 = 34. By inclusion-exclusion: n(F ∩ B) = 24 + 19 − 34 = 9."
+      },
+      {
+        "id": "question-5",
+        "exercise": "Unit 1.2 • Repeating Decimals to Fractions",
+        "question": "Which simplified fraction is equivalent to the repeating decimal 1.272727... (1.27)?",
+        "options": [
+          "127/100",
+          "14/11",
+          "42/33",
+          "13/11"
+        ],
+        "correctAnswer": "B",
+        "answerText": "14/11",
+        "explanation": "Let x = 1.2727... Then 100x = 127.2727... Subtracting gives 99x = 126 ⇒ x = 126/99 = 14/11 (dividing\nnumerator and denominator by 9).",
+        "section": "Part 2: The Real Number System (Unit 1.2 • Grade 9 Unit 2)"
+      },
+      {
+        "id": "question-6",
+        "exercise": "Unit 1.2 • Irrational Numbers & Radicals",
+        "question": "Simplify the radical expression √75 − 2√12 + √27 completely.",
+        "options": [
+          "4√3",
+          "6√3",
+          "2√3",
+          "12√3"
+        ],
+        "correctAnswer": "A",
+        "answerText": "4√3",
+        "explanation": "√75 = 5√3, 2√12 = 2(2√3) = 4√3, and √27 = 3√3. Combining like radicals: 5√3 − 4√3 + 3√3 = 4√3."
+      },
+      {
+        "id": "question-7",
+        "exercise": "Unit 1.2 • Rationalizing the Denominator",
+        "question": "Which expression is equivalent to 6 / (√5 − √2) after rationalizing the denominator?",
+        "options": [
+          "2(√5 − √2)",
+          "3(√5 + √2)",
+          "2(√5 + √2)",
+          "6(√5 + √2)"
+        ],
+        "correctAnswer": "C",
+        "answerText": "2(√5 + √2)",
+        "explanation": "Multiply numerator and denominator by the conjugate (√5 + √2): 6(√5 + √2) / (5 − 2) = 6(√5 + √2) / 3 = 2(√5\n+ √2)."
+      },
+      {
+        "id": "question-8",
+        "exercise": "Unit 1.2 • Laws of Exponents",
+        "question": "Evaluate (27−2/3 · 163/4)−1.",
+        "options": [
+          "8/9",
+          "9/8",
+          "72",
+          "1/72 Part 3: Linear & Non-Linear Equations (Unit 1.3 • Grade 9 Unit 3)"
+        ],
+        "correctAnswer": "B",
+        "answerText": "9/8",
+        "explanation": "27−2/3 = (33)−2/3 = 3−2 = 1/9, and 163/4 = (24)3/4 = 23 = 8. Inside parentheses: (1/9) · 8 = 8/9. Raising to\npower −1 gives 9/8."
+      },
+      {
+        "id": "question-9",
+        "exercise": "Unit 1.3 • Systems of Linear Equations",
+        "question": "If 3x + 2y = 19 and 5x − 2y = 5, what is the value of x + y?",
+        "options": [
+          "8",
+          "5",
+          "7",
+          "9"
+        ],
+        "correctAnswer": "A",
+        "answerText": "8",
+        "explanation": "Add the two equations: (3x + 2y) + (5x − 2y) = 19 + 5 ⇒ 8x = 24 ⇒ x = 3. Substitute x = 3 into 3(3) + 2y\n= 19 ⇒ 2y = 10 ⇒ y = 5. Thus, x + y = 3 + 5 = 8.",
+        "section": "Part 3: Linear & Non-Linear Equations (Unit 1.3 • Grade 9 Unit 3)"
+      },
+      {
+        "id": "question-10",
+        "exercise": "Unit 1.3 • Discriminant & Nature of Roots",
+        "question": "For what value(s) of k does the quadratic equation 2x² + kx + 8 = 0 have exactly one real root (two equal real roots)?",
+        "options": [
+          "k = ±4",
+          "k = ±8",
+          "k = 64",
+          "k = ±16"
+        ],
+        "correctAnswer": "B",
+        "answerText": "k = ±8",
+        "explanation": "Set discriminant Δ = b² − 4ac = 0: k² − 4(2)(8) = 0 ⇒ k² = 64 ⇒ k = ±8."
+      },
+      {
+        "id": "question-11",
+        "exercise": "Unit 1.3 • Radical Equations",
+        "question": "What is the real solution set of the radical equation √(2x + 7) = x + 2?",
+        "options": [
+          "{−3, 1}",
+          "{−3}",
+          "{1}",
+          "{3}"
+        ],
+        "correctAnswer": "C",
+        "answerText": "{1}",
+        "explanation": "Square both sides: 2x + 7 = (x + 2)² = x² + 4x + 4 ⇒ x² + 2x − 3 = 0 ⇒ (x + 3)(x − 1) = 0. Check for\nextraneous roots: x = −3 gives √1 = −1 (False), while x = 1 gives √9 = 3 (True). Solution set: {1}."
+      },
+      {
+        "id": "question-12",
+        "exercise": "Unit 1.3 • Absolute Value Equations",
+        "question": "Find the sum of all real solutions to the equation |2x − 5| = 9.",
+        "options": [
+          "5",
+          "9",
+          "7",
+          "−2"
+        ],
+        "correctAnswer": "A",
+        "answerText": "5",
+        "explanation": "Split into two cases: 2x − 5 = 9 ⇒ x = 7 and 2x − 5 = −9 ⇒ x = −2. The sum of solutions is 7 + (−2) = 5."
+      },
+      {
+        "id": "question-13",
+        "exercise": "Unit 1.4 • Linear Inequalities",
+        "question": "What is the solution set of 5 − 3(x + 2) ≥ 2x + 9 in interval notation?",
+        "options": [
+          "[−2, ∞)",
+          "(−∞, −2]",
+          "(−∞, 2]",
+          "(−∞, −2)"
+        ],
+        "correctAnswer": "B",
+        "answerText": "(−∞, −2]",
+        "explanation": "Expand: 5 − 3x − 6 ≥ 2x + 9 ⇒ −3x − 1 ≥ 2x + 9 ⇒ −5x ≥ 10 ⇒ x ≤ −2, which is (−∞, −2].",
+        "section": "Part 4: Inequalities & Applications (Unit 1.4 • Grade 9 Unit 4)"
+      },
+      {
+        "id": "question-14",
+        "exercise": "Unit 1.4 • Absolute Value Inequalities",
+        "question": "Which absolute value inequality has the solution set graphed on the number line above (closed dots at −3 and 1 shading outward)?",
+        "options": [
+          "|x + 1| ≤ 2",
+          "|x − 1| ≥ 2",
+          "|x + 1| > 2",
+          "|x + 1| ≥ 2"
+        ],
+        "correctAnswer": "D",
+        "answerText": "|x + 1| ≥ 2",
+        "explanation": "The outer rays x ≤ −3 or x ≥ 1 have midpoint (−3 + 1)/2 = −1 and distance 1 − (−1) = 2 from −1, with closed\nendpoints: |x − (−1)| ≥ 2 ⇒ |x + 1| ≥ 2.",
+        "diagram": {
+          "type": "numberLine",
+          "minimum": -5,
+          "maximum": 3,
+          "endpoints": [
+            -3,
+            1
+          ],
+          "closed": true,
+          "shading": "outward"
+        }
+      },
+      {
+        "id": "question-15",
+        "exercise": "Unit 1.4 • Quadratic Inequalities",
+        "question": "Solve the quadratic inequality 2x² + x − 15 ≤ 0.",
+        "options": [
+          "[−3, 5/2]",
+          "(−∞, −3] ∪ [5/2, ∞)",
+          "[−5/2, 3]",
+          "(−3, 5/2)"
+        ],
+        "correctAnswer": "A",
+        "answerText": "[−3, 5/2]",
+        "explanation": "Factor 2x² + x − 15 ≤ 0 as (x + 3)(2x − 5) ≤ 0. Roots are x = −3 and x = 5/2. The product is ≤ 0 between the\nroots inclusive: [−3, 5/2]."
+      },
+      {
+        "id": "question-16",
+        "exercise": "Unit 1.4 • Real-World Applications",
+        "question": "Kebede has saved Birr 6,000 and adds Birr 1,000 per month to buy a tractor costing more than Birr 80,000. What is the minimum whole number of months m he must save to exceed Birr 80,000?",
+        "options": [
+          "74 months",
+          "75 months",
+          "80 months",
+          "73 months -4 -3 -2 -1 0 1 2"
+        ],
+        "correctAnswer": "B",
+        "answerText": "75 months",
+        "explanation": "6,000 + 1,000m > 80,000 ⇒ 1,000m > 74,000 ⇒ m > 74. Since m must be strictly greater than 74, the minimum\nwhole number of months is 75 months."
+      }
+    ],
+    "practiceIntro": "",
+    "practiceQuestions": [],
+    "answerKey": {
+      "1": {
+        "correctAnswer": "A",
+        "answerText": "127",
+        "explanation": "Integers satisfying x² < 10 are A = {−3, −2, −1, 0, 1, 2, 3}, so n(A) = 7. The number of proper subsets is 27 −\n1 = 128 − 1 = 127."
+      },
+      "2": {
+        "correctAnswer": "B",
+        "answerText": "{1, 7}",
+        "explanation": "A ∪ B = {2, 3, 4, 5, 6, 8}. The complement in U = {1..8} contains the elements not in A ∪ B, which is {1, 7}."
+      },
+      "3": {
+        "correctAnswer": "C",
+        "answerText": "33",
+        "explanation": "The symmetric difference M Δ P includes students in M only (18) plus students in P only (15): 18 + 15 = 33."
+      },
+      "4": {
+        "correctAnswer": "A",
+        "answerText": "9",
+        "explanation": "Students playing at least one sport: 40 − 6 = 34. By inclusion-exclusion: n(F ∩ B) = 24 + 19 − 34 = 9."
+      },
+      "5": {
+        "correctAnswer": "B",
+        "answerText": "14/11",
+        "explanation": "Let x = 1.2727... Then 100x = 127.2727... Subtracting gives 99x = 126 ⇒ x = 126/99 = 14/11 (dividing\nnumerator and denominator by 9)."
+      },
+      "6": {
+        "correctAnswer": "A",
+        "answerText": "4√3",
+        "explanation": "√75 = 5√3, 2√12 = 2(2√3) = 4√3, and √27 = 3√3. Combining like radicals: 5√3 − 4√3 + 3√3 = 4√3."
+      },
+      "7": {
+        "correctAnswer": "C",
+        "answerText": "2(√5 + √2)",
+        "explanation": "Multiply numerator and denominator by the conjugate (√5 + √2): 6(√5 + √2) / (5 − 2) = 6(√5 + √2) / 3 = 2(√5\n+ √2)."
+      },
+      "8": {
+        "correctAnswer": "B",
+        "answerText": "9/8",
+        "explanation": "27−2/3 = (33)−2/3 = 3−2 = 1/9, and 163/4 = (24)3/4 = 23 = 8. Inside parentheses: (1/9) · 8 = 8/9. Raising to\npower −1 gives 9/8."
+      },
+      "9": {
+        "correctAnswer": "A",
+        "answerText": "8",
+        "explanation": "Add the two equations: (3x + 2y) + (5x − 2y) = 19 + 5 ⇒ 8x = 24 ⇒ x = 3. Substitute x = 3 into 3(3) + 2y\n= 19 ⇒ 2y = 10 ⇒ y = 5. Thus, x + y = 3 + 5 = 8."
+      },
+      "10": {
+        "correctAnswer": "B",
+        "answerText": "k = ±8",
+        "explanation": "Set discriminant Δ = b² − 4ac = 0: k² − 4(2)(8) = 0 ⇒ k² = 64 ⇒ k = ±8."
+      },
+      "11": {
+        "correctAnswer": "C",
+        "answerText": "{1}",
+        "explanation": "Square both sides: 2x + 7 = (x + 2)² = x² + 4x + 4 ⇒ x² + 2x − 3 = 0 ⇒ (x + 3)(x − 1) = 0. Check for\nextraneous roots: x = −3 gives √1 = −1 (False), while x = 1 gives √9 = 3 (True). Solution set: {1}."
+      },
+      "12": {
+        "correctAnswer": "A",
+        "answerText": "5",
+        "explanation": "Split into two cases: 2x − 5 = 9 ⇒ x = 7 and 2x − 5 = −9 ⇒ x = −2. The sum of solutions is 7 + (−2) = 5."
+      },
+      "13": {
+        "correctAnswer": "B",
+        "answerText": "(−∞, −2]",
+        "explanation": "Expand: 5 − 3x − 6 ≥ 2x + 9 ⇒ −3x − 1 ≥ 2x + 9 ⇒ −5x ≥ 10 ⇒ x ≤ −2, which is (−∞, −2]."
+      },
+      "14": {
+        "correctAnswer": "D",
+        "answerText": "|x + 1| ≥ 2",
+        "explanation": "The outer rays x ≤ −3 or x ≥ 1 have midpoint (−3 + 1)/2 = −1 and distance 1 − (−1) = 2 from −1, with closed\nendpoints: |x − (−1)| ≥ 2 ⇒ |x + 1| ≥ 2."
+      },
+      "15": {
+        "correctAnswer": "A",
+        "answerText": "[−3, 5/2]",
+        "explanation": "Factor 2x² + x − 15 ≤ 0 as (x + 3)(2x − 5) ≤ 0. Roots are x = −3 and x = 5/2. The product is ≤ 0 between the\nroots inclusive: [−3, 5/2].\nKALAB Academy • Track 1 Mastery Test: Foundations, Numbers & Algebra • Page 6 of 7"
+      },
+      "16": {
+        "correctAnswer": "B",
+        "answerText": "75 months",
+        "explanation": "6,000 + 1,000m > 80,000 ⇒ 1,000m > 74,000 ⇒ m > 74. Since m must be strictly greater than 74, the minimum\nwhole number of months is 75 months.\nKALAB Academy • Track 1 Mastery Test: Foundations, Numbers & Algebra • Page 7 of 7"
+      }
+    },
+    "inlineAnswers": []
+  }
+}
