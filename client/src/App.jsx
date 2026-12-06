@@ -43,6 +43,120 @@ const QUESTION_BANK_LOADERS = {
 }
 
 const LETTERS = ['A', 'B', 'C', 'D']
+const SUBJECT_SLUGS = {
+  Mathematics: 'mathematics',
+  English: 'english',
+  Physics: 'physics',
+  Chemistry: 'chemistry',
+  Biology: 'biology',
+  Economics: 'economics',
+  Geography: 'geography',
+  History: 'history',
+  'Computer Science': 'computer-science',
+}
+const SUBJECTS_BY_SLUG = Object.fromEntries(
+  Object.entries(SUBJECT_SLUGS).map(([subject, slug]) => [slug, subject]),
+)
+const COURSE_GROUPS = {
+  'natural-science': {
+    title: 'Natural Science',
+    subjects: ['Physics', 'Chemistry', 'Biology'],
+  },
+  'social-science': {
+    title: 'Social Science',
+    subjects: ['Economics', 'Geography', 'History'],
+  },
+}
+
+function getRouteFromPath(pathname) {
+  const path = pathname.replace(/\/+$/, '') || '/'
+  const segments = path.split('/').filter(Boolean)
+
+  if (path === '/' || path === '/courses') {
+    return { page: { view: 'courses' }, subject: 'Mathematics', mode: 'course' }
+  }
+
+  if (segments[0] === 'exams') {
+    if (segments.length === 1) {
+      return {
+        page: { view: 'exam-subjects', group: 'Exams' },
+        subject: 'Mathematics',
+        mode: 'exams',
+      }
+    }
+
+    const subject = SUBJECTS_BY_SLUG[segments[1]]
+    if (segments.length === 2 && subject) {
+      return {
+        page: { view: 'curriculum', mode: 'exams', parentGroup: 'Exams' },
+        subject,
+        mode: 'exams',
+      }
+    }
+  }
+
+  if (segments[0] === 'courses') {
+    const group = COURSE_GROUPS[segments[1]]
+    if (segments.length === 2 && group) {
+      return {
+        page: { view: 'subjects', group: group.title },
+        subject: 'Mathematics',
+        mode: 'course',
+      }
+    }
+
+    const directSubject = SUBJECTS_BY_SLUG[segments[1]]
+    if (
+      segments.length === 2 &&
+      directSubject &&
+      ['Mathematics', 'English', 'Computer Science'].includes(directSubject)
+    ) {
+      return {
+        page: { view: 'curriculum', mode: 'course', parentGroup: null },
+        subject: directSubject,
+        mode: 'course',
+      }
+    }
+
+    const groupedSubject = group && SUBJECTS_BY_SLUG[segments[2]]
+    if (
+      segments.length === 3 &&
+      groupedSubject &&
+      group.subjects.includes(groupedSubject)
+    ) {
+      return {
+        page: { view: 'curriculum', mode: 'course', parentGroup: group.title },
+        subject: groupedSubject,
+        mode: 'course',
+      }
+    }
+  }
+
+  return { page: { view: 'courses' }, subject: 'Mathematics', mode: 'course' }
+}
+
+function getPathForPage(page, subject, mode) {
+  if (page.view === 'courses') return '/'
+  if (page.view === 'exam-subjects') return '/exams'
+  if (page.view === 'subjects') {
+    const groupSlug = Object.keys(COURSE_GROUPS).find(
+      (slug) => COURSE_GROUPS[slug].title === page.group,
+    )
+    return groupSlug ? `/courses/${groupSlug}` : '/'
+  }
+  if (page.view !== 'curriculum') return '/'
+
+  const subjectSlug = SUBJECT_SLUGS[subject]
+  if (!subjectSlug) return '/'
+  if (mode === 'exams') return `/exams/${subjectSlug}`
+  if (page.parentGroup) {
+    const groupSlug = Object.keys(COURSE_GROUPS).find(
+      (slug) => COURSE_GROUPS[slug].title === page.parentGroup,
+    )
+    if (groupSlug) return `/courses/${groupSlug}/${subjectSlug}`
+  }
+  return `/courses/${subjectSlug}`
+}
 
 function getSubjectTracks(subject) {
   const curriculum = HIGH_SCHOOL_CURRICULUM[subject]
@@ -113,9 +227,12 @@ function getInitialLocalAuthState() {
 }
 
 function App() {
-  const [activeSubject, setActiveSubject] = useState('Mathematics')
-  const [coursePage, setCoursePage] = useState({ view: 'courses' })
-  const [activeMode, setActiveMode] = useState('course')
+  const initialRoute = getRouteFromPath(
+    typeof window === 'undefined' ? '/' : window.location.pathname,
+  )
+  const [activeSubject, setActiveSubject] = useState(initialRoute.subject)
+  const [coursePage, setCoursePage] = useState(initialRoute.page)
+  const [activeMode, setActiveMode] = useState(initialRoute.mode)
   const [activeTrackId, setActiveTrackId] = useState(null)
   const [selectedItem, setSelectedItem] = useState(null)
   const [questionIndex, setQuestionIndex] = useState(0)
@@ -155,6 +272,20 @@ function App() {
   )
   const currentQuestion = questionBank[questionIndex]
   const activeUserId = currentUser?.id
+
+  useEffect(() => {
+    function handlePopState() {
+      const route = getRouteFromPath(window.location.pathname)
+      setActiveSubject(route.subject)
+      setCoursePage(route.page)
+      setActiveMode(route.mode)
+      setActiveTrackId(null)
+      setSelectedItem(null)
+    }
+
+    window.addEventListener('popstate', handlePopState)
+    return () => window.removeEventListener('popstate', handlePopState)
+  }, [])
 
   function saveQuizProgress({ score: completedScore, total }) {
     if (!activeUserId || !progressItemId || !progressItemTitle) return
@@ -216,7 +347,14 @@ function App() {
     setActiveMode(mode)
     setActiveTrackId(null)
     setSelectedItem(null)
-    setCoursePage({ view: 'curriculum', mode, parentGroup })
+    const page = { view: 'curriculum', mode, parentGroup }
+    setCoursePage(page)
+    window.history.pushState({}, '', getPathForPage(page, subject, mode))
+  }
+
+  function navigateToPage(page) {
+    setCoursePage(page)
+    window.history.pushState({}, '', getPathForPage(page, activeSubject, activeMode))
   }
 
   async function handleAuthenticate(credentials) {
@@ -520,7 +658,7 @@ function App() {
           href="#home"
           onClick={(event) => {
             event.preventDefault()
-            setCoursePage({ view: 'courses' })
+            navigateToPage({ view: 'courses' })
             setSelectedItem(null)
           }}
         >
@@ -585,7 +723,7 @@ function App() {
         </section>
         <CourseNavigation
           activeSubject={activeSubject}
-          onPageChange={setCoursePage}
+          onPageChange={navigateToPage}
           onSelectSubject={chooseSubject}
           page={coursePage}
         />
