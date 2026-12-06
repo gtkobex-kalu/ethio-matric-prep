@@ -104,6 +104,8 @@ export default function CourseNavigation({
               className="course-card"
               key={course.id}
               onClick={() => {
+                window.scrollTo({ top: 0, behavior: 'smooth' })
+
                 if (course.subjects) {
                   onPageChange({
                     view: course.id === 'exams' ? 'exam-subjects' : 'subjects',

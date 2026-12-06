@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import './App.css'
 import { HIGH_SCHOOL_CURRICULUM } from './curriculumData.js/curriculumData.js'
 import AuthModal from './components/AuthModal.jsx'
@@ -126,6 +126,7 @@ function App() {
   const [questionBankErrors, setQuestionBankErrors] = useState({})
   const [localAuthState, setLocalAuthState] = useState(getInitialLocalAuthState)
   const [showAuthModal, setShowAuthModal] = useState(false)
+  const topicListRef = useRef(null)
   const { user: currentUser, savedProgress, authError: authStorageError, progressError: progressStorageError } = localAuthState
 
   const tracks = getSubjectTracks(activeSubject)
@@ -254,6 +255,11 @@ function App() {
     setSelectedAnswer(null)
     setScore(0)
     setIsComplete(false)
+  }
+
+  function selectTrack(trackId) {
+    setActiveTrackId(trackId)
+    topicListRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
   function selectAnswer(letter) {
@@ -466,7 +472,7 @@ function App() {
               aria-pressed={activeTrackId === track.id}
               className={`track-button${activeTrackId === track.id ? ' is-selected' : ''}`}
               key={track.id}
-              onClick={() => setActiveTrackId(track.id)}
+              onClick={() => selectTrack(track.id)}
               type="button"
             >
               <span>{track.title}</span>
@@ -474,7 +480,7 @@ function App() {
             </button>
           ))}
         </section>
-        <section className="topic-list" aria-live="polite">
+        <section className="topic-list" aria-live="polite" ref={topicListRef}>
           {activeTrack ? (
             <>
               <p className="eyebrow">{activeSubject}</p>
