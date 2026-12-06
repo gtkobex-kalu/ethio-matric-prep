@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const PDF_PATH = '/pdfs/Track1_Unit1_1_Quiz1_1_Textbook.pdf'
+const PDF_PATH = '/pdfs/Track1_Foundations_Numbers_Algebra.pdf'
 const LETTERS = ['A', 'B', 'C', 'D']
 
 const QUESTIONS = [
@@ -165,6 +165,66 @@ const QUESTIONS = [
       'Students in neither club: 200 − 100 = 100.',
     ],
   },
+  {
+    id: 'quiz-1-1-question-11',
+    exercise: 'Unified Study Guide Q11',
+    question: 'Which operation corresponds to the phrase "Only A" (A but not B)?',
+    options: ['Intersection (A ∩ B)', 'Difference (A − B)', 'Union (A ∪ B)', 'Complement of union'],
+    correctAnswer: 'B',
+    explanation: [
+      '"Only A" means elements in A that are not in B.',
+      'This region is written as A − B.',
+    ],
+  },
+  {
+    id: 'quiz-1-1-question-12',
+    exercise: 'Unified Study Guide Q12',
+    question: 'What is the proper-subset count for a set with 3 elements?',
+    options: ['9', '8', '7', '6'],
+    correctAnswer: 'C',
+    explanation: [
+      'A 3-element set has 2³ = 8 subsets in total.',
+      'Exclude the set itself, giving 8 − 1 = 7 proper subsets.',
+    ],
+  },
+  {
+    id: 'quiz-1-1-question-13',
+    exercise: 'Unified Study Guide Q13',
+    question: 'According to De Morgan&apos;s law, (A ∪ B)′ is equal to:',
+    options: ['A′ ∪ B′', 'A′ ∩ B′', 'A − B', '(A ∩ B)′'],
+    correctAnswer: 'B',
+    explanation: [
+      'The complement of a union is the intersection of the individual complements.',
+      'Therefore, (A ∪ B)′ = A′ ∩ B′.',
+    ],
+  },
+  {
+    id: 'quiz-1-1-question-14',
+    exercise: 'Unified Study Guide Q14',
+    question: 'Which region should be entered first in a two-set Venn diagram word problem?',
+    options: ['Only A', 'Only B', 'The intersection A ∩ B', 'The outside region'],
+    correctAnswer: 'C',
+    explanation: [
+      'Start from the inside out by finding n(A ∩ B).',
+      'Subtract this intersection from n(A) and n(B) to obtain the only-A and only-B regions.',
+    ],
+  },
+  {
+    id: 'quiz-1-1-question-15',
+    exercise: 'Unified Study Guide Q15',
+    question: 'How can "Neither A nor B" be expressed using cardinality?',
+    options: [
+      'n(A) + n(B)',
+      'n(A ∩ B)',
+      'n(A − B)',
+      'n(U) − n(A ∪ B)',
+    ],
+    correctAnswer: 'D',
+    explanation: [
+      'The "neither" region is outside A ∪ B.',
+      'Thus n((A ∪ B)′) = n(U) − n(A ∪ B).',
+    ],
+  },
 ]
 
 export default function SetsQuiz({ onComplete }) {
@@ -204,7 +264,7 @@ export default function SetsQuiz({ onComplete }) {
       </header>
 
       <a className="offline-download" download href={PDF_PATH}>
-        Download Offline PDF (For Low/Unstable Internet)
+        View / Download PDF
       </a>
 
       <div className="lesson-body">
@@ -212,7 +272,7 @@ export default function SetsQuiz({ onComplete }) {
           <h2>Instructions</h2>
           <p>
             Select the single best option (A, B, C, or D) for each question. Check the Answer Key
-            &amp; Explanations only after completing all 10 questions.
+            &amp; Explanations only after completing all 15 questions.
           </p>
           <p>
             <strong>Source:</strong> Grade 9 Mathematics Student Textbook — Unit 1 Exercises

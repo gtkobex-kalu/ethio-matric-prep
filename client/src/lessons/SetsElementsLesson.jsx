@@ -1,4 +1,4 @@
-const PDF_PATH = '/pdfs/Track1_Unit1_1_Lesson1_Upgraded.pdf'
+const PDF_PATH = '/pdfs/Track1_Foundations_Numbers_Algebra.pdf'
 
 function MembershipDiagram() {
   return (
@@ -58,10 +58,29 @@ export default function SetsElementsLesson() {
       </header>
 
       <a className="offline-download" download href={PDF_PATH}>
-        Download Offline PDF (For Low/Unstable Internet)
+        View / Download PDF
       </a>
 
       <div className="lesson-body">
+        <aside className="lesson-roadmap">
+          <p className="lesson-part-label">Unit 1.1 Overview</p>
+          <h2>Curriculum Roadmap</h2>
+          <div className="lesson-roadmap-grid">
+            <section>
+              <strong>Part 1</strong>
+              <p>Sets &amp; set descriptions: membership, roster notation, and set-builder notation.</p>
+            </section>
+            <section>
+              <strong>Part 2</strong>
+              <p>Set types, subsets, Venn diagrams, operations, De Morgan&apos;s laws, and Cartesian products.</p>
+            </section>
+            <section>
+              <strong>Part 3</strong>
+              <p>Cardinality, overlapping and disjoint sets, surveys, and a 3-step strategy.</p>
+            </section>
+          </div>
+        </aside>
+
         <section aria-labelledby="sets-elements-heading" className="lesson-part">
           <p className="lesson-part-label">Part 1</p>
           <h2 id="sets-elements-heading">Sets and Elements</h2>
@@ -212,12 +231,14 @@ export default function SetsElementsLesson() {
 
         <section aria-labelledby="practice-check-heading" className="lesson-part practice-check">
           <p className="lesson-part-label">Practice Check</p>
-          <h2 id="practice-check-heading">Practice Check</h2>
-          <aside className="lesson-callout lesson-note">
-            <p>
-              This PDF contains worked examples but does not include separate practice questions
-              or an answer key.
-            </p>
+          <h2 id="practice-check-heading">Unified Practice Check</h2>
+          <aside className="lesson-callout lesson-example">
+            <ol>
+              <li>Write G = {'{ }'} if G is the set of natural numbers strictly between 5 and 6.</li>
+              <li>Use set-builder notation for {'{1, 2, 3, ..., 10}'}.</li>
+              <li>For A = {'{1, 2, 3}'}, list all 8 subsets.</li>
+              <li>If n(A) = 20, n(B) = 28, and n(A ∪ B) = 36, find n(A ∩ B).</li>
+            </ol>
           </aside>
         </section>
       </div>

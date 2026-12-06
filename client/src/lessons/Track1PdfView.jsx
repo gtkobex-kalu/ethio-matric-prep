@@ -711,6 +711,13 @@ export default function Track1PdfView({ content, contentId, selectedItemTitle })
   const [heading, subtitle] = content.heading.split(/\s*[\u2022\u00b7]\s*/, 2)
   const questions = content.questions.length ? content.questions : content.practiceQuestions
   const isQuiz = content.kind !== 'lesson'
+  const roadmap = contentId.startsWith('M_T1_2')
+    ? ['Natural numbers & integers', 'Rational & irrational numbers', 'Real-number properties & operations']
+    : contentId.startsWith('M_T1_3')
+      ? ['Linear equations', 'Systems of linear equations', 'Non-linear equations', 'Equation applications']
+      : contentId.startsWith('M_T1_4')
+        ? ['Linear inequalities', 'Absolute-value inequalities', 'Quadratic inequalities']
+        : ['Sets & set descriptions', 'Set operations', 'Real-life applications']
   const displayHeading = heading || selectedItemTitle
   const displaySubtitle = subtitle || content.subtitle || (
     content.kind === 'test' ? 'Cumulative Assessment' : isQuiz ? 'Textbook Assessment' : ''
@@ -727,11 +734,25 @@ export default function Track1PdfView({ content, contentId, selectedItemTitle })
         </span>
       </header>
 
-      <a className="offline-download" download href={`/pdfs/${content.filename}`}>
-        Download Offline PDF (For Low/Unstable Internet)
+      <a className="offline-download" href={`/pdfs/${content.filename}`} target="_blank" rel="noreferrer">
+        View / Download PDF
       </a>
 
       <div className="lesson-body pdf-lesson-body">
+        {!isQuiz && (
+          <aside className="lesson-roadmap">
+            <p className="lesson-part-label">Unit Overview</p>
+            <h2>Curriculum Roadmap</h2>
+            <div className="lesson-roadmap-grid">
+              {roadmap.map((part, index) => (
+                <section key={part}>
+                  <strong>Part {index + 1}</strong>
+                  <p>{part}</p>
+                </section>
+              ))}
+            </div>
+          </aside>
+        )}
         {content.pages.map((page, index) => (
           <PdfText
             contentId={contentId}

@@ -1,4 +1,4 @@
-const PDF_PATH = '/pdfs/Track1_Unit1_1_Lesson3_Upgraded.pdf'
+const PDF_PATH = '/pdfs/Track1_Foundations_Numbers_Algebra.pdf'
 
 function CardinalityDiagram({ disjoint = false }) {
   const firstSet = disjoint ? { cx: 90, cy: 100, r: 39 } : { cx: 117, cy: 100, r: 47 }
@@ -82,7 +82,7 @@ export default function SetApplicationsLesson() {
       </header>
 
       <a className="offline-download" download href={PDF_PATH}>
-        Download Offline PDF (For Low/Unstable Internet)
+        View / Download PDF
       </a>
 
       <div className="lesson-body">

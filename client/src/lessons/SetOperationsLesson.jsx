@@ -1,4 +1,4 @@
-const PDF_PATH = '/pdfs/Track1_Unit1_1_Lesson2_Upgraded.pdf'
+const PDF_PATH = '/pdfs/Track1_Foundations_Numbers_Algebra.pdf'
 
 function SetVennDiagram({ kind, caption }) {
   const clipId = `clip-${kind}-b`
@@ -142,7 +142,7 @@ export default function SetOperationsLesson() {
       </header>
 
       <a className="offline-download" download href={PDF_PATH}>
-        Download Offline PDF (For Low/Unstable Internet)
+        View / Download PDF
       </a>
 
       <div className="lesson-body">
