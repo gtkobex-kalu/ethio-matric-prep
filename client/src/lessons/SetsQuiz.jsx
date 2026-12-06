@@ -167,7 +167,7 @@ const QUESTIONS = [
   },
 ]
 
-export default function SetsQuiz() {
+export default function SetsQuiz({ onComplete }) {
   const [selectedOptions, setSelectedOptions] = useState({})
   const answeredCount = QUESTIONS.filter((question) => selectedOptions[question.id]).length
   const correctCount = QUESTIONS.filter(
@@ -176,10 +176,16 @@ export default function SetsQuiz() {
   const allAnswered = answeredCount === QUESTIONS.length
 
   function selectOption(questionId, letter) {
-    setSelectedOptions((currentOptions) => {
-      if (currentOptions[questionId]) return currentOptions
-      return { ...currentOptions, [questionId]: letter }
-    })
+    if (selectedOptions[questionId]) return
+
+    const updatedOptions = { ...selectedOptions, [questionId]: letter }
+    if (Object.keys(updatedOptions).length === QUESTIONS.length) {
+      const finalCorrectCount = QUESTIONS.filter(
+        (question) => updatedOptions[question.id] === question.correctAnswer,
+      ).length
+      onComplete?.({ score: finalCorrectCount, total: QUESTIONS.length })
+    }
+    setSelectedOptions(updatedOptions)
   }
 
   function restartQuiz() {

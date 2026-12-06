@@ -1,10 +1,19 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import './App.css'
 import { HIGH_SCHOOL_CURRICULUM } from './curriculumData.js/curriculumData.js'
+import AuthModal from './components/AuthModal.jsx'
+import CourseNavigation from './components/CourseNavigation.jsx'
 import SetsElementsLesson from './lessons/SetsElementsLesson.jsx'
 import SetOperationsLesson from './lessons/SetOperationsLesson.jsx'
 import SetApplicationsLesson from './lessons/SetApplicationsLesson.jsx'
 import SetsQuiz from './lessons/SetsQuiz.jsx'
+import {
+  authenticateLocally,
+  getLocalProgress,
+  getLocalSession,
+  logoutLocally,
+  saveLocalProgress,
+} from './services/localAuth.js'
 
 const Track1PdfRoute = lazy(() => import('./lessons/Track1PdfRoute.jsx'))
 const TRACK1_PDF_IDS = new Set([
@@ -33,17 +42,6 @@ const QUESTION_BANK_LOADERS = {
   English: () => import('./questionBanks/English.json'),
 }
 
-const SUBJECTS = [
-  'Mathematics',
-  'Physics',
-  'Chemistry',
-  'Biology',
-  'English',
-  'Computer Science',
-  'Economics',
-  'Geography',
-  'History',
-]
 const LETTERS = ['A', 'B', 'C', 'D']
 
 function getSubjectTracks(subject) {
@@ -95,8 +93,29 @@ function getQuestionBank(questions) {
   )
 }
 
+function getInitialLocalAuthState() {
+  try {
+    const user = getLocalSession()
+    return {
+      user,
+      savedProgress: user ? getLocalProgress(user.id) : [],
+      authError: '',
+      progressError: '',
+    }
+  } catch (error) {
+    return {
+      user: null,
+      savedProgress: [],
+      authError: error instanceof Error ? error.message : String(error),
+      progressError: '',
+    }
+  }
+}
+
 function App() {
-  const [activeSubject, setActiveSubject] = useState(SUBJECTS[0])
+  const [activeSubject, setActiveSubject] = useState('Mathematics')
+  const [coursePage, setCoursePage] = useState({ view: 'courses' })
+  const [activeMode, setActiveMode] = useState('course')
   const [activeTrackId, setActiveTrackId] = useState(null)
   const [selectedItem, setSelectedItem] = useState(null)
   const [questionIndex, setQuestionIndex] = useState(0)
@@ -105,9 +124,22 @@ function App() {
   const [isComplete, setIsComplete] = useState(false)
   const [loadedQuestionBanks, setLoadedQuestionBanks] = useState({})
   const [questionBankErrors, setQuestionBankErrors] = useState({})
+  const [localAuthState, setLocalAuthState] = useState(getInitialLocalAuthState)
+  const [showAuthModal, setShowAuthModal] = useState(false)
+  const { user: currentUser, savedProgress, authError: authStorageError, progressError: progressStorageError } = localAuthState
 
   const tracks = getSubjectTracks(activeSubject)
-  const activeTrack = tracks.find((track) => track.id === activeTrackId)
+  const visibleTracks = activeMode === 'exams'
+    ? tracks
+      .map((track) => ({
+        ...track,
+        items: track.items.filter((item) => item.type === 'quiz' || item.type === 'test'),
+      }))
+      .filter((track) => track.items.length > 0)
+    : tracks
+  const activeTrack = visibleTracks.find((track) => track.id === activeTrackId)
+  const progressItemId = selectedItem?.id
+  const progressItemTitle = selectedItem?.title
   const isGenericChallenge = selectedItem &&
     (selectedItem.type === 'quiz' || selectedItem.type === 'test') &&
     selectedItem.id !== 'M_T1_1_Q1' &&
@@ -121,6 +153,32 @@ function App() {
     questionBankLoader && loadedQuestionBank === undefined && !questionBankError,
   )
   const currentQuestion = questionBank[questionIndex]
+  const activeUserId = currentUser?.id
+
+  function saveQuizProgress({ score: completedScore, total }) {
+    if (!activeUserId || !progressItemId || !progressItemTitle) return
+
+    try {
+      const records = saveLocalProgress(activeUserId, {
+        itemId: progressItemId,
+        subject: activeSubject,
+        track: activeTrack?.title ?? '',
+        item: progressItemTitle,
+        score: completedScore,
+        total,
+      })
+      setLocalAuthState((state) => ({
+        ...state,
+        savedProgress: records,
+        progressError: '',
+      }))
+    } catch (error) {
+      setLocalAuthState((state) => ({
+        ...state,
+        progressError: error instanceof Error ? error.message : String(error),
+      }))
+    }
+  }
 
   useEffect(() => {
     if (!questionBankSubject || !questionBankLoader || loadedQuestionBank !== undefined || questionBankError) {
@@ -152,10 +210,41 @@ function App() {
     }
   }, [questionBankSubject, questionBankLoader, loadedQuestionBank, questionBankError])
 
-  function chooseSubject(subject) {
+  function chooseSubject(subject, mode, parentGroup) {
     setActiveSubject(subject)
+    setActiveMode(mode)
     setActiveTrackId(null)
     setSelectedItem(null)
+    setCoursePage({ view: 'curriculum', mode, parentGroup })
+  }
+
+  async function handleAuthenticate(credentials) {
+    const user = await authenticateLocally(credentials)
+    let progress = []
+    let progressError = ''
+    try {
+      progress = getLocalProgress(user.id)
+    } catch (error) {
+      progressError = error instanceof Error ? error.message : String(error)
+    }
+    setLocalAuthState({ user, savedProgress: progress, authError: '', progressError })
+  }
+
+  function handleLogout() {
+    try {
+      logoutLocally()
+      setLocalAuthState({
+        user: null,
+        savedProgress: [],
+        authError: '',
+        progressError: '',
+      })
+    } catch (error) {
+      setLocalAuthState((state) => ({
+        ...state,
+        authError: error instanceof Error ? error.message : String(error),
+      }))
+    }
   }
 
   function openItem(track, item) {
@@ -176,6 +265,7 @@ function App() {
 
   function advanceQuestion() {
     if (questionIndex === questionBank.length - 1) {
+      saveQuizProgress({ score, total: questionBank.length })
       setIsComplete(true)
       return
     }
@@ -192,6 +282,14 @@ function App() {
   }
 
   function renderQuiz() {
+    if (activeMode === 'exams' && !questionBankLoader) {
+      return (
+        <p className="empty-message">
+          Matric practice questions for {activeSubject} are not available in this offline build yet.
+        </p>
+      )
+    }
+
     if (questionBankError) {
       const errorMessage = questionBankError instanceof Error
         ? questionBankError.message
@@ -225,6 +323,9 @@ function App() {
           <button className="primary-button" onClick={restartQuiz} type="button">
             Try again
           </button>
+          {currentUser && !progressStorageError && (
+            <p className="progress-saved-note">Your result was saved on this device.</p>
+          )}
         </div>
       )
     }
@@ -279,7 +380,20 @@ function App() {
   }
 
   function renderCurriculum() {
-    if (tracks.length === 0) {
+    if (visibleTracks.length === 0) {
+      if (activeMode === 'exams') {
+        return (
+          <section className="empty-state">
+            <p className="eyebrow">{activeSubject} · Matric Preparation</p>
+            <h2>Exam practice coming soon</h2>
+            <p>
+              Matric quizzes and mastery tests for {activeSubject} have not been published yet.
+              Available course lessons remain accessible from Courses.
+            </p>
+          </section>
+        )
+      }
+
       return (
         <section className="empty-state">
           <p className="eyebrow">{activeSubject}</p>
@@ -311,7 +425,7 @@ function App() {
           ) : selectedItem.id === 'M_T1_1_L3' ? (
             <SetApplicationsLesson />
           ) : selectedItem.id === 'M_T1_1_Q1' ? (
-            <SetsQuiz />
+            <SetsQuiz onComplete={saveQuizProgress} />
           ) : TRACK1_PDF_IDS.has(selectedItem.id) ? (
             <Suspense fallback={<p className="empty-message" role="status">Loading lesson content…</p>}>
               <Track1PdfRoute item={selectedItem} />
@@ -344,8 +458,10 @@ function App() {
     return (
       <div className="curriculum-layout">
         <section className="track-list" aria-label={`${activeSubject} curriculum tracks`}>
-          <p className="eyebrow">Curriculum tracks</p>
-          {tracks.map((track) => (
+          <p className="eyebrow">
+            {activeMode === 'exams' ? 'Matric preparation tracks' : 'Curriculum tracks'}
+          </p>
+          {visibleTracks.map((track) => (
             <button
               aria-pressed={activeTrackId === track.id}
               className={`track-button${activeTrackId === track.id ? ' is-selected' : ''}`}
@@ -398,36 +514,84 @@ function App() {
           href="#home"
           onClick={(event) => {
             event.preventDefault()
-            chooseSubject(SUBJECTS[0])
+            setCoursePage({ view: 'courses' })
+            setSelectedItem(null)
           }}
         >
           <span className="brand-mark">K</span>
           <span>Kalab Academy</span>
         </a>
-        <nav aria-label="Main navigation" className="subject-nav">
-          {SUBJECTS.map((subject) => (
+        <div className="header-actions">
+          {currentUser ? (
+            <div className="user-profile">
+              <span aria-hidden="true" className="user-avatar">
+                {currentUser.displayName.charAt(0).toUpperCase()}
+              </span>
+              <span className="user-name" title={currentUser.email}>
+                {currentUser.displayName}
+              </span>
+              <button className="logout-button" onClick={handleLogout} type="button">
+                Logout
+              </button>
+            </div>
+          ) : (
             <button
-              aria-current={activeSubject === subject ? 'page' : undefined}
-              className={`nav-button${activeSubject === subject ? ' is-active' : ''}`}
-              key={subject}
-              onClick={() => chooseSubject(subject)}
+              className="login-button"
+              onClick={() => setShowAuthModal(true)}
               type="button"
             >
-              {subject}
+              Login / Sign Up
             </button>
-          ))}
-        </nav>
+          )}
+        </div>
       </header>
 
       <main className="main-content" id="home">
         <section className="page-heading">
-          <p className="eyebrow">Learn at your pace</p>
-          <h1>{activeSubject}</h1>
-          <p>Explore curriculum tracks, study lessons, and check your understanding.</p>
+          <p className="eyebrow">
+            {coursePage.view === 'courses' ? 'Learn at your pace' : 'KALAB Academy'}
+          </p>
+          <h1>
+            {coursePage.view === 'courses'
+              ? 'Choose your course'
+              : coursePage.view === 'curriculum'
+                ? activeMode === 'exams' ? `${activeSubject} Matric Preparation` : activeSubject
+                : coursePage.group}
+          </h1>
+          <p>
+            {coursePage.view === 'courses'
+              ? 'Choose a course to explore its tracks, lessons, and practice.'
+              : coursePage.view === 'curriculum' && activeMode === 'exams'
+                ? 'Practice with available matric-style quizzes and mastery tests.'
+                : 'Explore curriculum tracks, study lessons, and check your understanding.'}
+          </p>
+          {currentUser && savedProgress.length > 0 && (
+            <p className="progress-summary">
+              {savedProgress.length} practice {savedProgress.length === 1 ? 'result' : 'results'} saved on this device
+            </p>
+          )}
+          {authStorageError && (
+            <p className="auth-storage-alert" role="alert">{authStorageError}</p>
+          )}
+          {progressStorageError && (
+            <p className="auth-storage-alert" role="alert">{progressStorageError}</p>
+          )}
         </section>
-        {renderCurriculum()}
+        <CourseNavigation
+          activeSubject={activeSubject}
+          onPageChange={setCoursePage}
+          onSelectSubject={chooseSubject}
+          page={coursePage}
+        />
+        {coursePage.view === 'curriculum' && renderCurriculum()}
       </main>
       <footer className="site-footer">Kalab Academy · Learn, practice, and progress</footer>
+      {showAuthModal && (
+        <AuthModal
+          onAuthenticate={handleAuthenticate}
+          onClose={() => setShowAuthModal(false)}
+        />
+      )}
     </div>
   )
 }
