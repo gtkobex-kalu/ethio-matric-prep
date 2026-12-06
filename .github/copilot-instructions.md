@@ -41,6 +41,17 @@ The initial units covered by Math Track 1 are:
 - Unit 1.3: Linear & Non-Linear Equations
 - Unit 1.4: Inequalities
 
+## Mandatory pre-completion verification checklist
+
+Before completing or publishing any future Math track or other subject:
+
+- Diff every unit against the approved Style A template and confirm no later unit is left with old/incomplete formatting, data, diagrams, tables, or components.
+- Confirm every lesson, unit quiz, and mastery test has working **← Previous** and **Next →** buttons in the correct sequential order.
+- Verify every Track Mastery Test contains exactly 30 questions; standalone subject mock tests contain 60 questions each.
+- Build and inspect the rendered app; verify lesson depth, Unified Practice Checks with answers, quiz/test counts, vertical A–D choices, varied correct-answer positions, hidden-until-answered explanations, and working PDF links.
+
+The Track 1 audit caught three release-blocking misses that must not recur: Units 1.2–1.4 were left in old formatting, Previous/Next buttons were omitted, and the Track 1 Mastery Test remained at 16 questions instead of 30.
+
 ## Strict mock-test subject list
 
 Mock tests exist only for these 12 subjects:

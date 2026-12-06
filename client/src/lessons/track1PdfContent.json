@@ -1279,7 +1279,7 @@
     "subtitle": "Cumulative Assessment",
     "track": "Track 1: Foundations, Numbers & Algebra",
     "pages": [
-      "TRACK 1: FOUNDATIONS, NUMBERS & ALGEBRA • CUMULATIVE ASSESSMENT\nComprehensive Assessment Across Units 1.1–1.4 (Grade 9 Units 1–4) • 16 Multiple-Choice Questions\nMASTERY TEST INSTRUCTIONS\nThis cumulative test evaluates mastery across all four units of Track 1: Sets & Set Operations (1.1), The\nReal Number System (1.2), Linear & Non-Linear Equations (1.3), and Inequalities (1.4). Complete all 16\nquestions and verify your work using the step-by-step Answer Key at the end. \nPart 1: Sets & Set Operations (Unit 1.1 • Grade 9 Unit 1)"
+      "TRACK 1: FOUNDATIONS, NUMBERS & ALGEBRA • CUMULATIVE ASSESSMENT\nComprehensive Assessment Across Units 1.1–1.4 (Grade 9 Units 1–4) • 30 Multiple-Choice Questions\nMASTERY TEST INSTRUCTIONS\nThis cumulative test evaluates mastery across all four units of Track 1: Sets & Set Operations (1.1), The\nReal Number System (1.2), Linear & Non-Linear Equations (1.3), and Inequalities (1.4). Complete all 30\nquestions and verify your work using the step-by-step Answer Key at the end.\nPart 1: Sets & Set Operations (Unit 1.1 • Grade 9 Unit 1)"
     ],
     "questions": [
       {
@@ -1294,7 +1294,7 @@
         ],
         "correctAnswer": "A",
         "answerText": "127",
-        "explanation": "Integers satisfying x² < 10 are A = {−3, −2, −1, 0, 1, 2, 3}, so n(A) = 7. The number of proper subsets is 27 −\n1 = 128 − 1 = 127."
+        "explanation": "Integers satisfying x² < 10 are A = {−3, −2, −1, 0, 1, 2, 3}, so n(A) = 7. The number of proper subsets is 2⁷ − 1 = 128 − 1 = 127."
       },
       {
         "id": "question-2",
@@ -1349,6 +1349,62 @@
         "explanation": "Students playing at least one sport: 40 − 6 = 34. By inclusion-exclusion: n(F ∩ B) = 24 + 19 − 34 = 9."
       },
       {
+        "id": "question-17",
+        "exercise": "Unit 1.1 • Subsets",
+        "question": "A set S has 4 elements. How many proper subsets does S have?",
+        "options": [
+          "16",
+          "8",
+          "15",
+          "14"
+        ],
+        "correctAnswer": "C",
+        "answerText": "15",
+        "explanation": "A set with n elements has 2ⁿ subsets. For n = 4, there are 2⁴ = 16 subsets. Excluding S itself leaves 16 − 1 = 15 proper subsets."
+      },
+      {
+        "id": "question-18",
+        "exercise": "Unit 1.1 • Cardinality",
+        "question": "If n(A) = 24, n(B) = 18, and n(A ∩ B) = 7, what is n(A ∪ B)?",
+        "options": [
+          "42",
+          "35",
+          "31",
+          "49"
+        ],
+        "correctAnswer": "B",
+        "answerText": "35",
+        "explanation": "Use inclusion-exclusion: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 24 + 18 − 7 = 35."
+      },
+      {
+        "id": "question-19",
+        "exercise": "Unit 1.1 • Cartesian Products",
+        "question": "If A has 3 elements and B has 4 elements, how many ordered pairs are in A × B?",
+        "options": [
+          "7",
+          "9",
+          "10",
+          "12"
+        ],
+        "correctAnswer": "D",
+        "answerText": "12",
+        "explanation": "Each of the 3 elements of A pairs with all 4 elements of B, so |A × B| = |A| × |B| = 3 × 4 = 12."
+      },
+      {
+        "id": "question-20",
+        "exercise": "Unit 1.1 • Set Difference",
+        "question": "For A = {1, 2, 3} and B = {2, 4}, what is A − B?",
+        "options": [
+          "{1, 3}",
+          "{2}",
+          "{1, 2, 3, 4}",
+          "{4}"
+        ],
+        "correctAnswer": "A",
+        "answerText": "{1, 3}",
+        "explanation": "A − B contains the elements in A that are not in B. Removing the shared element 2 from A leaves {1, 3}."
+      },
+      {
         "id": "question-5",
         "exercise": "Unit 1.2 • Repeating Decimals to Fractions",
         "question": "Which simplified fraction is equivalent to the repeating decimal 1.272727... (1.27)?",
@@ -1394,16 +1450,72 @@
       {
         "id": "question-8",
         "exercise": "Unit 1.2 • Laws of Exponents",
-        "question": "Evaluate (27−2/3 · 163/4)−1.",
+        "question": "Evaluate (27^(−2/3) · 16^(3/4))^(−1).",
         "options": [
           "8/9",
           "9/8",
           "72",
-          "1/72 Part 3: Linear & Non-Linear Equations (Unit 1.3 • Grade 9 Unit 3)"
+          "1/72"
         ],
         "correctAnswer": "B",
         "answerText": "9/8",
-        "explanation": "27−2/3 = (33)−2/3 = 3−2 = 1/9, and 163/4 = (24)3/4 = 23 = 8. Inside parentheses: (1/9) · 8 = 8/9. Raising to\npower −1 gives 9/8."
+        "explanation": "27^(−2/3) = (3³)^(−2/3) = 3^(−2) = 1/9, and 16^(3/4) = (2⁴)^(3/4) = 2³ = 8. Inside the parentheses, (1/9) · 8 = 8/9. Raising this result to the power −1 gives 9/8."
+      },
+      {
+        "id": "question-21",
+        "exercise": "Unit 1.2 • Rational and Irrational Numbers",
+        "question": "Which number is irrational?",
+        "options": [
+          "0.125",
+          "√49",
+          "−3/8",
+          "√11"
+        ],
+        "correctAnswer": "D",
+        "answerText": "√11",
+        "explanation": "0.125 = 1/8, −3/8 is a ratio of integers, and √49 = 7, so all three are rational. Since 11 is not a perfect square, √11 is irrational."
+      },
+      {
+        "id": "question-22",
+        "exercise": "Unit 1.2 • Euclid’s Division Lemma",
+        "question": "When 143 is divided by 12, what quotient q and remainder r satisfy 143 = 12q + r?",
+        "options": [
+          "q = 10, r = 23",
+          "q = 12, r = −1",
+          "q = 11, r = 11",
+          "q = 11, r = 12"
+        ],
+        "correctAnswer": "C",
+        "answerText": "q = 11, r = 11",
+        "explanation": "12 × 11 = 132 and 143 − 132 = 11. Thus 143 = 12(11) + 11, with 0 ≤ 11 < 12 as required."
+      },
+      {
+        "id": "question-23",
+        "exercise": "Unit 1.2 • Greatest Common Factor",
+        "question": "What is the greatest common factor of 84 and 126?",
+        "options": [
+          "42",
+          "21",
+          "14",
+          "6"
+        ],
+        "correctAnswer": "A",
+        "answerText": "42",
+        "explanation": "Prime factorize: 84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. The common prime factors with the smallest exponents give 2 × 3 × 7 = 42."
+      },
+      {
+        "id": "question-24",
+        "exercise": "Unit 1.2 • Terminating Decimals",
+        "question": "Write 0.125 as a fraction in simplest form.",
+        "options": [
+          "125/10",
+          "1/8",
+          "5/25",
+          "12/5"
+        ],
+        "correctAnswer": "B",
+        "answerText": "1/8",
+        "explanation": "Write 0.125 as 125/1000. Divide numerator and denominator by 125 to obtain 1/8."
       },
       {
         "id": "question-9",
@@ -1461,6 +1573,48 @@
         "correctAnswer": "A",
         "answerText": "5",
         "explanation": "Split into two cases: 2x − 5 = 9 ⇒ x = 7 and 2x − 5 = −9 ⇒ x = −2. The sum of solutions is 7 + (−2) = 5."
+      },
+      {
+        "id": "question-25",
+        "exercise": "Unit 1.3 • Linear Equations",
+        "question": "Solve 3(2x − 1) = 15.",
+        "options": [
+          "x = 2",
+          "x = 3",
+          "x = 4",
+          "x = 8"
+        ],
+        "correctAnswer": "B",
+        "answerText": "x = 3",
+        "explanation": "Expand: 6x − 3 = 15. Add 3 to both sides to get 6x = 18, then divide by 6: x = 3."
+      },
+      {
+        "id": "question-26",
+        "exercise": "Unit 1.3 • Systems of Equations",
+        "question": "If x + y = 7 and x − y = 1, what is the value of xy?",
+        "options": [
+          "7",
+          "10",
+          "9",
+          "12"
+        ],
+        "correctAnswer": "D",
+        "answerText": "12",
+        "explanation": "Add the equations: 2x = 8, so x = 4. Substitute into x + y = 7 to get y = 3. Therefore, xy = 4 × 3 = 12."
+      },
+      {
+        "id": "question-27",
+        "exercise": "Unit 1.3 • Quadratic Equations",
+        "question": "What is the sum of the solutions of x² − 5x + 6 = 0?",
+        "options": [
+          "5",
+          "6",
+          "−5",
+          "3"
+        ],
+        "correctAnswer": "A",
+        "answerText": "5",
+        "explanation": "Factor x² − 5x + 6 = (x − 2)(x − 3) = 0, so the roots are 2 and 3. Their sum is 2 + 3 = 5."
       },
       {
         "id": "question-13",
@@ -1524,11 +1678,53 @@
           "74 months",
           "75 months",
           "80 months",
-          "73 months -4 -3 -2 -1 0 1 2"
+          "73 months"
         ],
         "correctAnswer": "B",
         "answerText": "75 months",
         "explanation": "6,000 + 1,000m > 80,000 ⇒ 1,000m > 74,000 ⇒ m > 74. Since m must be strictly greater than 74, the minimum\nwhole number of months is 75 months."
+      },
+      {
+        "id": "question-28",
+        "exercise": "Unit 1.4 • Linear Inequalities",
+        "question": "Solve −2x + 5 > 11.",
+        "options": [
+          "x > −3",
+          "x > 3",
+          "x < −3",
+          "x < 3"
+        ],
+        "correctAnswer": "C",
+        "answerText": "x < −3",
+        "explanation": "Subtract 5: −2x > 6. Divide by −2 and reverse the inequality sign, giving x < −3."
+      },
+      {
+        "id": "question-29",
+        "exercise": "Unit 1.4 • Absolute Value Inequalities",
+        "question": "Solve |2x − 1| < 3 in interval notation.",
+        "options": [
+          "(−2, 1)",
+          "[−1, 2]",
+          "(−1, 2]",
+          "(−1, 2)"
+        ],
+        "correctAnswer": "D",
+        "answerText": "(−1, 2)",
+        "explanation": "Rewrite the absolute value inequality as −3 < 2x − 1 < 3. Add 1 throughout to get −2 < 2x < 4, then divide by 2: −1 < x < 2. Both endpoints are excluded."
+      },
+      {
+        "id": "question-30",
+        "exercise": "Unit 1.4 • Quadratic Inequalities",
+        "question": "Solve (x − 1)(x − 3) ≥ 0.",
+        "options": [
+          "(1, 3)",
+          "(−∞, 1] ∪ [3, ∞)",
+          "[1, 3]",
+          "(−∞, 1) ∪ (3, ∞)"
+        ],
+        "correctAnswer": "B",
+        "answerText": "(−∞, 1] ∪ [3, ∞)",
+        "explanation": "The critical values are x = 1 and x = 3. The product is non-negative outside the roots; because the inequality includes equality, include both roots: (−∞, 1] ∪ [3, ∞)."
       }
     ],
     "practiceIntro": "",
@@ -1537,7 +1733,7 @@
       "1": {
         "correctAnswer": "A",
         "answerText": "127",
-        "explanation": "Integers satisfying x² < 10 are A = {−3, −2, −1, 0, 1, 2, 3}, so n(A) = 7. The number of proper subsets is 27 −\n1 = 128 − 1 = 127."
+        "explanation": "Integers satisfying x² < 10 are A = {−3, −2, −1, 0, 1, 2, 3}, so n(A) = 7. The number of proper subsets is 2⁷ − 1 = 128 − 1 = 127."
       },
       "2": {
         "correctAnswer": "B",
@@ -1555,64 +1751,134 @@
         "explanation": "Students playing at least one sport: 40 − 6 = 34. By inclusion-exclusion: n(F ∩ B) = 24 + 19 − 34 = 9."
       },
       "5": {
+        "correctAnswer": "C",
+        "answerText": "15",
+        "explanation": "A set with n elements has 2ⁿ subsets. For n = 4, there are 2⁴ = 16 subsets. Excluding S itself leaves 16 − 1 = 15 proper subsets."
+      },
+      "6": {
+        "correctAnswer": "B",
+        "answerText": "35",
+        "explanation": "Use inclusion-exclusion: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 24 + 18 − 7 = 35."
+      },
+      "7": {
+        "correctAnswer": "D",
+        "answerText": "12",
+        "explanation": "Each of the 3 elements of A pairs with all 4 elements of B, so |A × B| = |A| × |B| = 3 × 4 = 12."
+      },
+      "8": {
+        "correctAnswer": "A",
+        "answerText": "{1, 3}",
+        "explanation": "A − B contains the elements in A that are not in B. Removing the shared element 2 from A leaves {1, 3}."
+      },
+      "9": {
         "correctAnswer": "B",
         "answerText": "14/11",
         "explanation": "Let x = 1.2727... Then 100x = 127.2727... Subtracting gives 99x = 126 ⇒ x = 126/99 = 14/11 (dividing\nnumerator and denominator by 9)."
       },
-      "6": {
+      "10": {
         "correctAnswer": "A",
         "answerText": "4√3",
         "explanation": "√75 = 5√3, 2√12 = 2(2√3) = 4√3, and √27 = 3√3. Combining like radicals: 5√3 − 4√3 + 3√3 = 4√3."
       },
-      "7": {
+      "11": {
         "correctAnswer": "C",
         "answerText": "2(√5 + √2)",
         "explanation": "Multiply numerator and denominator by the conjugate (√5 + √2): 6(√5 + √2) / (5 − 2) = 6(√5 + √2) / 3 = 2(√5\n+ √2)."
       },
-      "8": {
+      "12": {
         "correctAnswer": "B",
         "answerText": "9/8",
-        "explanation": "27−2/3 = (33)−2/3 = 3−2 = 1/9, and 163/4 = (24)3/4 = 23 = 8. Inside parentheses: (1/9) · 8 = 8/9. Raising to\npower −1 gives 9/8."
+        "explanation": "27^(−2/3) = (3³)^(−2/3) = 3^(−2) = 1/9, and 16^(3/4) = (2⁴)^(3/4) = 2³ = 8. Inside the parentheses, (1/9) · 8 = 8/9. Raising this result to the power −1 gives 9/8."
       },
-      "9": {
+      "13": {
+        "correctAnswer": "D",
+        "answerText": "√11",
+        "explanation": "0.125 = 1/8, −3/8 is a ratio of integers, and √49 = 7, so all three are rational. Since 11 is not a perfect square, √11 is irrational."
+      },
+      "14": {
+        "correctAnswer": "C",
+        "answerText": "q = 11, r = 11",
+        "explanation": "12 × 11 = 132 and 143 − 132 = 11. Thus 143 = 12(11) + 11, with 0 ≤ 11 < 12 as required."
+      },
+      "15": {
+        "correctAnswer": "A",
+        "answerText": "42",
+        "explanation": "Prime factorize: 84 = 2² × 3 × 7 and 126 = 2 × 3² × 7. The common prime factors with the smallest exponents give 2 × 3 × 7 = 42."
+      },
+      "16": {
+        "correctAnswer": "B",
+        "answerText": "1/8",
+        "explanation": "Write 0.125 as 125/1000. Divide numerator and denominator by 125 to obtain 1/8."
+      },
+      "17": {
         "correctAnswer": "A",
         "answerText": "8",
         "explanation": "Add the two equations: (3x + 2y) + (5x − 2y) = 19 + 5 ⇒ 8x = 24 ⇒ x = 3. Substitute x = 3 into 3(3) + 2y\n= 19 ⇒ 2y = 10 ⇒ y = 5. Thus, x + y = 3 + 5 = 8."
       },
-      "10": {
+      "18": {
         "correctAnswer": "B",
         "answerText": "k = ±8",
         "explanation": "Set discriminant Δ = b² − 4ac = 0: k² − 4(2)(8) = 0 ⇒ k² = 64 ⇒ k = ±8."
       },
-      "11": {
+      "19": {
         "correctAnswer": "C",
         "answerText": "{1}",
         "explanation": "Square both sides: 2x + 7 = (x + 2)² = x² + 4x + 4 ⇒ x² + 2x − 3 = 0 ⇒ (x + 3)(x − 1) = 0. Check for\nextraneous roots: x = −3 gives √1 = −1 (False), while x = 1 gives √9 = 3 (True). Solution set: {1}."
       },
-      "12": {
+      "20": {
         "correctAnswer": "A",
         "answerText": "5",
         "explanation": "Split into two cases: 2x − 5 = 9 ⇒ x = 7 and 2x − 5 = −9 ⇒ x = −2. The sum of solutions is 7 + (−2) = 5."
       },
-      "13": {
+      "21": {
+        "correctAnswer": "B",
+        "answerText": "x = 3",
+        "explanation": "Expand: 6x − 3 = 15. Add 3 to both sides to get 6x = 18, then divide by 6: x = 3."
+      },
+      "22": {
+        "correctAnswer": "D",
+        "answerText": "12",
+        "explanation": "Add the equations: 2x = 8, so x = 4. Substitute into x + y = 7 to get y = 3. Therefore, xy = 4 × 3 = 12."
+      },
+      "23": {
+        "correctAnswer": "A",
+        "answerText": "5",
+        "explanation": "Factor x² − 5x + 6 = (x − 2)(x − 3) = 0, so the roots are 2 and 3. Their sum is 2 + 3 = 5."
+      },
+      "24": {
         "correctAnswer": "B",
         "answerText": "(−∞, −2]",
         "explanation": "Expand: 5 − 3x − 6 ≥ 2x + 9 ⇒ −3x − 1 ≥ 2x + 9 ⇒ −5x ≥ 10 ⇒ x ≤ −2, which is (−∞, −2]."
       },
-      "14": {
+      "25": {
         "correctAnswer": "D",
         "answerText": "|x + 1| ≥ 2",
         "explanation": "The outer rays x ≤ −3 or x ≥ 1 have midpoint (−3 + 1)/2 = −1 and distance 1 − (−1) = 2 from −1, with closed\nendpoints: |x − (−1)| ≥ 2 ⇒ |x + 1| ≥ 2."
       },
-      "15": {
+      "26": {
         "correctAnswer": "A",
         "answerText": "[−3, 5/2]",
-        "explanation": "Factor 2x² + x − 15 ≤ 0 as (x + 3)(2x − 5) ≤ 0. Roots are x = −3 and x = 5/2. The product is ≤ 0 between the\nroots inclusive: [−3, 5/2].\nKALAB Academy • Track 1 Mastery Test: Foundations, Numbers & Algebra • Page 6 of 7"
+        "explanation": "Factor 2x² + x − 15 ≤ 0 as (x + 3)(2x − 5) ≤ 0. Roots are x = −3 and x = 5/2. The product is ≤ 0 between the\nroots inclusive: [−3, 5/2]."
       },
-      "16": {
+      "27": {
         "correctAnswer": "B",
         "answerText": "75 months",
-        "explanation": "6,000 + 1,000m > 80,000 ⇒ 1,000m > 74,000 ⇒ m > 74. Since m must be strictly greater than 74, the minimum\nwhole number of months is 75 months.\nKALAB Academy • Track 1 Mastery Test: Foundations, Numbers & Algebra • Page 7 of 7"
+        "explanation": "6,000 + 1,000m > 80,000 ⇒ 1,000m > 74,000 ⇒ m > 74. Since m must be strictly greater than 74, the minimum\nwhole number of months is 75 months."
+      },
+      "28": {
+        "correctAnswer": "C",
+        "answerText": "x < −3",
+        "explanation": "Subtract 5: −2x > 6. Divide by −2 and reverse the inequality sign, giving x < −3."
+      },
+      "29": {
+        "correctAnswer": "D",
+        "answerText": "(−1, 2)",
+        "explanation": "Rewrite the absolute value inequality as −3 < 2x − 1 < 3. Add 1 throughout to get −2 < 2x < 4, then divide by 2: −1 < x < 2. Both endpoints are excluded."
+      },
+      "30": {
+        "correctAnswer": "B",
+        "answerText": "(−∞, 1] ∪ [3, ∞)",
+        "explanation": "The critical values are x = 1 and x = 3. The product is non-negative outside the roots; because the inequality includes equality, include both roots: (−∞, 1] ∪ [3, ∞)."
       }
     },
     "inlineAnswers": []

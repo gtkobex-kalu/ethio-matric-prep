@@ -1018,6 +1018,55 @@
   background: #fefce8;
 }
 
+.lesson-strategy {
+  border-color: #d97706;
+  background: #fffbeb;
+}
+
+.track-item-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.track-item-navigation button {
+  min-width: 124px;
+  padding: 11px 16px;
+  border: 1px solid #2563eb;
+  border-radius: 9px;
+  color: #1d4ed8;
+  background: #eff6ff;
+  font-weight: 700;
+}
+
+.track-item-navigation button:disabled {
+  border-color: #cbd5e1;
+  color: #94a3b8;
+  background: #f8fafc;
+  cursor: not-allowed;
+}
+
+.track-item-navigation span {
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .track-item-navigation {
+    flex-wrap: wrap;
+  }
+
+  .track-item-navigation span {
+    order: -1;
+    width: 100%;
+  }
+}
+
 .lesson-inline-list {
   display: flex;
   flex-wrap: wrap;
@@ -1270,8 +1319,8 @@
 }
 
 .survey-table thead {
-  color: #0f172a;
-  background: #eff6ff;
+  color: #fff;
+  background: #0f172a;
 }
 
 .survey-table tbody th {
@@ -1424,11 +1473,6 @@
   line-height: 1.7;
 }
 
-.pdf-source-page + .pdf-source-page {
-  padding-top: 18px;
-  border-top: 1px solid #e2e8f0;
-}
-
 .pdf-source-page p,
 .pdf-source-page ul {
   margin: 0;
@@ -1475,8 +1519,8 @@
 }
 
 .pdf-table th {
-  color: #0f172a;
-  background: #eff6ff;
+  color: #fff;
+  background: #0f172a;
   font-weight: 700;
 }
 

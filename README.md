@@ -32,6 +32,17 @@ Math Track 1 is the master code and visual template for future KALAB Academy tra
 
 Future lessons must reproduce Track 1's Style A layout, textbook depth, step-by-step worked examples, inline SVG diagrams, Unified Practice Checks, 15-question unit quizzes, hidden explanations, and working PDF links.
 
+### Mandatory pre-completion verification checklist
+
+Before publishing any future Math track or other subject, verify all of the following:
+
+- Compare every lesson with the approved template; do not leave later units in old, incomplete formatting or data.
+- Confirm every lesson, unit quiz, and mastery test has working **← Previous** and **Next →** navigation in sequence.
+- Verify each Track Mastery Test has exactly 30 questions (standalone subject mock tests have 60, not 30).
+- Check lesson depth, callout/table/diagram rendering, question counts, randomized A–D answer positions, hidden-until-answered explanations, and working PDF links in the built app.
+
+This checklist records the misses caught in the Track 1 audit: Units 1.2–1.4 were left in old formatting, Previous/Next buttons were omitted, and the Track 1 Mastery Test remained at 16 questions instead of 30. These are release blockers, not optional polish.
+
 ### Strict mock-test subjects
 
 The platform recognizes mock tests only for:

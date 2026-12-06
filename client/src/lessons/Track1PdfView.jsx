@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 
 const LETTERS = ['A', 'B', 'C', 'D']
 
@@ -27,23 +27,73 @@ const STRUCTURED_TABLES = {
       ['x < a / x ≤ a', '(−∞, a) / (−∞, a]', 'Ray extending left from a (open/filled)', 'Unbounded to the left'],
     ],
   },
-  'M_T1_4_L3': {
-    marker: 'Factors / Intervals',
-    endMarker: 'Step 3:',
-    headers: ['Factor', 'x < −3', 'x = −3', '−3 < x < 4', 'x = 4', 'x > 4'],
+  'M_T1_4_L3': [
+    {
+      marker: 'Factors / Intervals',
+      endMarker: 'Step 3:',
+      headers: ['Factor', 'x < −3', 'x = −3', '−3 < x < 4', 'x = 4', 'x > 4'],
+      rows: [
+        ['x − 4', '−', '−', '−', '0', '+'],
+        ['x + 3', '−', '0', '+', '+', '+'],
+        ['(x − 4)(x + 3)', '+', '0', '−', '0', '+'],
+      ],
+    },
+    {
+      marker: 'Everyday Phrase Symbol Everyday Phrase Symbol',
+      endMarker: 'WORKED EXAMPLE 2:',
+      headers: ['Everyday phrase', 'Symbol', 'Everyday phrase', 'Symbol'],
+      rows: [
+        ['is less than / fewer than', '<', 'is greater than / exceeds', '>'],
+        ['is at most / no more than / maximum', '≤', 'is at least / no less than / minimum', '≥'],
+      ],
+    },
+  ],
+  'M_T1_2_L1': {
+    marker: 'Divisor Divisibility Test Rule',
+    endMarker: '4. Prime Factorization',
+    headers: ['Divisor', 'Divisibility test', 'Example using 2,334'],
     rows: [
-      ['x − 4', '−', '−', '−', '0', '+'],
-      ['x + 3', '−', '0', '+', '+', '+'],
-      ['(x − 4)(x + 3)', '+', '0', '−', '0', '+'],
+      ['2', 'The last digit is even.', '4 → divisible'],
+      ['3', 'The sum of the digits is divisible by 3.', '2 + 3 + 3 + 4 = 12 → divisible'],
+      ['4', 'The last two digits form a number divisible by 4.', '34 → not divisible'],
+      ['5', 'The last digit is 0 or 5.', '4 → not divisible'],
+      ['6', 'The number is divisible by both 2 and 3.', 'Divisible by 2 and 3'],
+      ['8', 'The last three digits form a number divisible by 8.', '334 → not divisible'],
+      ['9', 'The sum of the digits is divisible by 9.', '12 → not divisible'],
+      ['10', 'The last digit is 0.', '4 → not divisible'],
+    ],
+  },
+  'M_T1_3_L2': {
+    marker: 'x 0 1 2 3 4 5 6',
+    endMarker: '2. Substitution',
+    headers: ['x', '0', '1', '2', '3', '4', '5', '6'],
+    rows: [
+      ['y = −2x + 15', '15', '13', '11', '9', '7', '5', '3'],
+      ['y = 3x − 5', '−5', '−2', '1', '4', '7', '10', '13'],
+    ],
+  },
+  'M_T1_4_L2': {
+    marker: 'CORE EQUIVALENCE RULES',
+    endMarker: 'WORKED EXAMPLE 1:',
+    headers: ['Form', 'Equivalent compound form', 'Connector', 'Solution shape'],
+    rows: [
+      ['|k| < c', '−c < k < c', 'AND (intersection)', 'One bounded open interval'],
+      ['|k| ≤ c', '−c ≤ k ≤ c', 'AND (intersection)', 'One bounded closed interval'],
+      ['|k| > c', 'k < −c or k > c', 'OR (union)', 'Two disjoint open rays'],
+      ['|k| ≥ c', 'k ≤ −c or k ≥ c', 'OR (union)', 'Two disjoint closed rays'],
     ],
   },
 }
 
 function renderStructuredTable(text, key, contentId) {
-  const table = STRUCTURED_TABLES[contentId]
+  const lines = text.split('\n').map((line) => line.trim()).filter(Boolean)
+  const configuredTables = STRUCTURED_TABLES[contentId]
+  const tables = Array.isArray(configuredTables) ? configuredTables : [configuredTables]
+  const table = tables.find((candidate) =>
+    candidate && lines.some((line) => line.startsWith(candidate.marker)),
+  )
   if (!table) return null
 
-  const lines = text.split('\n').map((line) => line.trim()).filter(Boolean)
   const start = lines.findIndex((line) => line.startsWith(table.marker))
   if (start < 0) return null
 
@@ -120,7 +170,20 @@ function renderParagraph(text, key, contentId) {
     )
   }
 
-  const calloutHeading = lines[0].match(/^(DEFINITION\b.*|Definition\b.*)$/)
+  const practiceHeading = lines[0].match(/^(?:LESSON \d+ )?PRACTICE CHECK\b/i)
+  if (practiceHeading) {
+    return (
+      <section className="lesson-part practice-check" key={key}>
+        <p className="lesson-part-label">Practice Check</p>
+        <h2>Unified Practice Check</h2>
+        {lines.length > 1 && <p>{lines.slice(1).join(' ')}</p>}
+      </section>
+    )
+  }
+
+  const calloutHeading = lines[0].match(
+    /^(DEFINITIONS?\b.*|THEOREMS?\b.*|IMPORTANT NOTES?\b.*|CORE EQUIVALENCE RULES\b.*|RADICAL LAWS\b.*|PROPERTIES OF INEQUALITIES\b.*)$/i,
+  )
   if (calloutHeading) {
     return (
       <div className="pdf-source-block" key={key}>
@@ -132,6 +195,15 @@ function renderParagraph(text, key, contentId) {
     )
   }
 
+  if (/(SPECIAL CASE|STRATEGY|PROCEDURE|METHOD \d|EDGE CASE)/i.test(lines[0])) {
+    return (
+      <aside className="lesson-callout lesson-strategy" key={key}>
+        <h3>{lines[0]}</h3>
+        {lines.length > 1 && <p>{lines.slice(1).join(' ')}</p>}
+      </aside>
+    )
+  }
+
   if (/^(NOTE|IMPORTANT|REMEMBER)\b/i.test(content)) {
     return (
       <aside className="lesson-callout lesson-note" key={key}>
@@ -140,13 +212,23 @@ function renderParagraph(text, key, contentId) {
     )
   }
 
-  if (/^(WORKED EXAMPLE|Worked Example|Example \d)/.test(lines[0])) {
+  if (/^(TEXTBOOK )?WORKED EXAMPLES?\b|^Examples? ·|^Example \d/i.test(lines[0])) {
     return (
       <div className="pdf-source-block" key={key}>
         <aside className="lesson-callout lesson-example">
           <h3>{lines[0]}</h3>
           {lines.length > 1 && <p>{lines.slice(1).join(' ')}</p>}
         </aside>
+      </div>
+    )
+  }
+
+  const numberedHeading = lines[0].match(/^\d+\.\s+([A-Z][^:]{2,})$/)
+  if (numberedHeading) {
+    return (
+      <div className="pdf-source-block" key={key}>
+        <h3 className="lesson-subheading">{numberedHeading[1]}</h3>
+        {lines.length > 1 && <p>{lines.slice(1).join(' ')}</p>}
       </div>
     )
   }
@@ -171,8 +253,28 @@ function renderParagraph(text, key, contentId) {
   return <p key={key}>{content}</p>
 }
 
+function splitSourceBlocks(text) {
+  const headingPattern =
+    /^(?:Part \d+:|(?:LESSON \d+ )?PRACTICE CHECK\b|(?:DEFINITIONS?\b|THEOREMS?\b|IMPORTANT NOTES?\b|CORE EQUIVALENCE RULES\b|RADICAL LAWS\b|PROPERTIES OF INEQUALITIES\b|TEXTBOOK WORKED EXAMPLES?\b|WORKED EXAMPLES?\b|Example \d+\b|Examples? ·|SPECIAL CASE|SUMMARY OF SPECIAL CASES|.*\bSTRATEGY\b|.*\bPROCEDURE\b|METHOD \d\b|FIGURE \d|Number line graph\b|DIVISIBILITY RULES\b|\d+\.\s+[A-Z][A-Za-z0-9 ,&()’'/-]{2,}$))/i
+  const blocks = []
+  let current = []
+
+  for (const line of text.split('\n')) {
+    if (headingPattern.test(line.trim()) && current.length > 0) {
+      blocks.push(current.join('\n'))
+      current = []
+    }
+    current.push(line)
+  }
+
+  if (current.length > 0) blocks.push(current.join('\n'))
+  return blocks
+}
+
 function PdfText({ text, pageIndex, contentId }) {
-  const paragraphs = text.split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean)
+  const paragraphs = splitSourceBlocks(text)
+    .map((paragraph) => paragraph.trim())
+    .filter(Boolean)
 
   return (
     <section aria-label={`Lesson content ${pageIndex + 1}`} className="pdf-source-page">
@@ -602,13 +704,35 @@ function containsNativeFigure(text) {
   ].some((marker) => text.includes(marker))
 }
 
+function shuffleQuestionOptions(question) {
+  const correctIndex = LETTERS.indexOf(question.correctAnswer)
+  const options = question.options.map((text, index) => ({ index, text }))
+
+  for (let index = options.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1))
+    const currentOption = options[index]
+    options[index] = options[swapIndex]
+    options[swapIndex] = currentOption
+  }
+
+  return {
+    ...question,
+    options: options.map((option) => option.text),
+    correctAnswer: LETTERS[options.findIndex((option) => option.index === correctIndex)],
+  }
+}
+
 function InteractiveQuestions({ questions, label }) {
   const [selectedOptions, setSelectedOptions] = useState({})
-  const answeredCount = questions.filter((question) => selectedOptions[question.id]).length
-  const correctCount = questions.filter(
+  const randomizedQuestions = useMemo(
+    () => questions.map(shuffleQuestionOptions),
+    [questions],
+  )
+  const answeredCount = randomizedQuestions.filter((question) => selectedOptions[question.id]).length
+  const correctCount = randomizedQuestions.filter(
     (question) => selectedOptions[question.id] === question.correctAnswer,
   ).length
-  const allAnswered = answeredCount === questions.length
+  const allAnswered = answeredCount === randomizedQuestions.length
 
   function chooseOption(questionId, letter) {
     setSelectedOptions((current) => current[questionId] ? current : { ...current, [questionId]: letter })
@@ -627,11 +751,11 @@ function InteractiveQuestions({ questions, label }) {
       <progress
         aria-label={`${label} completion`}
         className="textbook-quiz-progress"
-        max={questions.length}
+        max={randomizedQuestions.length}
         value={answeredCount}
       />
       <div className="textbook-question-list">
-        {questions.map((question, index) => {
+        {randomizedQuestions.map((question, index) => {
           const selectedAnswer = selectedOptions[question.id]
           const hasAnswered = selectedAnswer !== undefined
 
@@ -672,12 +796,17 @@ function InteractiveQuestions({ questions, label }) {
                 })}
               </div>
               {hasAnswered && (
-                <p className="textbook-question-feedback" role="status">
-                  {selectedAnswer === question.correctAnswer
-                    ? 'Correct.'
-                    : `Not quite. The correct answer is ${question.correctAnswer}.`}
-                  {!allAnswered && ' Complete the remaining questions to unlock all explanations.'}
-                </p>
+                <>
+                  <p className="textbook-question-feedback" role="status">
+                    {selectedAnswer === question.correctAnswer
+                      ? 'Correct.'
+                      : `Not quite. The correct answer is ${question.correctAnswer}.`}
+                  </p>
+                  <details className="answer-key">
+                    <summary>Reveal step-by-step explanation</summary>
+                    <Explanation question={question} />
+                  </details>
+                </>
               )}
             </article>
           )
@@ -693,7 +822,7 @@ function InteractiveQuestions({ questions, label }) {
           <details className="answer-key">
             <summary>Reveal Answer Key &amp; Step-by-Step Explanations</summary>
             <ol>
-              {questions.map((question) => (
+              {randomizedQuestions.map((question) => (
                 <li key={`${question.id}-answer`}>
                   <strong>{question.exercise}: {question.correctAnswer}</strong>
                   <Explanation question={question} />
@@ -734,9 +863,11 @@ export default function Track1PdfView({ content, contentId, selectedItemTitle })
         </span>
       </header>
 
-      <a className="offline-download" href={`/pdfs/${content.filename}`} target="_blank" rel="noreferrer">
-        View / Download PDF
-      </a>
+      {content.kind !== 'test' && (
+        <a className="offline-download" href={`/pdfs/${content.filename}`} target="_blank" rel="noreferrer">
+          View / Download PDF
+        </a>
+      )}
 
       <div className="lesson-body pdf-lesson-body">
         {!isQuiz && (
@@ -763,7 +894,7 @@ export default function Track1PdfView({ content, contentId, selectedItemTitle })
         ))}
         {content.practiceIntro && (
           <aside className="lesson-callout lesson-definition">
-            <h2>Practice Check</h2>
+            <h2>Unified Practice Check</h2>
             <p>{content.practiceIntro.replace(/^Practice Check:[^\n]*\n?/, '').replace(/\s+/g, ' ')}</p>
           </aside>
         )}
@@ -776,7 +907,7 @@ export default function Track1PdfView({ content, contentId, selectedItemTitle })
         )}
         {content.inlineAnswers.map((answers, index) => (
           <details className="answer-key" key={`inline-answers-${index}`}>
-            <summary>Reveal Practice Answers</summary>
+            <summary>Reveal Unified Practice Check Answers</summary>
             <p>{answers.replace(/\s+/g, ' ')}</p>
           </details>
         ))}

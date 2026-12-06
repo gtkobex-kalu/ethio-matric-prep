@@ -395,6 +395,17 @@ function App() {
     setIsComplete(false)
   }
 
+  function navigateTrackItem(direction) {
+    if (!activeTrack) return
+
+    const currentIndex = activeTrack.items.findIndex((item) => item.id === selectedItem?.id)
+    const nextItem = activeTrack.items[currentIndex + direction]
+    if (!nextItem) return
+
+    openItem(activeTrack, nextItem)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   function selectTrack(trackId) {
     setActiveTrackId(trackId)
     topicListRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -552,6 +563,8 @@ function App() {
 
     if (selectedItem) {
       const isChallenge = selectedItem.type === 'quiz' || selectedItem.type === 'test'
+      const selectedItemIndex =
+        activeTrack?.items.findIndex((item) => item.id === selectedItem.id) ?? -1
 
       return (
         <section className="detail-view">
@@ -594,6 +607,27 @@ function App() {
                 </p>
               )}
             </>
+          )}
+          {activeTrack && (
+            <nav aria-label="Track lesson navigation" className="track-item-navigation">
+              <button
+                disabled={selectedItemIndex <= 0}
+                onClick={() => navigateTrackItem(-1)}
+                type="button"
+              >
+                ← Previous
+              </button>
+              <span>
+                {activeTrack.title} · {selectedItemIndex + 1} of {activeTrack.items.length}
+              </span>
+              <button
+                disabled={selectedItemIndex < 0 || selectedItemIndex >= activeTrack.items.length - 1}
+                onClick={() => navigateTrackItem(1)}
+                type="button"
+              >
+                Next →
+              </button>
+            </nav>
           )}
         </section>
       )
