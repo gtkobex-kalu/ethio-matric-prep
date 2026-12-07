@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kalab-academy.netlify.app/</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/mathematics</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/english</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/natural-science</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/natural-science/physics</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/natural-science/chemistry</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/natural-science/biology</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/social-science</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/social-science/economics</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/social-science/geography</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/social-science/history</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/courses/computer-science</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/mathematics</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/english</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/physics</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/chemistry</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/biology</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/economics</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/geography</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/history</loc></url>
+  <url><loc>https://kalab-academy.netlify.app/exams/computer-science</loc></url>
+</urlset>

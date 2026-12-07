@@ -1,0 +1,2940 @@
+[
+  {
+    "id": "Physics-2005-1",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Which of the following is correct about the meaning of Photon? (1)",
+    "options": [
+      "quantum of maer",
+      "positively charged particle",
+      "negatively charged particle",
+      "quantum of light"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-2",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Consider a series RC circuit for which , and . What is the time constant of the circuit and the maximum charge on the capacitor after the switch is closed respectively? (1)",
+    "options": [
+      "5 seconds, 150 C",
+      "7 seconds, 155 C",
+      "10 seconds, 160 C",
+      "9 seconds, 135 Mc"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-3",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "What is the direction with which a sh must push the water with its ns in order to propel eastward? (1)",
+    "options": [
+      "eastward",
+      "upward",
+      "westward",
+      "downward"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-5",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "On which of the following does the induced emf in a coil NOT depend when a magnet is inserted into it? (1)",
+    "options": [
+      "resistance of the coil",
+      "number of turns of the coil",
+      "speed approach of the magnet",
+      "magnetic moment of the magnet"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-6",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A wave have a speed of 50m/s and a wavelength of 25,000m. What is the frequency of the wave? (1)",
+    "options": [
+      "HZ",
+      "HZ",
+      "HZ",
+      "HZ"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-7",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "In a reversible thermodynamic process, the system (1)",
+    "options": [
+      "is always close to equilibrium states",
+      "might never be close to any equilibrium states",
+      "is close to equilibrium states only at the beginning and end",
+      "is close to equilibrium states throughout, except at the beginning and end R = 1.0 MΩ C = 5 μF ε = 30 V Ω Ω Ω A B =A cB c = 1 c = 0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-9",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "An air-lled parallel-plate capacitor has a capacitance of 1Pf. The plate separation is then doubled and a wax dielectric is inserted, completely lling the space between the plates. As a result, the capacitance becomes 2 Pf. What is the dielectric constant of the wax? (1)",
+    "options": [
+      "8.0",
+      "4.0",
+      "2.0",
+      "0.5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-10",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A step-up transformer is used to (1)",
+    "options": [
+      "increase the power",
+      "decrease the power",
+      "increase the voltage",
+      "decrease the voltage"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-11",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A 220-V power line is protected by a 15-A fuse. What is the maximum number of \"220V, 500W\" light bulbs that can be operated at full brightness from this line? (1)",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-13",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "The coordinate of a particle in meters is given by , where the time t is in seconds. At what value of t will the particle become momentarily at rest? (1)",
+    "options": [
+      "2.78s",
+      "1.67s",
+      "0.6s",
+      "0.36s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-14",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A woman driving a 2000 kg car along a level road at 30m/s takes her foot o the gas to see how far her car will roll before it slows to a stop. She discovers that it takes 150m.What is the average force of friction acting on the car? (1)",
+    "options": [
+      "9000N",
+      "6000N",
+      "3000N",
+      "400N"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-16",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "The length of an aluminium rod at a temperature of 20 c is 3m. What will be the ratio of change in the length of the rod to its original length if its temperature is raised to 120 c? the coeicient of linear expansion of aluminium is /K (1)",
+    "options": [
+      "23%",
+      "3.2%",
+      "3%",
+      "0.23%"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-17",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A very large open tank is full of oil whose density is 800kg/m. if the absolute pressure at the boom of the tank is Pa, then what is the depth of the oil? (Note that atmospheric pressure is Pa) (1)",
+    "options": [
+      "100.0m",
+      "75.0m",
+      "10.0m",
+      "9.5m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-20",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A driver moving at a constant speed of 20m/s sees an accident up ahead and hits the brakes. If the car decelerates at a constant rate of , how far does the car go before it comes to a stop? (1)",
+    "options": [
+      "120m",
+      "100m",
+      "40m",
+      "20m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-21",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Which devices uses the principle of electromagnetic induction for its operation? (1)",
+    "options": [
+      "AC generator",
+      "moving coil meter",
+      "cathode ray tube",
+      "light emiing diode"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-24",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "The planet Jupiter is about 318 times as massive as earth, yet on its surface you would weigh only about 2.4 times your weight on earth. Why is this happened? (1)",
+    "options": [
+      "Your mass is 132.5 times less on Jupiter.",
+      "You are 132.5 times more weightless there.",
+      "Jupiter is signicantly farther from the sun.",
+      "Jupiter's radius is about 11.5 times the earth's radius."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-26",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A ladder of length 3m and mass 20 kg leans against a smooth, vertical wall so that the angle between the wall and the ladder is 30 . What are the magnitudes of the normal forces at the contact point on the wall ( ) and at the contact point on the ground? (1)",
+    "options": [
+      "N, N",
+      "N, N",
+      "N, N",
+      "N, N"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-28",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "If two particles have equal momenta, then which one of the following statements is TRUE about their kinetic energies? (1)",
+    "options": [
+      "Their kinetic energies are always equal.",
+      "Their kinetic energies are never equal.",
+      "Their kinetic energies are equal when their masses are the same.",
+      "Their kinetic energies are equal when the speed of one of the particle is half the speed of the other and their masses are the same."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-29",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "In Young's double slit experiment both the separation between the slits and the distance between the slits and the screen are halved then, what is the fridge width? (1)",
+    "options": [
+      "halved",
+      "unchanged",
+      "zero",
+      "doubled"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-30",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "What is the capacitance of a capacitor that should be connected with 2 other capacitors having capacitance of 4F and 8F all in series to produce an eective capacitance of ? (1)",
+    "options": [
+      "12 F",
+      "10 F",
+      "8 F",
+      "4 F gh710 gh109 gh910 gh107 ∘ N w N =w 0 N =g 200 N =w 200 N =g 0 N =w 57.7 N =g 200 N =w 200 N =g 57.7 ρ Δh ρaΔh ρ(g + a)Δh ρgΔh ρgaΔh μF1124 μ μ μ μ"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-32",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "An alternating current is represented by . What are the amplitude and frequency of the alternating current? (1)",
+    "options": [
+      "100A, 75Hz",
+      "10.0A, 100Hz",
+      "10.0A, 50Hz",
+      "5.0A, 25Hz"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-33",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Suppose that a voltage source produces 240V for a moment. By what percentage does the power output of 220V light bulb increases? (1)",
+    "options": [
+      "38%",
+      "36%",
+      "19%",
+      "18%"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-34",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "A wire carries a steady current of 2.4A. A straight section of the wire is 0.75 m long and lies along the x-axis within a uniform magnetic eld B = 1.6T along the +z axis. If the current is in the +x direction. What is the magnetic force on the section of the wire? (1)",
+    "options": [
+      "2.88j N",
+      "1.62i N",
+      "(-1.62j) N",
+      "(-2.88k) N"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-35",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "If all the three resistors in the circuit shown in the gure have equal resistance , and the current owing into resistor B is 4A, then what is the current owing into resistor G? [Figure: A hand-drawn circuit on a rectangular frame with a baery in the left-hand side. Two parallel horizontal branches run between the left and right vertical wires near the top of the frame: the upper branch contains two resistors in series labelled B (on the left) and C (on the right); the branch immediately below it contains two resistors in series labelled D (on the left) and E (on the right). On the right-hand vertical wire, below where those two branches join, there is a resistor labelled F. Along the boom wire, which returns to the baery, there is a resistor labelled G.] (1)",
+    "options": [
+      "16A",
+      "8A",
+      "2A",
+      "1A"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-36",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Refraction of a wave does NOT involve change in its (1)",
+    "options": [
+      "speed",
+      "wavelength",
+      "frequency",
+      "speed and wavelength"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-37",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Gas at a pressure P is contained in a vessel. If the masses of all the molecules are doubled and their speeds are half, then what will be the resulting pressure? (1)",
+    "options": [
+      "2P",
+      "P/3",
+      "P/2",
+      "3P"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2005-38",
+    "subject": "Physics",
+    "year": "2005",
+    "questionText": "Water ows through a re hose of diameter 6.35cm at a rate of . the re hose ends in a nozzle of inner diameter 2.20cm. What is the speed with which the water exits the nozzle? (1)",
+    "options": [
+      "63.2m/s",
+      "46.8m/s",
+      "31.6m/s",
+      "23.4 m/s vB mr Br mv2 mr vB Br mv I(t) = 10.0 A sin(100πt)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-1",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which of the following statements does NOT describe coherent light or interference of coherent light? (1)",
+    "options": [
+      "Coherent light waves have the same frequency and wavelength.",
+      "In order for two waves to be coherent, they must be the same type of wave.",
+      "Sustainable interference paern can be formed by two waves with variable phase dierence.",
+      "Two waves which maintain a constant phase relationship can produce sustained interference."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-2",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Kirchhos junction rule is a consequence of conservation of (1)",
+    "options": [
+      "electrical energy.",
+      "charge.",
+      "mass.",
+      "momentum."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-3",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which one of the following statements describes the photoelectric eect interaction of radiation with maer? (1)",
+    "options": [
+      "The intensity of radiation incident on a material can aect the energy of photoelectrons emied from the metal surface.",
+      "In photoelectric eect, the photoelectron energy is directly proportional to the wavelength of incident radiation.",
+      "Any value of energy of photons (radiations) is capable of producing photoelectrons from a metal.",
+      "When radiation of certain frequency f, interact with atoms of a material, electrons will be emied with energies proportional to the radiation energy."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-4",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "An object is placed 25.0 cm in front of a concave mirror having focal length of 10.0 cm. The magnication Of the mirror is (1)",
+    "options": [
+      "2.5",
+      "16.7",
+      "0.67",
+      "1.5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-5",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which of the following statements distinguishes between random and systematic errors? (1)",
+    "options": [
+      "Systematic error can be minimized by taking several readings and averaging; where as random error cannot be minimized.",
+      "Systematic error makes measured values to be always above or always below the true value; whereas random error causes measured vales to be sometimes above and sometimes below the true value.",
+      "Random error makes measured values to be always above or always below the true value; whereas systematic error causes measured values to be sometimes above and sometimes below the true value.",
+      "Random error makes measured values to be always above or always below the true value; whereas systematic error causes measured values to be sometimes above and sometimes below the true value."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-6",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which of the following pair of vectors are collinear? (1)",
+    "options": [
+      "2i + 3j and -4i + 6j",
+      "2i - 3j and -4i - j",
+      "2i + 3j and -4i - 6j",
+      "i + j and -i + j"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-7",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "For an object moving in straight line, (1)",
+    "options": [
+      "If the displacement changes by equal amount in equal time interval, the displacement-time graph is horizontal line.",
+      "The area of the region under the displacement-time graph and the slope of velocity-time graph are, respectively, the acceleration and displacement of the object.",
+      "If the velocity increases by equal amount in equal time interval, the velocity -time graph is straight line with positive slope and the acceleration-time graph is horizontal.",
+      "The slope of displacement-time graph and the area of the region under acceleration-time graph are, respectively, the acceleration and velocity Of the object."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-8",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which of the following is true about satellite motion? (1)",
+    "options": [
+      "A satellite moving closer to the Earth takes longer time to complete one revolution than a satellite farther from the Earth.",
+      "For two satellites moving around the Earth at equal orbital radius, a heavier satellite has larger speed than a lighter one.",
+      "For equal orbital radius, a satellite moving around the Earth has smaller speed than a satellite moving about moon.",
+      "A satellite closer to Earth is faster than a satellite farther from the Earth."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-9",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "According to the work- energy theorem, (1)",
+    "options": [
+      "work done by tension on an object tied to a string and moving a horizontal circle is negative.",
+      "work done by gravity on an object downward is negative.",
+      "work done by gravity on an object thrown upward and moving upward is negative.",
+      "work done by gravitational force on a satellite moving around the earth in a circular is positive."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-10",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "A young double slit experiment consists of two narrow slits separated by 0.06 mm and 1.2 m away from a screen. If the slits are illuminated with a light of wavelength 563 nm, the location of the fourth bright fringe on the screen is (1)",
+    "options": [
+      "0.394 cm",
+      "0.45 cm",
+      "3.94 cm",
+      "4.5 cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-11",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "An electric dipole consists of a negative charge —q placed at a point with 'x' and 'y' coordinates (—2, —2) and a positive charge +q at (2, 2). The dipole is placed in a uniform electric eld directed 'E' in the positive direction. If the dipole axis makes an angle θ nith the eld, which of the following is true about the dipole? (1)",
+    "options": [
+      "The eld rotates the dipole in the direction of decreasing the angle θ , until the dipole becomes parallel to the eld.",
+      "The eld rotates it in the direction of increasing the angle θ , until the dipole is perpendicular to the led.",
+      "It is in both translational and rotational equilibrium.",
+      "It travels in the direction of the electric eld."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-12",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "The electric potential at a distance of 2 cm from -1.6 change is (1)",
+    "options": [
+      "4.4V",
+      "-720V",
+      "-14.4V",
+      "720V"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-13",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Consider a long and tightly wound solen ind length L and N turghtly wound solenoid carrying current I, having length, which of the following describes the magnetic eld produced by the solenoid? (1)",
+    "options": [
+      "The magnetic eld inside the solenoid is zero, whereas the eld outside is perpendicular to the length of the solenoid.",
+      "The magnetic eld inside the solenoid is constant and is parallel to the solenoid's axis, whereas the eld outside is negligible.",
+      "The magnetic eld inside the solenoid is uniform and perpendicular to the axis of the solenoid.",
+      "The magnetic eld outside the solenoid is as strong as the eld inside it."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-14",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "According to the law of electromagnetic induction, (1)",
+    "options": [
+      "the magnitude of emf induced in a circuit is directly proportional to the rate of change the magnetic ux crossing any surface bounded by the circuit.",
+      "a changing magnetic eld parallel to the plane of a circuit induces an emf in it.",
+      "a constant magnetic ux crossing the surface of a circuit induced an emf in the circuit.",
+      "an emf is induced in a circuit when a constant magnetic eld crosses its surface."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-15",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "According to the Heisenberg's uncertainty principle,T (1)",
+    "options": [
+      "the larger the position uncertainty, the larger the momentum uncetainty.",
+      "if the uncertainty in position decreases, the momentum uncertainty decreases, too.",
+      "the more precisely we measure the position of a particle; we become less precise of its momentum and vice versa.",
+      "we can measure both the position and momentum Of a particle simultaneously with unlimited precision."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-17",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which of the following statements is NOT correct about reection and refraction of sound waves and their applications? (1)",
+    "options": [
+      "In pre-natal scanning, reection and reraction of sound allows doctors to monitor the progress of a developing baby.",
+      "Reection of sound (echo) is formed when sound enters a medium of varying densities.",
+      "Reection and reraction of sound are used to detect aws in metals and to help people park their cars.",
+      "Refraction of sound is the change in its direction as it travels through a medium having dierent densities."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-18",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "A torque τ rotates an object of mass m and moment of inertia I through an angle θ . The work done on the object by the torque is (1)",
+    "options": [
+      "I θ",
+      "m θ",
+      "τθ",
+      "τ I"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-19",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "A satellite revolves around the earth in a circular orbit of radius r = 4 x 1016 m. The period of the satellite is (1)",
+    "options": [
+      "2.5 x 10^(19) s",
+      "3.7 x 10^(26) s",
+      "3.7 x 10^(27) s",
+      "2.5 x 10^(18) s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-20",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "One of the following statements is a correct description of the charging processes? (1)",
+    "options": [
+      "During charging a neutral object by induction using a negatively charged rod, charge ows from the rod to the object.",
+      "When a neutral metallic sphere is charged by induction using a negatively charged rod, the sphere acquires a net negative charge.",
+      "When a positively charged object is momentarily brought into contact with a neutral metallic sphere. the sphere acquires a net positive charge.",
+      "When a plastic rod is rubbed with wool, the two objects acquire a net charge of the same region."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-21",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "A parallel plate capacitor is charged with a baery. The baery is thenm disconnected, and a dielectric material is inserted between the plates of the capacitor. Which of the following is correct about the eect of the dielectric? (1)",
+    "options": [
+      "The potential dierence between the plates remains the energy stored increases.",
+      "The charge on the plates decreases and the energy stored increases.",
+      "The electric eld between the plates and the energy stored decrease.",
+      "The capacitance remains the same and the electric eld between the plates increases."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-22",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which one of the following statements is correct about the resistance of a conductor with a circular cross- section? (1)",
+    "options": [
+      "At a given temperature, the resistance of copper and silver wires of them same length and diameter is the same.",
+      "The resistance of the conductor increases as its length increases and its diameter decreases.",
+      "The resistance of the conductor increases as its length and diameter increases.",
+      "The resistance of the conductor decreases as it is heated."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-23",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "The primary coil of a transformer has 250 turns and its secondary coil consists of 1500 turns. If 220 V is applied to its primary coil, the voltage induced in the secondary coil, respectively, are (1)",
+    "options": [
+      "1320 V and 6",
+      "1330 V and 60",
+      "1330 V and 6",
+      "1320 V and 60"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-24",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "A diode is an electronic component thatR (1)",
+    "options": [
+      "is useful to covert a DC voltage to AC voltage,",
+      "allows electric current to pass through it in one direction.",
+      "allows the ow of current when its p-type region is connected to the negative terminal of a cell.",
+      "allows current to mass through it either from cathode to anode or from anode to cathode."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-25",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "A student throws a ball vertically upward with a speed of 20 m/s. The maximum height reached by the ball and its velocity 30 s after it was thrown aret respectively (1)",
+    "options": [
+      "20 m and 30 m/s upward",
+      "105 m and 50 m/s upward.",
+      "15 and 10 m/s downward.",
+      "20 and 10 m/s downward."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-26",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which one of the following statements describes the dierence between dierent types of friction? (1)",
+    "options": [
+      "For an object at rest on a horizontal surface, static friction increases with the increase of the applied force and reaches a maximum value just before slidin occurs.",
+      "Limiting friction is the minimum value Of static friction that keeps an object stationary.",
+      "If there is a constant force applied to a stationary object on a horizontal surface, the static friction becomes equal to the limiting friction.",
+      "Limiting and kinetic frictions exist at the same time between two surfaces sliding over each other."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-27",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "The apparent weight of a 60 kg student standing inside a lift is (1)",
+    "options": [
+      "600 N when the lift accelerates with acceleration equal to gravilational acceleration.",
+      "600 N when the lift accelerates upward with 2 m/s^2.",
+      "480 N when the lift accelerates downward with 2 m/s^2.",
+      "720 N when the lift is at rest."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-28",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "Which of the following statements describe the use of energy resources? (1)",
+    "options": [
+      "Solar energy produced by photovoltaic cells in free of greenhouse gases and has a very low running cost.",
+      "Hydroelectric power generates a large amount of energy using small dam with lile environmental impact and cheap initial cost of construction.",
+      "Geothermal energy is the most accessible, environmental friendly and inexpensive source of energy.",
+      "Wind energy, which is due to the pressure dierence in space as the result of uneven sun heat, is a consistent and economical source of energy. Wind energy, which is due to the pressure dierence in space as the result of uneven sun heat, is a consistent and economical source of energy."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2014-29",
+    "subject": "Physics",
+    "year": "2014",
+    "questionText": "According to the law of oatation, an object must displaces a volume of uid (1)",
+    "options": [
+      "equal to the weight of undisplaced uid.",
+      "equal to its apparent weight.",
+      "less than its own weight.",
+      "equals to its own weight."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-1",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "An object is placed 25.0 cm in front of a concave mirror having focal length of 10.0cm. The magnication of the mirror is (1)",
+    "options": [
+      "2.5",
+      "16.7",
+      "0.67",
+      "1.5"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-2",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which of the following statements distinguishes between random and systematic errors? (1)",
+    "options": [
+      "Systematic error can be minimized by taking several readings and averaging; whereas random error cannot be minimized.",
+      "Systematic error makes measured values to be always above or always the true value; whereas random error causes measured vales to be sometimes above and sometimes below the true value.",
+      "Random error makes measured values to be always above or always below the true value; whereas systematic error causes measured values to be sometimes above and sometimes below the true value.",
+      "Random error is biased, whereas systematic error does not show bias."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-3",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "The unit vector the direction A = 3i + 4j is (1)",
+    "options": [
+      "(3/5)i + (4/5)j",
+      "2i - j",
+      "(3/2)i - (4/2)j",
+      "i + j"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-4",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which of the following pair of vectors are collinear? (1)",
+    "options": [
+      "2i - 3j and -4i - j",
+      "i + j and -i + j",
+      "2i + 3j and -4i + 6j",
+      "2i + 3j and -4i - 6j"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-5",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "For an object moving in straight line, (1)",
+    "options": [
+      "If the displacement changes by equal amount in equal time interval,the displacement-time graph is horizontal line.",
+      "The area of the region under the displacement-time graph and the slope of velocity-time graph are, respectively, the acceleration and displacement of the object.",
+      "If the velocity increases by equal amount in equal time interval, the velocity -time graph is straight line with positive slope and the acceleration-time graph is horizontal.",
+      "The slope of displacement-time graph and the area of the region under acceleration-time graph are, respectively, the acceleration and velocity of the object"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-6",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which of the following is true about satellite motion? (1)",
+    "options": [
+      "A satellite moving closer to the Earth takes longer time to complete one revolution than a satellite farther from the Earth.",
+      "For two satellites moving around the Earth at equal orbital radius, a heavier satellite has larger speed than a lighter one.",
+      "For equal orbital radius, a satellite moving around the Earth has smaller speed than a satellite moving about moon.",
+      "A satellite closer to Earth is faster than a satellite farther from the As Earth."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-7",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "According to the work- energy theorem, (1)",
+    "options": [
+      "work done by tension on an object tied to a string and moving a horizontal circle is negative.",
+      "work done by gravity on an object downward is negative.",
+      "work done by gravity on an object thrown upward and moving upward is negative.",
+      "work done by gravitational force on a satellite moving around the earth in a circular is positive"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-8",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "A young double slit experiment consists of two narrow slits separated by 0.06 mm and 1.2m away from a screen. If the slits arel illuminated with a light of wavelength 563nm, the location of the fourth bright fringe on the screen is (1)",
+    "options": [
+      "0.0394cm",
+      "0.45cm",
+      "3.94cm",
+      "4.5cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-9",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "The electric potential at a distance of 2 cm from -1.6 x 10-9C point charge is (1)",
+    "options": [
+      "-14.4 v",
+      "720 v",
+      "4.4 v",
+      "-720 v"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-10",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Consider a long and tightly wound solenoid carrying current l, havinglength L and N turns of winding. If n is the number of turns per unit length, which of the following describes the magnetic eld produced by the solenoid? (1)",
+    "options": [
+      "The magnetic eld inside the solenoid is zero, whereas the eld outside is perpendicular to the length of the solenoid.",
+      "The magnetic eld inside the solenoid is constant and is parallel to the solenoid's axis, whereas the eld outside is negligible.",
+      "The magnetic eld inside the solenoid is uniform and perpendicular to the axis of the solenoid.",
+      "The magnetic eld outside the solenoid is as strong as the eld inside it."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-11",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "According to the law of electromagnetic induction, (1)",
+    "options": [
+      "the magnitude of emf induced in a circuit is directly proportional to the rate of change the magnetic ux crossing any surface bounded by the circuit.",
+      "a changing magnetic eld parallel to the plane of a circuit induces an emf in it.",
+      "a constant magnetic ux crossing the surface of a circuit induced an emf in the circuit.",
+      "an emf is induced in a circuit when a constant magnetic eld crosses its surface."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-12",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "According to the Heisenberg's uncertainty principle, (1)",
+    "options": [
+      "the larger the position uncertainty, the larger the momentum uncertainty.",
+      "if the uncertainty in position decreases, the momentum uncertainty decreases, too.",
+      "the more precisely we measure the position of a particle; we become less precise of its momentum and vice versa.",
+      "we can measure both the position and momentum of a particle simultaneously with unlimited precision."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-14",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which of the following statements is NOT correct about reection and refraction of sound waves and their applications? (1)",
+    "options": [
+      "In pre-natal scanning, reection and refraction of sound allows doctors to monitor the progress of a developing baby.",
+      "Reection of sound (echo) is formed when sound enters a medium of varying densities.",
+      "Reection and refraction of sound are used to detect aws in metals and to help people park their cars.",
+      "Refraction of sound is the change in its direction as it travels through a medium having dierent densities."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-15",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "A torque t rotates an object of mass m and moment of inertia I through an angle 9. The work done on the object by the torque is (1)",
+    "options": [
+      "I θ",
+      "m θ",
+      "τθ",
+      "τ I"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-16",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "One of the following statements is a correct description of the charging processes? (1)",
+    "options": [
+      "During charging a neutral object by induction using a negatively charged rod, charge ows from the rod to the object",
+      "When a neutral metallic sphere is charged by induction using a negatively charged rod, the sphere acquires a net negative charge.",
+      "When a positively charged object is momentarily brought into contact with a neutral metallic sphere, the sphere acquires a net positive charge.",
+      "When a plastic rod is rubbed with wool, the two objects acquire a net charge of the same region."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-17",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "A parallel plate capacitor is charged with a baery. The baery is then disconnected, and a dielectric material is inserted between the plates of the capacitor. Which of the following is correct about the eect of the dielectric? (1)",
+    "options": [
+      "The potential dierence between the plates remains the energy stored increases.",
+      "The charge on the plates decreases and the energy stored increases",
+      "The electric eld between the plates and the energy stored decrease.",
+      "he capacitance remains the same and the electric eld between the plates increases."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-18",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which one of the following statements is correct about the resistance of a conductor with a circular cross- section? (1)",
+    "options": [
+      "At a given temperature, the resistance of copper and silver wires of the same length and diameter is the same.",
+      "The resistance of the conductor increases as its length increases and its diameter decreases.",
+      "The resistance of the conductor increases as its length and diameter increases.",
+      "The resistance of the conductor decreases as it is heated."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-19",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "The primary coil of a transformer has 250 turns and its secondary coil consists of 1500 turns. If 220V is applied to its primary coil, the voltage induced in the secondary coil, respectively, are (1)",
+    "options": [
+      "1320V and 6",
+      "1330V and 6",
+      "1220V and 60",
+      "1320V and 60"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-20",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "A diode is an electronic component that (1)",
+    "options": [
+      "is useful to covert a DC voltage to AC voltage.",
+      "allows electric current to pass through it in one direction.",
+      "allows the ow of current when its p-type region is connected to the negative terminal of a cell.",
+      "allows current to mass through it either from cathode to anode or from anode to cathode."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-21",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "A student throws a ball vertically upward with a speed of 20m/s. The maximum height reached by the ball and its velocity 30s after it was thrown are, respectively (1)",
+    "options": [
+      "20m and 30m/s upward.",
+      "15m and 10m/s downward.",
+      "105m and 50m/s upward.",
+      "20m and 10m/s downward."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-22",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which one of the following statements describes the dierence between dierent types of friction? (1)",
+    "options": [
+      "For an object at rest on a horizontal surface, static friction increases with the increase of the applied force and reaches a maximum value just before sliding occurs.",
+      "Limiting friction is the minimum value of static friction that keeps an object stationary.",
+      "If there is a constant force applied to a stationary object on a horizontal surface, the static friction becomes equal to the limiting friction.",
+      "Limiting and kinetic frictions exist at the same time between two surfaces sliding over each other."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-23",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "The apparent weight of a 60kg student standing inside a lift is (1)",
+    "options": [
+      "600N when the lift accelerates with acceleration equal to gravitational acceleration.",
+      "600N when the lift accelerates upward with 2m/s^2",
+      "480N when the lift accelerates downward with 2m/s^2",
+      "720N when the lift is at rest."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-24",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which of the following statements describe the use of energy resources? (1)",
+    "options": [
+      "Solar energy produced by photovoltaic cells in free of greenhouse gases and has a very low running cost",
+      "Hydroelectric power generates a large a large amount of energy using small dam with lile environmental impact and cheap initial cost of consstruction.",
+      "Geothermal energy is the most accessible, environmental friendly and inexpensive source of energy.",
+      "Wind energy, which is due to the pressure dierence in space as the result of uneven sun heat, is a consistent and economical source of energy."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-25",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "According to the law of oatation, an object must displaces a volume of uid (1)",
+    "options": [
+      "equal to the weight of undisplaced uid.",
+      "equal to its apparent weight.",
+      "less than its own weight.",
+      "equals to its own weight."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-27",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "An FM radio signal is transmied from a radio station at a frequency of 1.5 x 108 Hz. If the wavelength of the radio wave is 2.00m, the speed of the FM signal is (1)",
+    "options": [
+      "6.00 x 10^8 m/s",
+      "1.33 x 10^(-8) m/s",
+      "3 x 10^(8) m/s",
+      "0.75 x 10^(8) m/s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-28",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "Which one of the following statements is correct about transformation of mechanical energy into other forms and the law of conservation of total energy? (1)",
+    "options": [
+      "Due to dissipative force, the mechanical energy of a wooden block sliding on a rough horizontal surface is not conserved.",
+      "Mechanical energy of a wooden block sliding on a rough horizontal surface is conserved.",
+      "Neglecting air resistance, an object moving vertically downward gains potential energy and loses an equal amount of kinetic energy.",
+      "Neglecting air resistance, an object moving vertically upward gains kinetic energy and loses an equal amount of gravitational potential energy"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2015-29",
+    "subject": "Physics",
+    "year": "2015",
+    "questionText": "A wheel rotating at angular speed of 20 rev/s is brought to rest after 40 rev under a constant angular acceleration. The angular acceleration of a point on the wheel is (1)",
+    "options": [
+      "5 rev/s^2",
+      "-5 rev/s^2",
+      "-0.5 rev/s^2",
+      "0.25 rev/s^2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-1",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Lenz's law states that the direction of the induced current in a loop is in such a way that the current (1)",
+    "options": [
+      "is in opposite direction to that of the applied magnetic ed that is causing it.",
+      "creates a magnetic eld that reinforces the change in J magnetic ux through the loop.",
+      "is in the same direction as that of the applied iagnetic eld that is causing it.",
+      "creates a magnetic eld that opposes the change in magnetic ux through the loop."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-2",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following statements is correct about the resistance of a conducting wire? The resistance of the wire is (1)",
+    "options": [
+      "directly proportional to the square of its length.",
+      "directly proportional to the square of its cross-sectional area.",
+      "inversely proportional to its cross-sectional area.",
+      "inversely proportional to its length."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-3",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Consider an ideal transformer having Np and Ns turns, and voltages Vp and Vs in its primary and secondary coils, respectively. Which one of the following is the correct ideal transformer equation? (1)",
+    "options": [
+      "V_p = (N_(p) / N_(s))^(2) V_(s)",
+      "N_(s)/N_(p) = (V_(s)/V_(p))^(2)",
+      "V_(s)/V_(p) = N_(p)/N_(s)",
+      "V_(s)/V_(p) = N_(s) /N_(p)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-4",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following statements is correct about the electrical conductivity of materials? Materials in which all the (1)",
+    "options": [
+      "outer most shell electrons are tightly bound to its parent atom are conductors.",
+      "outer most shell electrons are free to move within the material are semiconductors.",
+      "inner and outer most shell electrons are free to move within the material are conductors.",
+      "inner and outer most shell electrons are tightly bound to its parent atom are insulators."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-5",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following statements distinguishes precision from accuracy? (1)",
+    "options": [
+      "Precision indicates how close a measured value is to the true value, whereas accuracy refers to the closeness of repeatedly measuied values to each other.",
+      "Accuracy measures how exact a value is whereas precision indicates how close a measured value is to the true value.",
+      "Precision is a measure of the closeness of repeatedly measured values to each other, whereas accuracy is related to the number of signicant gures.",
+      "Precision is a measure of the closeness of repeatedly measured values to each other, whereas accuracy refers to the closeness of measured values to the true value."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-6",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which of the following statements about the nature electromagnetic waves is correct? Electromagnetic waves are transverse waves produced when (1)",
+    "options": [
+      "electric and magnetic elds are oscillating perpendicular to each other.",
+      "charges are placed at rest in an electric and magnetic elds that are perpendicular to each other.",
+      "electric and magnetic elds are oscillating parallel to each other.",
+      "charges are placed at rest in an electric and magnetic elds that are parallel to each other."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-2",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "0 times the size of the object. How far is the object from the mirror? (1)",
+    "options": [
+      "10.0 cm",
+      "15.0 cm",
+      "22.5 cm",
+      "7.5 cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-8",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following is correct about the four basic forces in nature? (1)",
+    "options": [
+      "Electromagnetic force is the weakest of all the forces in nature.",
+      "Gravitational force is aractive force that acts on the scale of the atomic nucleus.",
+      "Strong nuclear force is short-range force that holds protons and neutrons together inside a nucleus.",
+      "Weak nuclear force keeps the electrons in their orbit around a nucleus."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-9",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which of the following is correct about impulse? (1)",
+    "options": [
+      "The direction of the impulse is in the same direction to change in the momentum of the object.",
+      "During momentum change nal momentum of an object is along the impulse on the object.",
+      "Impulse due to a force exerted for a short time is equal to impulse due to the same force exerted for a long time.",
+      "The impulse is smaller than change of momentum which caused by the applied force."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-10",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which of the following pair of vectors is collinear? (1)",
+    "options": [
+      "C = i + j and D = i - j",
+      "A = 2i + 3j and B = -4i + 6j",
+      "E = -i + j and F = 3i - 3j",
+      "G = 2i + 3j and F = 3i + 2j"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-11",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A ball is thrown vertically upward with 12 m/s from the ground. Its speed when the ball is 4.0 m above the ground is (1)",
+    "options": [
+      "8 m/s.",
+      "15 m/s.",
+      "10 m/s",
+      "12 m/s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-12",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "An object is projected at angle θ from the horizontal with initial velocity v0. Which one of the following expressions represents the relationship between maximum height, hmax, and range of the projectile, R ? (1)",
+    "options": [
+      "R = h_(max)((tan θ )/2)",
+      "R = 4h_(max)(tan θ )",
+      "R = (2h_(max))/(tan θ )",
+      "R = (4h_(max))/(tan θ )"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-13",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A 0.5 kg block moving with an initial speed of 5.0 m/s slides 2.5 m on a A rough horizontal surface before coming to rest. The coeicient of kinetic friction is (1)",
+    "options": [
+      "0.5",
+      "0.3",
+      "0.1",
+      "0.4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-14",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A 0.2 kg ball is kicked from the ground at 16 m/s in a direction making an angle θ above the horizontal. Neglecting air resistance, the magnitude of velocity of the ball when it is 3.0 m from the ground is (1)",
+    "options": [
+      "7 m/s.",
+      "2 m/s.",
+      "14 m/s.",
+      "16 m/s."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-15",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "The angular speed of a disk rotating about its axis increases by 2000rad/s in a time interval of 3.0s . If the moment of inertia of the disk is 0.6kgm2, what is the average torque on the disk? (1)",
+    "options": [
+      "670 Nm",
+      "1200Nm",
+      "6000 Nm",
+      "400 Nm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-16",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "What do you call the sound wave that is heard after reection from a hard surface? (1)",
+    "options": [
+      "Loudness",
+      "Timber",
+      "Echo",
+      "pitch"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-17",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "The angular momentum of a rotating object is dened as the product of its (1)",
+    "options": [
+      "mass and the angular velocity.",
+      "moment of inertia and the square of the angular velocity.",
+      "moment of inertia and angular velocity.",
+      "mass and one-half of the square of the angular velocity."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-18",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following waves is identied as longitudinal wave? (1)",
+    "options": [
+      "Deep water wave",
+      "Wave on a vibrating string",
+      "Sound wave",
+      "S-wave of Earthquake"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-19",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which of the following statements is correct about the components of the velocity of a ball projected up at an angle of θ with the horizontal? Neglecting the air resistance, (1)",
+    "options": [
+      "the vertical component of the velocity remains constant throughout its journey.",
+      "the vertical component of velocity increases while the horizontal component of velocity decreases.",
+      "the horizontal component of the velocity remains constant throughout its journey.",
+      "the horizontal velocity of the ball is equal to zero at the maximum"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-20",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following statements is correct about the electric eld due to a charged spherical solid conductor? (1)",
+    "options": [
+      "It is zero inside the sphere.",
+      "It is non-zero constant outside th sphere.",
+      "It is non-zero constant inside the sphere.",
+      "It is parallel to the surface of the sphere."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-21",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A metal wire made of coeicient of linear expansion a is heated so that its temperature is changed by Δ T. If the length of the wire before heating is L0, which one of the following expressions is correct for the nal length of the wire after heating? (1)",
+    "options": [
+      "L_(0) ∝ Δ T",
+      "(L_(0))/ (1 + ∝Δ T)",
+      "L_(0)(1 + ∝Δ T)",
+      "(L_(0))/ (1 - ∝Δ T)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-22",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "What amount of heat energy is required to completely melt 200g of ice at 0°C ? (Take specic latent heat of melting for ice, Lf = 3.3x105 J/kg ) (1)",
+    "options": [
+      "1.65 x 10^(7) J",
+      "Zero",
+      "6.60x10^4 J",
+      "1.65x 10^3 J"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-23",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "The orbital speed of a satellite at a height of 780km from the surface of the earth is 7, 465m/s. what is the period of the satellite? (1)",
+    "options": [
+      "6.04 x 10^2 s",
+      "6.04 x 10^3 s",
+      "6.60 x 10^3 s",
+      "6.60 X 10^2 s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-200",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "0 V, what is the capacitance of the capacitor? (1)",
+    "options": [
+      "1.0 x 10 ⁻⁶ F",
+      "10.0 x 10 ⁻⁶ F",
+      "0.1 x 10 ⁻⁶ F",
+      "4.0 x 10 ⁻⁶ F"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-25",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "An air lled parallel plate capacitor is connected to a potential dierence 'v' to store electric charge. If the area of the plates is and the separation between the plates is 'd', then the electrical energy stored on the capacitor is (1)",
+    "options": [
+      "1/2( ε₀ dv^(2))/A",
+      "( ε₀ Av^(2))/d",
+      "( ε₀ dv^(2))/A",
+      "(1/2)( ε₀ Av^(2)/d"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-26",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "When a force F is applied to a wire of length 'L' xed at one end, the wire extends by x. The tensile strain of the wire is (1)",
+    "options": [
+      "the extension divided by the length L.",
+      "the length L divided by the extension x",
+      "the applied force F divided by the extension.",
+      "the product of the force F and then extension x ."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-27",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following factors does NOT aect the moment of inertia of an object? (1)",
+    "options": [
+      "The axis about which the object is rotating",
+      "The size of the object",
+      "The angular speed of the object",
+      "The mass of the object"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-28",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which of the following describes the dierence between static and dynamic equilibrium? In static equilibrium, (1)",
+    "options": [
+      "an object is at rest, whereas in dynamic equilibrium, the object moves with constant velocity.",
+      "an object moves with constant acceleration, whereas in dynamic equilibrium, the object is at rest.",
+      "acceleration is zero, whereas in dynamic equilibrium the acceleration increases uniformly.",
+      "an object moves with constant velocity, whereas in dynamic equilibrium an object is at rest."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-29",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "About an axis of rotation perpendicular to a plane of a couple, the forces in a couple produce (1)",
+    "options": [
+      "no torque.",
+      "non-zero resultant force.",
+      "torques in opposite direction.",
+      "torques in the same direction."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-30",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following statements describes the dierence between heat and temperature? (1)",
+    "options": [
+      "Heat is a transfer of energy due to temperature dierence, whereas temperature is a measure of the average kinetic energy.",
+      "Heat is measured with a thermometer in Kelvin, whereas temperature is measured with a Calorimeter in Joule.",
+      "Heat is a measure of the average kinetic energy, whereas temperature is a ow of energy from hoer to colder object.",
+      "Heat is an energy that ows spontaneously from colder to hoer object, whereas temperature is the degree of hotness and coldness."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-31",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following statements does NOT describe the relationship of physics with biology? (1)",
+    "options": [
+      "Physics and biology are interrelated to each other in the study of vision and color detection.",
+      "Physics and biology used to study how air vibrates in vocal cords.",
+      "Both physics and biology are mainly concerned in the interaction of large number of particles.",
+      "Newtonian mechanics and biology are used to explain why chectah is fastest animal."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-32",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Which one of the following is a correct relation of physics with medicine? (1)",
+    "options": [
+      "Modern medical imaging instrument are developed with knowledge of medicine and later used by physics.",
+      "Medicine is a branch of physics dealing with nuclear reaction.",
+      "Physics is a branch of medicine that sets standards during medical diagnosis.",
+      "A discipline called medical physics deals with principles of physics in medical diagnosis."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-33",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A glass tube of radius 30 mm is inserted in a bowl which contains methyl iodide of density 2.28 kg3 m3. If the contact angle of the methyl iodide in the tube is 30° and the surface tension is 0.26 N/m, how much height does the methyl iodide rises through the tube? (1)",
+    "options": [
+      "0.52 m",
+      "6.6 m",
+      "0.66 m",
+      "0.066 m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-34",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Three resistors are connected between points a and b as shown in the gure below. The eective resistance of the circuit is Question Diagram (1)",
+    "options": [
+      "1.0 Ω",
+      "11.0 Ω",
+      "1.0K Ω",
+      "11.0K Ω"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-35",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "In an experiment to determine the direction of the magnetic eld around a long straight current-carrying wire, a student placed a small compass at point P, as shown in the diagram. If the direction of the current in the wire is directed out-of the page, then the magnetic needle of the compass will point Question Diagram (1)",
+    "options": [
+      "to the right.",
+      "to the left.",
+      "downward.",
+      "upward."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-36",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A small ball of mass m tied to a rope of length 1 is moving along a vertical B circle about a point O as shown in the gure. If A, B, C, and D are points on the path, then which one of the following is correct about the force exert on the ball at these points? Question Diagram (1)",
+    "options": [
+      "At point C , the radial force and the tension on the rope are in opposite direction.",
+      "At point D , the radial force is equal to the tension on the rope.",
+      "At point A, the radial force is in opposite direction to the gravitational force on a ball.",
+      "At point B, the radial force is equal to the gravitational force on the ball."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-37",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "The velocity-time graph of an object moving along a straight line toward east is described by the gure shown below. What is the total displacement moved by the object? Question Diagram (1)",
+    "options": [
+      "600 m EastR",
+      "375 m East",
+      "525 m East",
+      "450 m East"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-38",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A 200 N force is required to be applied at one end ofa 1 m long lever, 80 cm from its fulcrum, in order to lift a load of 600 N placed at the other end as shown the gure below. What is the eicien, of the lever? Question Diagram (1)",
+    "options": [
+      "25%",
+      "75%",
+      "17%",
+      "83%"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-39",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A substance with a mass of 2 kg has a volume of 2.5x10-3 m3. What is the relative density of the substance? (1)",
+    "options": [
+      "80",
+      "0.8",
+      "8.0",
+      "1.25"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-40",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "The gauge pressure at a point in a uid at rest is dened as (1)",
+    "options": [
+      "the actual pressure at a given point relative to absolute vacuum.",
+      "the sum of absolute pressure and atmospheric pressure.",
+      "the pressure dierence between the absolute pressure and the atmospheric pressure.",
+      "the atmospheric pressure dierence between sea level and the local area at which the uid exists."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-41",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "How do we use manometer to measure pressure of a given gas? We use in such a way that (1)",
+    "options": [
+      "the principle of the hydrostatic equilibrium is considered to measure the pressure of unknown gas.",
+      "the pressure at the surface of open end manometer is the same as the gas pressure in closed tube.",
+      "the gauge pressure equals the atmospheric pressure.",
+      "the gauge pressure in a uid in the open end equals the gas pressure in closed tube."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-42",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "Consider two balls A and B are projected with the same velocity, v0 at angle θ1 and θ2, respectively, 0 < θ1 < 45° and 45° < θ2 < 90°, Which one of the following statements is correct about the motion of the balls? (1)",
+    "options": [
+      "The range of ball A is smaller than its maximum height.",
+      "Ball A takes longer time than ball B to reach its maximum height.",
+      "Both balls have equal speed at their respective maximum height.",
+      "The two balls cover equal ranges when θ _1 + θ _(2) = 90°"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-43",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A car initially traveling at speed of 20 m/s undergoes a constant deceleration of magnitude 1.5 m/s2. If the radius of each tire is 0.3 m , how many revolutions does each tire make, without slipping, before the car comes to rest? (1)",
+    "options": [
+      "444.4 rev",
+      "44.44 rev",
+      "70.77 rev",
+      "133.33 rev"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-44",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A constant tangential force is applied on a rim of uniform solid disk of mass 50 kg and radius r = 0.5m. If the angular speed of the disk changes by Irev s within 2.0s, what is the magnitude of the torque produced by the force? (moment of inertia of disk I = m2/2) (1)",
+    "options": [
+      "19.6Nm",
+      "3.125 Nm",
+      "39.3 Nm",
+      "8.25 Nm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-45",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A loop of 0.1 m wide in diameter is placed in xy-plane in uniform magnetic eld of 0.6 T that is perpendicular to the plane of the loop. What is the net magnetic ux through the coil? (1)",
+    "options": [
+      "1.9 x 10^(-2) Wb",
+      "4.7 X 10^(-3) Wb",
+      "5.6 x 10^(-2) Wb",
+      "9.4 x 10^(-2) Wb"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2016-46",
+    "subject": "Physics",
+    "year": "2016",
+    "questionText": "A 12 V voltage source is connected across the primary coil of a transformer having 600 turns. If the secondary coil of a transformer has 1000 turns, what voltage appears across the secondary coil? (1)",
+    "options": [
+      "72.0 V",
+      "12.0 V",
+      "7.2 V",
+      "20.0 V"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-1",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Block A of mass m ₁ = 8.0 kg is travelling initially at u ₁ = 6.0 m/s in the positive x-direction. It collides with block B of mass m ₂ = 12.0 kg, which is moving in the same direction with velocity u ₂ = 3.0 m/s. If immediately after the collision, the velocity of block A is v ₁ = 4.0 m/s in the positive x-direction, nd the velocity of block B (v ₂ ) immediately after the collision. (1)",
+    "options": [
+      "4.33 m/s to the negative x-axis",
+      "3.71 m/s to the negative x-axis",
+      "3.71 m/s to the positive x-axis",
+      "4.33 m/s to the positive x-axis"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-2",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A force that is exerted on a simple machine in order to produce input work is called (1)",
+    "options": [
+      "friction.",
+      "load.",
+      "eort.",
+      "normal."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-3",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is correct about transverse and longitudinal waves? (1)",
+    "options": [
+      "The directions of wave motion and vibration of the particles are parallel for transverse waves and perpendicular for longitudinal waves.",
+      "Waves on a string are longitudinal whereas sound waves are transverse.",
+      "The directions of wave motion and vibration of particles are parallel for longitudinal waves but perpendicular for transverse waves.",
+      "A longitudinal wave comprises a series of crests and troughs, whereas a transverse wave comprises a series of compressions and rarefactions."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-4",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "An object that is partially or fully submerged in a uid experiences an upward force from the uid. The apparent weight of the object is the weight of the (1)",
+    "options": [
+      "uid it displaces.",
+      "object in air minus the buoyant force.",
+      "object in air.",
+      "uid it displaces minus the buoyant force."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-6",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A wheel and axle of radii 40 cm and 8 cm, respectively, is used to lift a bucket of 6 kg of water from a well by applying an eort of 20 N on the wheel. The percentage eiciency of this simple machine is (1)",
+    "options": [
+      "60%",
+      "66.7%",
+      "30%",
+      "80% m μ cos θ+μ sin θ 1 sin θ+μ cos θ 1 cos θ + μ sin θ sin θ + μ cos θ"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-7",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "The magnetic eld created by a long straight current carrying wire (1)",
+    "options": [
+      "is directed in the same direction as the current.",
+      "forms circular paern around the wire.",
+      "is directly proportional to the distance from the wire.",
+      "is inversely proportional to the current in the wire."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-8",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "What will happen on a pure semiconductor when it is doped by group III element? (1)",
+    "options": [
+      "It becomes P-type semiconductor.",
+      "It gets extra free electrons.",
+      "It becomes intrinsic semiconductor.",
+      "It becomes N-type semiconductor."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-9",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "We usually use plastic materials to cover metallic wires that carry electricity to protect living things from danger. Which of the following statement correctly describes the nature of the plastic to use for this purpose? (1)",
+    "options": [
+      "Since every electron in plastic is slightly bound to the parent atom, it becomes poor conductor.",
+      "Since every electron in plastic is tightly bound to the parent atom, it becomes poor conductor.",
+      "Since it has free electrons, it facilitates the easy ow of electric current in the metallic wires",
+      "Since it has no free electrons, it directs the electrons in the wire to ow in the same direction."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-10",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is correct about the current-voltage (I–V) characteristics of a typical semiconductor diode? (1)",
+    "options": [
+      "The region of the I-V curve that rises very rapidly after the voltage exceeds the cut-in voltage is the forward bias region.",
+      "The region of the I-V curve that increases very rapidly after the bias voltage exceeds the breakdown voltage is in the forward bias region.",
+      "The current due to the minority charge carriers is represented in the forward bias region of the I-V curve.",
+      "The current due to the majority charge carriers is represented in the reverse bias region of the I-V curve."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-11",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Consider a circuit containing diode and load resistor are connected to an AC voltage source as shown in the gure below. If initially, polarity of 'a' is positive while 'b' is negative, Question Diagram (1)",
+    "options": [
+      "During the second half-cycle, the diode is forward biased and current ows in the load resistor.",
+      "During the rst half-cycle, the diode is reverse biased and voltage is developed across the load resistor.",
+      "During the rst half-cycle, the diode is forward biased and voltage is developed across the load resistor.",
+      "During the second half-cycle, the diode is reverse biased and no current ow in the load resistor."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-13",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Vector quantities are represented by ______ (1)",
+    "options": [
+      "direction only.",
+      "magnitude and direction.",
+      "dimensionless values.",
+      "magnitude only. R L"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-14",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "According to Newton's rst law, an object that is in motion continues its state of motion with (1)",
+    "options": [
+      "constant velocity if the resultant force exerted on it is not zero.",
+      "a decreasing speed if the resultant force exerted on it is zero.",
+      "constant velocity if the resultant force exerted on it is zero.",
+      "an increasing speed if the resultant force exerted on it is not zero."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-15",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which of the following correctly describes the dierence between distance and displacement? (1)",
+    "options": [
+      "Distance depends on the initial and nal points, while displacement depends on the path followed by a moving body.",
+      "Distance can be described both in magnitude and direction, while displacement is described only by magnitude.",
+      "Distance has either positive or negative values, while displacement has only positive value.",
+      "Distance is always greater than or equal to the magnitude of displacement, while the magnitude of the displacement is always less than or equal to distance."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-16",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which of the following statements is correct about a uniformly accelerated motion? (1)",
+    "options": [
+      "The acceleration is constant.",
+      "The velocity is constant.",
+      "The displacement increases at a uniform rate.",
+      "The speed is constant but the direction is changing."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-17",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Two displacement vectors have magnitudes 4 m and 3 m. Which one of the following is NOT the possible value of the magnitude of their resultant vector? (1)",
+    "options": [
+      "7m",
+      "1m",
+      "12m",
+      "5m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-18",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A train is moving along a straight line with a constant acceleration of when it passes by a traic light point. From there on, if the time taken by the train to reach a velocity of is 4 seconds, then what is the distance of the train from the traic point after 8 seconds? (1)",
+    "options": [
+      "160 m",
+      "80m",
+      "320m",
+      "240m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-19",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is a necessary condition for an object to be in linear equilibrium? (1)",
+    "options": [
+      "The linear acceleration of the object is non-zero constant.",
+      "The linear speed of the object is constant.",
+      "The linear acceleration of the object is zero.",
+      "The net force acting on the object is non-zero constant."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-20",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "When an object tends to slide over the surface of another object, tiny bumps at the surface of the two objects knocking and locking together. This causes (1)",
+    "options": [
+      "frictional force.",
+      "normal force.",
+      "electrostatic force.",
+      "gravitational force."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-21",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Suppose a ball is thrown vertically upward and after reaching a maximum height, it returns back to its initial position. Which of the following statement is correct about energy changes and work done on the ball? (1)",
+    "options": [
+      "On its way down, change in its potential energy is positive.",
+      "On its way down, work done by gravity is positive.",
+      "On its way up, change in its kinetic energy is positive.",
+      "On its way up, work done by gravity is positive. 5 m/s2 30 m/s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-22",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "The mechanical energy of an oscillating object at any point through its path is equal to (1)",
+    "options": [
+      "the dierence between its kinetic and potential energies.",
+      "the sum of its potential and internal energies.",
+      "the sum of its kinetic and internal energies.",
+      "the sum of its kinetic and potential energies."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-23",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A 2 kg object accelerates with to the right on a horizontal frictionless surface under the action of two horizontal forces, and as shown in the gure below. What should be the magnitude of ? Question Diagram (1)",
+    "options": [
+      "4N",
+      "3N",
+      "1N",
+      "2N"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-24",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A tennis ball of mass 0.10 kg traveling horizontally at 40.0 m/s is struck back by a racket. If the ball returns back with a speed of 30.0 m/s in the opposite direction, what is the magnitude of the impulse delivered to the ball by the racket? (1)",
+    "options": [
+      "1.0 kg m/s",
+      "7.0 kg m/s",
+      "4.0 kg m/s",
+      "3.0 kg m/s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-25",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "The ow rate of a uid is dened as (1)",
+    "options": [
+      "the volume of the uid crossing an area per unit time taken.",
+      "the speed with which the uid owing through a pipe.",
+      "the mass of the uid crossing an area per unit time taken.",
+      "the rate of change of the speed with which uid owing through a pipe."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-26",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "At normal condition, solids are almost incompressible compared to liquids and gases. The reason is that (1)",
+    "options": [
+      "their atoms are free to slide about and interact with neighbors.",
+      "their atoms are relatively xed distance apart and held together.",
+      "their atoms vibrate and free to move.",
+      "there is much space and lile force between atoms."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-27",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which of the following statements is correct about magnets? (1)",
+    "options": [
+      "The north pole of one magnet repels the south pole of another magnet.",
+      "Like electric charges, magnetic poles exist in a single isolated form.",
+      "Unlike permanent magnets, electromagnets are magnets without poles.",
+      "If you cut a bar magnet into two, each piece has both north and south poles."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-28",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A wheel of radius, , rotates about a xed perpendicular axis that passes through its center. If the angular speed is , how much is the tangential speed of a point on the rim of the wheel? (1)",
+    "options": [
+      "10,000 m/s",
+      "800 m/s",
+      "80,000 m/s",
+      "100 m/s"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-31",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "An electric eld is dened as a region where (1)",
+    "options": [
+      "a charged particle losses its charge when it is placed in that region.",
+      "a charged particle experiences no electric force when it is placed in that region.",
+      "a neutral particle experiences electric force when it is placed in that region.",
+      "a charged particle experiences an electric force if it is placed in that region."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-32",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is correct about the speed of sound in dierent medium? The speed of sound (1)",
+    "options": [
+      "in a colder and less dense medium is faster than in hoer and denser material.",
+      "in solid is less than its speed in liquid.",
+      "increases as the temperature and density of a material increases.",
+      "in liquid is less than its speed in gas."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-33",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Four resistors are connected to a voltage source as shown in the gure below. Which one of the following is correct about the circuit? Question Diagram (1)",
+    "options": [
+      "is connected in parallel with .",
+      "is connected in parallel with .",
+      "is connected in series with the eective combination of and .",
+      "is connected in parallel with the eective combination of and ."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-35",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A wire that has a resistance of 6 Ω is drawn out so as to make it into a new wire two times as long as the original and half cross-sectional area of the original. What will be the resistance of the new wire? (1)",
+    "options": [
+      "12 Ω",
+      "6 Ω",
+      "3 Ω",
+      "24 Ω"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-36",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "If the critical angle for an optically denser medium to air boundary is , what will be the refractive index of the medium? (Assume the index of refraction of air is . Given , ) (1)",
+    "options": [
+      "1.67",
+      "1.33",
+      "1.00",
+      "1.25"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-38",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is correct about real and virtual images? (1)",
+    "options": [
+      "Real images can be displayed on a screen unlike the virtual ones.",
+      "Virtual images can be magnied but real images cannot.",
+      "Virtual images can be displayed on a screen unlike the real ones.",
+      "Real images can be magnied but virtual images cannot."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-39",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "If two vectors and , with respective magnitudes of and , form an angle between them when they are connected tail to tail, then the expression denes the value of (1)",
+    "options": [
+      "vector product of and .",
+      "projection of on .",
+      "resultant of and .",
+      "scalar product of and ."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-41",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Four point masses , , and are aached to a massless rod which lays on the x-axis as shown in the gure below. How much is the moment of inertia of the system about the - axis? Question Diagram (1)",
+    "options": [
+      "187",
+      "190",
+      "184",
+      "84"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-43",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Assume that a ball is thrown horizontally from a building of height above the ground with initial speed . Which one of the following statements is correct about the motion of the object? (1)",
+    "options": [
+      "Its horizontal component acceleration is zero.",
+      "Its vertical component velocity remains constant.",
+      "Its vertical component acceleration is zero.",
+      "Its horizontal component velocity uniformly increases."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-44",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following phenomena occurs during change of phases of a maer? During a phase change from (1)",
+    "options": [
+      "gas to liquid, heat energy is absorbed by a substance while its temperature remains constant.",
+      "solid to liquid, heat energy is released from a substance while its temperature remains constant.",
+      "liquid to solid, heat energy is released from a substance while its temperature changes uniformly.",
+      "liquid to gas, heat energy is absorbed by a substance while its temperature remains constant. a b a b α ab cos α a b a b a b a b μ =0 4π × 10 T\\cdotpm/A−7 5π × 10 T−5 20 × 10 T−5 20π × 10 T−5 5 × 10 T−5 m =1 4 kg m =2 1 kg m =3 3 kg m =4 5 kg y kg\\cdotpm2 kg\\cdotpm2 kg\\cdotpm2 kg\\cdotpm2 v0 θ H H θ tan θ H 4 H tan θ tan θ 4H 4 tan θ H h v 0"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-45",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following defense technologies is correctly matched with its working principle? (1)",
+    "options": [
+      "Missiles radiate electromagnetic signal and examine the echo received to identify the location of the target.",
+      "A radar is a rocket propelled weapon designed to deliver an explosive weapon with a great accuracy at high speed.",
+      "Infrared device uses heat emission to identify objects that cannot be detected using available light sources.",
+      "Drones radiate electromagnetic signal and examine the echo received to identify the location of the target."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-46",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which of the following concepts of physics are the primary focus points in mechanical engineering? (1)",
+    "options": [
+      "Geometric optics, Electrostatics, Thermodynamics, and Stress",
+      "Dynamics, Thermodynamics, Force, and Stress",
+      "Nuclear physics, Geometric optics, Dynamics, and Force",
+      "Molecular physics, Dynamics, Nuclear physics, and Force"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-47",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Suppose that you are given two forces with in the direction of west of north and in the direction of east of north. If you add the two forces using analytical and graphical methods and represent using graphical scale of 1 cm for 10 N force, what are the possible length and direction of the arrow line for the resultant vector? (1)",
+    "options": [
+      "12.5 cm to the North",
+      "17.3 cm to North of East",
+      "1.25 cm to the North",
+      "1.73 cm to North of East"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-49",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "The amount of heat energy required to raise the temperature of a given substance by is (1)",
+    "options": [
+      "quantity of heat.",
+      "specic heat capacity.",
+      "latent heat.",
+      "heat capacity"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-50",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is correct about the properties of waves? (1)",
+    "options": [
+      "When two waves interfere destructively, the amplitude of the resultant wave is greater than the amplitude of each wave.",
+      "Diraction of a wave through a narrow gap is more observable than through a wider gap.",
+      "When a wave is reected, its speed and wavelength are changed.",
+      "When a wave is refracted, its speed and wavelength remain the same."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-52",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "An object dropped into a sea sinks to a depth of 100 m. Which of the following is correct about the pressure the object experiences? (Assume the density of seawater is and the air above the see exerts a pressure of , ) (1)",
+    "options": [
+      "The gauge pressure exerted on it is",
+      "The absolute pressure exerted on it is",
+      "The absolute pressure exerted on it is",
+      "The gauge pressure exerted on it is F =1 75 N 53∘ F =2 100 N 37∘ 45∘ 45∘ =A (3 −i^ 4 ) mj^ A −0.6 +i^ 0.8 j^ 0.6 −i^ 0.8 j^"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-53",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "The atmospheric pressure in a certain area is determined to be 103.36 kPa, using a mercury barometer shown in the gure below. (Acceleration due to gravity, , and density of mercury, ) The height to which the mercury column rises is about Question Diagram (1)",
+    "options": [
+      "76 mm",
+      "76 cm",
+      "7.6 m",
+      "760 cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-56",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "Which one of the following statements is correct about the fundamental forces in nature and their applications? (1)",
+    "options": [
+      "The force that keeps the nucleus of an atom from ying apart due to the repulsive force between protons is the weak nuclear force.",
+      "The gravitational force makes planets to revolve around the Sun and to follow their orbital path.",
+      "The force that arises in most radioactive processes and in nuclear reactions that generate the Sun's energy is the strong nuclear force.",
+      "The electromagnetic force is the force that keeps protons and neutrons bound together in the nucleus of an atom."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-57",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A spring stores 120 J of elastic potential energy when it is stretched by 0.5 m. What is the potential energy stored by the spring when it is stretched by 1.5 m? (1)",
+    "options": [
+      "480 J",
+      "960 J",
+      "1080 J",
+      "540 J"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-58",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "The velocity-time graph of an object moving in a straight line is shown in the gure below. What is the magnitude of the total displacement covered by the object in the time interval of 14 seconds? Question Diagram (1)",
+    "options": [
+      "108 m",
+      "90 m",
+      "54 m",
+      "42 m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2017-59",
+    "subject": "Physics",
+    "year": "2017",
+    "questionText": "A crane at port is used to lift a 10,000 kg object to a height of 20 m. If the power developed by the crane is 50,000 W, how long does it take to lift the object? (Acceleration due to gravity, ) (1)",
+    "options": [
+      "400 s",
+      "40 s",
+      "4 s",
+      "2 s g = 10m/s2 ρ =m 13.6 × 10 kg/m3 3 −20 C∘ 10 C∘ ∘ ∘ L =f 336000J/kg"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-1",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "During a charging process by induction, a positively charged rod is brought closed to a neutral metal sphere mounted on an insulated stand without touching it. Then, the metal sphere: (1)",
+    "options": [
+      "becomes positively charged, whenever it is grounded.",
+      "loses some electrons, whenever it is grounded.",
+      "gains some electrons, whenever it is grounded.",
+      "gains some protons whenever it is grounded."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-3",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A particle moving with a speed of v0 to the right starts accelerating uniformly with acceleration a. The total distance covered by the particle during the time interval t is s. Assuming the right direction is positive, which one of the following equations enables us to calculate the time t in terms of v0, a and s? (1)",
+    "options": [
+      "t= [ -v0+ √ (v02+ 2as) ] /a",
+      "t= [ -v0+ √ (v02+ 2as) ] / 2a",
+      "t= [v0+ √ (v02+ 2as) ] /a",
+      "t= [v0- √ (v02+ 2as) ] / 2a"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-4",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The gure shown below represents the position-time graph of uniformly accelerated ball in a straight line. The instantaneous velocity of the ball at point x is equal to: [Figure: A position-time graph with a vertical axis labeled Position (m) and a horizontal axis labeled Time (s). The vertical axis has three marked points from boom to top: S1, S2, and S3. The horizontal axis has three marked points from left to right: t1, t2, and t3, with dashed vertical lines extending upward from each to a curve. A curved line representing motion starts at position S1 at time t1 and rises to position S3 at time t3. On the curve, a marked point labeled x corresponds to position S2 and time t2, with dashed lines going from point x to S2 on the vertical axis and t2 on the horizontal axis.] (1)",
+    "options": [
+      "the average velocity during the time interval betweent1andt3.",
+      "the ratio of the position at x (s2) to the timet2.",
+      "the total distance travelled to the total time,t3-t1.",
+      "the slope of the tangent line at point x."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-5",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A weight of 1000 N suspended from an aluminum wire of length 2.5 m causes a 4.0 × 10-3 tensile strain on the wire. What is the change in length of the aluminum wire? (1)",
+    "options": [
+      "10 cm",
+      "0.01 cm",
+      "0.1 cm",
+      "1 cm"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-6",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "For a coil placed in a variable magnetic eld, Lenz's law states that the direction of the induced current in the coil is in such a way as to: (1)",
+    "options": [
+      "oppose the ux change through the coil.",
+      "make the ux through the coil zero.",
+      "increase the ux through the coil.",
+      "decrease the ux through the coil."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-7",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Considering the concentration of dopants in dierent section of a transistors, which one of the following describes a correct order from lowest to highest? (1)",
+    "options": [
+      "Collector, Base, Emier",
+      "Base, Collector, Emier",
+      "Emier, Base, Collector",
+      "Base, Emier, Collector"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-8",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which of the following circuit diagrams correctly represents a transistor congurations that is used to get both current and voltage gain? [Figure: The image shows four circuit diagrams labeled A, B, C, and D for question 9. Diagram A shows an NPN transistor with base B as input, collector C at the top, and emier E at the boom connected to the common line, with an upward arrow for output. Diagram B shows a transistor with collector C on the left, emier E on the right, and base B at the boom connected to the common line. Diagram C shows a transistor with base B on the left as input, emier E at the top, and collector C at the boom connected to the common line. Diagram D shows a transistor with emier E on the left, collector C on the right, and base B at the boom connected to the common line.] (1)",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-1",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "2 T, then what is the magnitude of magnetic eld at a distance of 3 cm from the wire? (1)",
+    "options": [
+      "0.6 T",
+      "1.2 T",
+      "0.8 T",
+      "1.8 T"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-10",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Suppose a 50 Hz outlet voltage of 10,000 V needs to be reduced to 220 V using a stepdown transformer. How many turns does the primary coil on the transformer have if the secondary coil has 110 turns? (1)",
+    "options": [
+      "550",
+      "5000",
+      "110",
+      "1000"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-11",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The acceleration of an object is dened as the time rate of change in: (1)",
+    "options": [
+      "displacement of the object.",
+      "distance travelled by the object.",
+      "position of the object.",
+      "velocity of the object."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-12",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The eiciency of a simple machine is dened as the ratio between: (1)",
+    "options": [
+      "mechanical advantage and velocity ratio.",
+      "work input and velocity ratio.",
+      "work output and mechanical advantage.",
+      "work output and velocity ratio."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-13",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Static friction force is dierent from kinetic friction force in that, it: (1)",
+    "options": [
+      "is a friction force between two objects that are moving relative to each other.",
+      "has higher value in smooth surfaces than in rough surfaces.",
+      "is a friction force between two objects that are at rest relative to each other.",
+      "has a maximum value which is often lower than the kinetic friction force."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-14",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements is correct about simple machines? (1)",
+    "options": [
+      "A machine which is designed so that its mechanical advantage is less than 1 is called a force multiplier.",
+      "When a machine is designed so that its velocity ratio is less than 1 is called a speed multiplier.",
+      "A machine can be designed to be a force multiplier, a speed multiplier, and a direction changer at the same time.",
+      "When a machine is designed so that its velocity ratio is greater than 1, it is called a speed multiplier."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-15",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A forklift truck applied a force of F = 30 N, East on an object and dragged it through a distance of 200 m along a horizontal frictionless surface in a time of 5 minutes. The average power output of the truck is: (1)",
+    "options": [
+      "20 W",
+      "200 W",
+      "1800 W",
+      "1200 W"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-16",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The velocity-time graph of a moving object along a straight line is shown in the gure below. What is the total displacement of the object during the total period of motion? [Figure: A velocity-time graph ploed on a grid with a vertical axis labeled Velocity (m/s) ranging from -2 to 2 with major grid lines at integers, and a horizontal axis labeled Time (s) ranging from 0 to 12 with major grid lines every 2 units. The graph starts at the origin (0, 0), rises linearly to (2, 2), stays constant at a velocity of 2 m/s until t = 6 seconds, decreases linearly to 0 m/s at t = 8 seconds, continues decreasing linearly below the time axis to a minimum velocity of -2 m/s at t = 9 seconds, then increases linearly back to 0 m/s at t = 10 seconds, and remains at at 0 m/s until t = 12 seconds.] (1)",
+    "options": [
+      "14 m",
+      "8 m",
+      "10 m",
+      "12 m"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-17",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements correctly denes the characteristic feature of a mechanical waves? (1)",
+    "options": [
+      "The number of complete waves passing a given point per second is called time period.",
+      "The distance between two adjacent peaks of the wave is called amplitude.",
+      "The distance that the wave travels in one second is called frequency.",
+      "The minimum distance between two identical points on adjacent waves is called wavelength."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-18",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The speed of sound is greatest in which one of the following materials? (1)",
+    "options": [
+      "Water",
+      "Copper",
+      "Oil",
+      "Air"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-19",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements is correct about graphical and algebraic representation of a vector? Vector is represented: (1)",
+    "options": [
+      "graphically by an arrow in which the length of the arrow represents the magnitude of the vector to the appropriate chosen scale.",
+      "graphically by an arrow in which the length of the arrow is equal to the magnitude of the vector.",
+      "algebraically by a segment line in which the length of the segment line represents the magnitude of the vector.",
+      "graphically by a bold leer A or with an arrow over the leer like &vec;A."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-20",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A simple rst-class lever machine is used to lift a load of 500 N by applying an eort of 300 N, as shown in the diagram below. What is the velocity ratio of the machine? [Figure: The diagram shows a rst-class lever machine consisting of a horizontal bar resting on a triangular fulcrum in the middle. On the left side of the fulcrum, a cylindrical load labeled Load is placed, with a dashed vertical line indicating the distance from the fulcrum to the load as 2 m. On the right side of the fulcrum, a downward vertical arrow labeled Eort points to the end of the lever, with a dashed vertical line indicating the distance from the fulcrum to the eort as 5 m. A horizontal base line runs underneath the entire lever setup.] (1)",
+    "options": [
+      "0.40",
+      "0.60",
+      "2.50",
+      "1.67"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-21",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A car moves at speed of 80.0 km/hr for 1.0 hour to East then back to West in which it travels at speed of 60.0 km/hr for 2.0 hrs. What is the average velocity of the car during its motion? (1)",
+    "options": [
+      "66.7 km/hr, West",
+      "13.3 km/hr, West",
+      "66.7 km/hr, East",
+      "13.3 km/hr, East"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-22",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Pascal's principle states that a pressure added at the top of a liquid at rest in a cylindrical shape container: (1)",
+    "options": [
+      "increases the pressure at any point in the liquid by a greater amount than that added at the top.",
+      "increases the pressure at any point in the liquid by the same amount as that added at the top.",
+      "decreases the pressure at any point in the liquid by the same amount as that added at the top.",
+      "increases the pressure at any point in the liquid by a smaller amount than that added at the top."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-23",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A high-pressure system can be applied to: (1)",
+    "options": [
+      "reduce the gas in the bicycle and car tires.",
+      "biological sample to increase micro-organism activity.",
+      "transport a uid through a pipe.",
+      "generate cold water from steam or super-heated water."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-24",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements is correct about the characteristics of steady and turbulent uid ow? (1)",
+    "options": [
+      "In steady ow, the adjacent layers of uid do not cross each other unlike in the turbulent ow.",
+      "In each ow, the lines along which uid particles move do not cross each other.",
+      "In each ow, uid particles pass a given point in space with the same velocity.",
+      "In turbulent ow, the velocity of a uid particles is the same at same point of a ow line in space unlike in the steady ow."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-25",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Our planet Earth has an orbital period of 365 days and its mean distance from the Sun is Re = 1.495 × 108 km. If there is another unknown planet whose mean distance from the Sun is R = 4Re, how much is an orbital period of the unknown planet in terms of the days on the Earth? (1)",
+    "options": [
+      "1460 days",
+      "730 daysn",
+      "23360 days",
+      "2920 days"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-26",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A unit vector is dened as: (1)",
+    "options": [
+      "a small vector in the direction of a given vector.",
+      "a vector of magnitude zero, with arbitrary direction.G",
+      "a vector of magnitude one, with specied unit.",
+      "a vector of magnitude one, with no unit. tx"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-27",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which of the following statements does NOT explain the importance of physics to society? Physics helps society by its direct contribution in: (1)",
+    "options": [
+      "the development of medical equipment.",
+      "the development of cleaner energy sources.",
+      "maintaining equality and justice in the society.",
+      "developing strategies to combat climate change."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-28",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "To form an image of a distant object, the refracting telescope uses: (1)",
+    "options": [
+      "a convex mirror to collect light and forms an image which is magnied by the convex lens of the eyepiece.",
+      "an objective convex lens to collect light and form an image which is magnied by the convex lens of the eyepiece.",
+      "a convex mirror to collect light and forms an image which is magnied by the concave lens of the eyepiece.",
+      "an objective concave lens to collect light and forms an image which is magnied by the concave lens of the eyepiece."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-29",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Two plane mirrors inclined at an angle of 72° to each other. How many images are formed when an object is placed between them? (1)",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-30",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Given two vectors P = -5i + 3j and Q = 2i + j, what is the dot product of the vectors? (1)",
+    "options": [
+      "7",
+      "-13",
+      "13",
+      "-7"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-31",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "During collision between two objects, the impulse imparted on each object is equal to the: (1)",
+    "options": [
+      "net force acting on the object divided by the time for collision.",
+      "change in momentum of the object.",
+      "product of change in momentum and time for collision.",
+      "change of momentum of the object divided by the time for collision."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-32",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The displacement versus time graph of an object undergoing linear motion is shown in the gure below. For the motion during the time interval between: [Figure: The gure is a displacement versus time graph for an object undergoing linear motion. The vertical axis is labeled Displacement (m) with an arrow pointing upwards. The horizontal axis is labeled Time (s) with an arrow pointing to the right, and the origin is marked as 0. The graph curve starts at the origin 0 and curves upwards with an increasing slope until time t1. From t1 to t2, the curve is a horizontal straight line parallel to the time axis. From t2 to t3, the curve is a straight line sloping upwards with a constant positive slope. Dashed vertical lines drop from the curve to the time axis at points t1, t2, and t3.] (1)",
+    "options": [
+      "t2and t3, the object is moving with a non-zero constant acceleration.",
+      "t2and t3, the velocity of the object is increasing and it is accelerating.",
+      "0 and t1, the velocity of the object is increasing and it is accelerating.",
+      "t1and t2, the object is moving with a non-zero constant velocity."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-33",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "In an automobile that contains engine and fuel, chemical energy of the fuel is partially converted to kinetic energy of the automobile and partially to thermal energy. In this process, the: (1)",
+    "options": [
+      "energy of the automobile is not conserved because it does not exist persistently in chemical form.",
+      "kinetic energy of the automobile is considered as a created energy because it appears in a new form.",
+      "amount of energy converted to thermal energy is considered as destroyed because it decreases the eiciency of the automobile.",
+      "energy of the automobile is conserved because it is not destroyed but converted to kinetic and thermal energies."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-34",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A uniform disk of radius 10.0 cm is rotating at an angular velocity of 20.0 rad/s about an axis through its center. What is the centripetal acceleration of a point at a distance of 6.0 cm from the axis? (1)",
+    "options": [
+      "24.0 m/s2",
+      "40.0 m/s2",
+      "2.0 m/s2",
+      "1.2 m/s2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-35",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A block of mass 20.0 kg is placed on a horizontal surface. If the coeicient of kinetic friction between the block and the surface is 0.25, what force must be applied on the block to accelerate it uniformly with 3.0 m/s2? (1)",
+    "options": [
+      "50 N",
+      "40.0 m/s2",
+      "110 N",
+      "10 N"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-36",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A 0.3 kg ball moving with a velocity of 0.9 m/s along the positive x-axis collides with a 0.2 kg ball moving with a velocity of 1.2 m/s along the negative x-axis. What is the velocity of the center of mass of the two balls before collision? (1)",
+    "options": [
+      "1.02 m/s along the negative x-axis",
+      "0.06 m/s along the negative x-axis",
+      "1.02 m/s along the positive x-axis",
+      "0.06 m/s along the positive x-axis"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-38",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Radioactivity is dened as: (1)",
+    "options": [
+      "the spontaneous emission of electromagnetic radiation from a heavy nucleus.",
+      "the disintegration of a heavy nuclei into two lighter nuclei when bombarded by a neutron.",
+      "the spontaneous disintegration of unstable nuclei to form more stable nuclei.",
+      "a phenomenon where by a single heavy nucleus is assembled from two or more lighter nuclei."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-39",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "The dierence between conventional X-ray and CT-scan is that in the case of X-ray the machine that sends X- rays through the patient's body is: (1)",
+    "options": [
+      "rotating, whereas in CT-scan a stationary X-ray machine is used.",
+      "stationary but the patient is moving, unlike in case of CT scan.",
+      "stationary, whereas in CT-scan a rotating X-ray machine is used.",
+      "rotating in the opposite direction of the detector which are stationary in the case of CT-scan."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-1",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "008665 u, 1 u = 931.1 MeV) (1)",
+    "options": [
+      "30.847 MeV",
+      "7.106 MeV",
+      "33.271 MeV",
+      "28.424 MeV"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-41",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A force F acts on an object of mass m and produces an angular displacement Δθ , and angular acceleration α in a time interval Δ t. If the moment of inertia of the object about the axis of rotation is I, the magnitude of torque τ on the object is expressed as: (1)",
+    "options": [
+      "τ = I α",
+      "τ = Fa",
+      "τ = I / α",
+      "τ = ma"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-42",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements appropriately describes the application of physics knowledge in defense technology? (1)",
+    "options": [
+      "Infrared devices are used in the military to magnify objects that can be seen with ordinary light.",
+      "Radar is used for military purposes like controlling air traic, observation of weather, and navigation of ships.",
+      "Radar is used for military purposes to detect a distant object by using sound waves signal.",
+      "Infrared devices are used by the military for purposes like night vision, navigation, hunting, and detecting hidden- objects."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-43",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A horizontal distance jumper athlete jumps from the ground with initial speed v at an angle θ with the horizontal. For the constant initial speed, the range R is related to the maximum height h (1)",
+    "options": [
+      "R = 3h if θ = 37°",
+      "R = 2.3h if θ = 30°",
+      "R = 4h if θ = 45°",
+      "R = 5.33h if θ = 53°"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-44",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements is correct about the property of magnetic eld lines? (1)",
+    "options": [
+      "Magnetic eld lines cross each other.",
+      "Outside a bar magnets, magnetic eld lines emerge from the south pole and enter to the north pole.",
+      "Magnetic eld lines are closer to each other in a region where the magnetic eld is weaker.",
+      "Magnetic eld lines form closed loops."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-45",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Three resistors R1, R2, and R3 are connected rst in series and then in parallel with identical voltage source (Vs). The potential dierences across the resistors are measured with voltmeters and represented by V1, V2, .... V6 as shown in the gure below. Which one of the following relations is correct about the potential dierences across the resistors and the applied voltage source? [Figure: The gure consists of two circuit diagrams enclosed in a box. The left circuit shows three resistors labeled R1, R2, and R3 connected in series with a voltage source labeled Vs having negative and positive terminals indicated. Across each resistor R1, R2, and R3, there is a voltmeter measuring the potential dierence, labeled V1, V2, and V3 respectively. The right circuit shows the same three resistors R1, R2, and R3 connected in parallel with an identical voltage source labeled Vs. Across each resistor R1, R2, and R3 in the parallel circuit, there is a voltmeter measuring the potential dierence, labeled V4, V5, and V6 respectively.] (1)",
+    "options": [
+      "V4+ V5+ V6= Vs",
+      "V4= V5= V6= Vs",
+      "V1= V2= V3= Vs",
+      "V1+ V2+ V3= V4+ V5+ V6"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-46",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Two equal point charges of +3.6 × 10-6 C are placed 1.0 cm apart to each other. What is the magnitude of the electrostatic force between the charges? (1)",
+    "options": [
+      "117 N",
+      "11.7 N",
+      "1170 N",
+      "1.17 N"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-47",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A light ray passing from air to glass has an angle of incidence 37° with the normal. If the refractive index of the glass is 1.54, what is the angle of refraction of the light? (1)",
+    "options": [
+      "θ = sin-1(0.39)",
+      "θ = sin-1(1.0)",
+      "θ = sin-1(0.54)",
+      "θ = sin-1(0.92)"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-48",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Suppose the gure shown below represents some portion of the electromagnetic spectrum. Which one of the following is correct about the nature of the electromagnetic waves represented by [Figure: The gure is a horizontal strip divided into six adjacent rectangular boxes representing a portion of the electromagnetic spectrum. Above the boxes, centered over the dividing lines and boxes, are labels from left to right: an X on the far left, a lambda symbol with an arrow pointing right above the third dividing line, Infrared above the fourth box, visible above the fth box, Ultraviolet above the sixth box, and a Y on the far right. The boxes are arranged sequentially to show the spectrum order.] (1)",
+    "options": [
+      "Waves Y have higher speed than waves X.",
+      "Waves X have longer wavelength than waves Y.",
+      "Waves X have higher frequency than waves Y.",
+      "Waves X and Y has the same frequency."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-49",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "An electron moving at speed of 5.0 × 107 m/s along the positive x-axis enters a uniform magnetic eld of 1.5 T directed along the negative y-axis as shown in the gure below. What is the magnetic force exerted on the electron at the moment it enters into the uniform magnetic eld? [Figure: A Cartesian coordinate system with a horizontal x-axis pointing right and a vertical y-axis pointing up. A red circle labeled q represents a particle at the origin, with a blue arrow pointing to the right along the positive x- axis labeled with a vector v. A uniform magnetic eld represented by several vertical dashed lines with green downward-pointing arrows is present in the region, labeled with a green vector B pointing downwards. The green arrows point along the negative y-axis.] (1)",
+    "options": [
+      "1.2 × 10-11N, directed into the page",
+      "8.0 × 10-12N, directed out of the page",
+      "8.0 × 10-12N, directed into the page",
+      "1.2 × 10-11N, directed out of the page"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-50",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "A nonconducting material that is inserted between the plates of a capacitor is known as: (1)",
+    "options": [
+      "semiconductor",
+      "inductor",
+      "dielectric",
+      "superconductor"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-51",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following quantities is required to determine the specic heat capacity of a substance? (1)",
+    "options": [
+      "The density of the substance",
+      "The mass of the substance",
+      "The boiling point of the substance",
+      "The volume of the substance"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-52",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements is correct about electric eld lines? (1)",
+    "options": [
+      "The closer the electric eld lines are, the stronger is the electric eld.",
+      "Electric eld lines are parallel to the surface of the charged body.",
+      "For a positively charged particle, the electric eld lines point radially inward to the particle.",
+      "Electric eld lines of a charged body cross one another."
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": "Physics-2018-53",
+    "subject": "Physics",
+    "year": "2018",
+    "questionText": "Which one of the following statements is correct about critical and boiling points? (1)",
+    "options": [
+      "The boiling point of a substance is constant independent of pressure, while its critical point is dependent on the surrounding temperature.",
+      "At the boiling point a single gaseous phase exists, while at the critical point both the liquid and gas phases coexist.",
+      "The critical point is dependent both on temperature and pressure, while boiling point is independent of the surrounding pressure.",
+      "The critical point of a substance is constant, while its boiling point is dependent on the surrounding pressure."
+    ],
+    "correctAnswer": "A"
+  }
+]
