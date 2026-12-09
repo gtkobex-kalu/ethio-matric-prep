@@ -5,9 +5,10 @@ from collections import Counter
 
 CONTENT_FILES = [
     "client/src/lessons/track1PdfContent.json",
+    "client/src/lessons/track2PdfContent.json",
 ]
 
-PUBLIC_DIR = "client/public"
+PUBLIC_DIR = "client/public/pdfs"
 
 
 def find_all_pdfs(root_dir):
@@ -31,7 +32,7 @@ def validate_questions(item_id, questions, expected_count, errors):
         if len(options) != 4:
             errors.append(f"[{item_id}] Q{idx} does not have exactly 4 options.")
 
-        ans = q.get("answer") or q.get("correctAnswer") or q.get("correct")
+        ans = q.get("correctAnswer") or q.get("answer") or q.get("correct")
         if ans is None:
             errors.append(f"[{item_id}] Q{idx} is missing an answer key.")
         else:
@@ -41,28 +42,25 @@ def validate_questions(item_id, questions, expected_count, errors):
         if not explanation or not str(explanation).strip():
             errors.append(f"[{item_id}] Q{idx} is missing a step-by-step explanation.")
 
-    if len(questions) >= 15 and len(answer_letters) < 3:
-        errors.append(f"[{item_id}] Answer distribution is not randomized: {dict(answer_letters)}")
+    if len(questions) >= 15 and len(answer_letters) < 4:
+        errors.append(f"[{item_id}] Answer distribution missing A-D balance: {dict(answer_letters)}")
 
 
 def validate_file(filepath, available_pdfs):
     if not os.path.exists(filepath):
-        print(f"SKIP: {filepath} not found.")
-        return []
+        return [f"MISSING FILE: {filepath} not found."]
 
     with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     errors = []
     for item_id, item in data.items():
-        # 1. Check PDF filename
         filename = item.get("filename")
         if not filename:
             errors.append(f"[{item_id}] Missing 'filename' field.")
         elif available_pdfs and filename not in available_pdfs:
             errors.append(f"[{item_id}] PDF '{filename}' not found inside {PUBLIC_DIR}.")
 
-        # 2. Check Lesson vs Quiz vs Mastery Test vs Mock Test
         kind = (item.get("kind") or "").lower()
         questions = item.get("questions", [])
 
@@ -73,13 +71,11 @@ def validate_file(filepath, available_pdfs):
         elif "_Q" in item_id or "quiz" in kind:
             validate_questions(item_id, questions, 15, errors)
         else:
-            # Lesson validation
             if not item.get("pages"):
                 errors.append(f"[{item_id}] Lesson has empty 'pages'.")
-            if not item.get("practiceQuestions"):
-                errors.append(f"[{item_id}] Lesson is missing 'practiceQuestions'.")
-            if not item.get("answerKey"):
-                errors.append(f"[{item_id}] Lesson is missing 'answerKey'.")
+            has_practice = bool(item.get("practiceQuestions") or item.get("inlineAnswers"))
+            if not has_practice:
+                errors.append(f"[{item_id}] Lesson is missing 'inlineAnswers' or 'practiceQuestions'.")
 
     return errors
 

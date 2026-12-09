@@ -805,25 +805,25 @@ export const HIGH_SCHOOL_CURRICULUM = {
           // 1.1 Variables, Expressions & Data Types
           { id: "CS_T1_1_L1", type: "lesson", title: "1.1.1 How Python Works, Numbers, Strings, and Type Conversion (int(), float(), str())" },
           { id: "CS_T1_1_L2", type: "lesson", title: "1.1.2 Variables, Arithmetic/String Operators, User Input (input()), and Comments" },
-          { id: "CS_T1_1_Q1", type: "quiz", title: "⚡ Quiz 1.1: Variables, Types & Basic Expressions" },
+          { id: "CS_T1_1_PA1", type: "lesson", title: "💻 Practical Assignment 1.1: Variables, Types & Interactive Calculator" },
 
           // 1.2 Conditional Execution & Logic
           { id: "CS_T1_2_L1", type: "lesson", title: "1.2.1 Boolean Values, Comparison Operators, and Logical Operators (and, or, not)" },
           { id: "CS_T1_2_L2", type: "lesson", title: "1.2.2 if, elif, else, and Nested Conditionals" },
           { id: "CS_T1_2_L3", type: "lesson", title: "1.2.3 Handling Errors Safely with try and except" },
-          { id: "CS_T1_2_Q1", type: "quiz", title: "⚡ Quiz 1.2: Conditionals, Boolean Logic & Exception Handling" },
+          { id: "CS_T1_2_PA1", type: "lesson", title: "💻 Practical Assignment 1.2: Grade Evaluator & Safe Input Validator" },
 
           // 1.3 Loops & Iteration
           { id: "CS_T1_3_L1", type: "lesson", title: "1.3.1 while Loops, break, and continue" },
           { id: "CS_T1_3_L2", type: "lesson", title: "1.3.2 for Loops, range(), and Common Loop Patterns (Counting, Summing, Min/Max)" },
-          { id: "CS_T1_3_Q1", type: "quiz", title: "⚡ Quiz 1.3: Loops & Iteration Patterns" },
+          { id: "CS_T1_3_PA1", type: "lesson", title: "💻 Practical Assignment 1.3: Number Analyzer & Pattern Generator" },
 
           // 1.4 Functions & Scope
           { id: "CS_T1_4_L1", type: "lesson", title: "1.4.1 Defining Functions (def), Parameters, Arguments, and Return Values" },
           { id: "CS_T1_4_L2", type: "lesson", title: "1.4.2 Local vs. Global Scope, Modules (import), and Recursion Basics" },
-          { id: "CS_T1_4_Q1", type: "quiz", title: "⚡ Quiz 1.4: Functions, Return Values & Scope" },
+          { id: "CS_T1_4_PA1", type: "lesson", title: "💻 Practical Assignment 1.4: Modular Math & Utility Toolkit" },
 
-          { id: "CS_T1_TEST", type: "test", title: "🏆 Track 1 Mastery Test: Python Foundations & Control Flow" },
+          { id: "CS_T1_PROJ", type: "lesson", title: "🚀 Track 1 Project: Student Gradebook & CLI Study Tracker" },
         ],
       },
       {

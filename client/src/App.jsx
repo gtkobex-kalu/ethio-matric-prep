@@ -31,6 +31,13 @@ const TRACK1_PDF_IDS = new Set([
   'M_T1_4_L3',
   'M_T1_4_Q1',
   'M_T1_TEST',
+  'M_T2_1_L1',
+  'M_T2_1_L2',
+  'M_T2_2_L1',
+  'M_T2_2_L2',
+  'M_T2_2_L3',
+  'M_T2_1_Q1',
+  'M_T2_2_Q1',
 ])
 
 const QUESTION_BANK_LOADERS = {
